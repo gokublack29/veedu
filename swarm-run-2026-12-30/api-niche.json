@@ -1,0 +1,319 @@
+{
+  "generated_at": "2026-12-30T08:15:57.455857+00:00",
+  "agent": "api-niche",
+  "target_localities": [
+    "Guindy",
+    "Adambakkam",
+    "Velachery",
+    "Virugambakkam",
+    "Saligramam"
+  ],
+  "criteria": {
+    "max_rent_inr": 15000,
+    "max_deposit_inr": 50000,
+    "tenant": "bachelor allowed (exclude family-only and ladies-only)",
+    "radius_km_for_nearby_direct_posts": 2.6
+  },
+  "site_scorecard": {
+    "nobroker": {
+      "status": "PASS",
+      "api": "GET https://www.nobroker.in/api/v3/multi/property/RENT/filter",
+      "api_anything_op": "nobroker.search_rentals",
+      "tier": 1,
+      "verify_ms": 1008,
+      "scraped_here": false,
+      "note": "Formalized & verified only; bulk sweep handled by background script."
+    },
+    "olx": {
+      "status": "PASS",
+      "api": "GET https://api.olx.in/relevance/v4/search",
+      "api_anything_op": "olx.search_rentals",
+      "tier": 1,
+      "verify_ms": 7625,
+      "scraped_here": false,
+      "note": "Existing user spec verified healthy at tier 1."
+    },
+    "nestriqo": {
+      "status": "PASS",
+      "api": "GET https://www.nestriqo.com/api/listings/map",
+      "api_anything_op": "nestriqo.map_listings",
+      "tier": 1,
+      "verify_ms": 1322,
+      "chennai_total": 30,
+      "target_matches": 0,
+      "note": "Clean public JSON API. 30 total Chennai listings; 0 in the 5 target localities (nearest <=15k are Rathinamangalam, Pallavaram, Kolapakkam)."
+    },
+    "findghosla": {
+      "status": "PASS",
+      "api": "GET data.findghosla.com/{manifest,places,pins}/chennai + Supabase Property_Posted + SSR locality pages",
+      "api_anything_op": "findghosla.search_places, findghosla.ssr_locality",
+      "tier": 1,
+      "verify_ms": 767,
+      "verify_ssr_ms": 539,
+      "direct_property_posted_bbox": 19,
+      "verified_active_direct": 2,
+      "leads_missing_deposit_direct": 1,
+      "note": "Also hosts a 37,977-pin Chennai index built 2026-12-30 across 11 sources; card/detail token POST /session returns HTTP 403 outside browser so not bypassed."
+    },
+    "squareyards": {
+      "status": "PASS",
+      "api": "SSR HTML article.listing-card + application/ld+json Apartment/RentAction",
+      "api_anything_op": "squareyards.search_locality",
+      "tier": 1,
+      "verify_ms": 1515,
+      "locality_counts": {
+        "guindy": {
+          "cards_total": 26,
+          "exact_locality_cards": 1
+        },
+        "adambakkam": {
+          "cards_total": 25,
+          "exact_locality_cards": 0
+        },
+        "velachery": {
+          "cards_total": 28,
+          "exact_locality_cards": 3
+        },
+        "virugambakkam": {
+          "cards_total": 25,
+          "exact_locality_cards": 0
+        },
+        "saligramam": {
+          "cards_total": 27,
+          "exact_locality_cards": 2
+        }
+      },
+      "target_matches_under_15k": 0,
+      "note": "All 5 locality pages returned HTTP 200 with 25-28 cards each; 0 cards in target localities <= 15000."
+    },
+    "chennairents": {
+      "status": "PASS_EMPTY",
+      "api": "GET https://hnnkhmfrpwdrkkjbgckv.supabase.co/rest/v1/pins_public?select=*",
+      "total_pins": 129,
+      "is_listing_true": 4,
+      "target_matches": 0,
+      "note": "Crowdsourced rent-report map, only 4 active listings Chennai-wide (OMR, Anna Nagar, 2x 30k family); 0 in target localities."
+    },
+    "commonfloor": {
+      "status": "BLOCKED",
+      "api": "https://www.commonfloor.com/chennai-property/for-rent",
+      "reason": "reCAPTCHA challenge page (HTTP 200) on capture cmy9uu0ev",
+      "note": "Stopped immediately per safety rules; no bypass or login attempted."
+    }
+  },
+  "findghosla_pin_index_summary": {
+    "built_at": "2026-12-30T06:57:15.978Z",
+    "chennai_total_pins": 37977,
+    "matched_geohash_cells": 87,
+    "total_raw_pins_in_cells": 6471,
+    "filtered_within_2_2km_rent_le_15k_non_pg_bachelor_ok": {
+      "verified_deposit_stated_le_50k": 375,
+      "missing_deposit": 280,
+      "by_source": {
+        "nobroker": 277,
+        "olx": 153,
+        "99acres": 103,
+        "magicbricks": 89,
+        "housing": 33
+      },
+      "by_locality": {
+        "Velachery": 165,
+        "Saligramam": 164,
+        "Virugambakkam": 133,
+        "Guindy": 101,
+        "Adambakkam": 92
+      }
+    },
+    "note": "Counts from FindGhosla public zero-auth geohash pin index; POST /session for card/detail JSON returns HTTP 403 outside browser so not bypassed."
+  },
+  "verified_active": [
+    {
+      "source": "FindGhosla",
+      "source_id": "04f01103-475d-4d1c-849b-c25400c8bf7a",
+      "locality": "Guindy",
+      "actual_area": "Near Bougainvillea",
+      "distance_km": 1.24,
+      "title": "1 BHK Independent House - Near Bougainvillea",
+      "bhk": "1 BHK",
+      "rent": 13000,
+      "maintenance": null,
+      "maintenance_text": "Not stated",
+      "total_rent": 13000,
+      "deposit": 50000,
+      "tenant": "Anyone",
+      "furnishing": "Fully Furnished",
+      "sqft": null,
+      "available": "Not stated",
+      "posted_on": "Dec 04, 2026",
+      "url": "https://findghosla.com/1-bhk-independent-house-for-rent-in-saidapet-chennai-3sb23h",
+      "cover_image": null,
+      "images": [],
+      "raw_image_count": 5,
+      "status": "verified_active",
+      "notes": "Nearest target: Guindy (1.24 km). URL points to direct listing page where indexed, else locality page. Original FB CDN photo URLs expired (HTTP 403)."
+    },
+    {
+      "source": "FindGhosla",
+      "source_id": "a9aef44e-59db-4699-bacb-068fbb89832c",
+      "locality": "Guindy",
+      "actual_area": "Kotturpuram",
+      "distance_km": 2.55,
+      "title": "1 BHK Independent House - Kotturpuram",
+      "bhk": "1 BHK",
+      "rent": 9500,
+      "maintenance": null,
+      "maintenance_text": "Not stated",
+      "total_rent": 9500,
+      "deposit": 19000,
+      "tenant": "Male",
+      "furnishing": "Un Furnished",
+      "sqft": null,
+      "available": "immediate",
+      "posted_on": "Nov 27, 2026",
+      "url": "https://findghosla.com/flats-for-rent-in-guindy-chennai",
+      "cover_image": "https://scontent.fdel27-5.fna.fbcdn.net/v/t39.30808-6/933165679_29389560380682632_3852898832657244084_n.jpg?stp=dst-jpg_tt6&cstp=mx960x1280&ctp=s960x1280&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=cSs3AjPAqrkQ7kNvwGsXWKX&_nc_oc=AdqGCQI7ue5fNrggkuPUnHMLWidRPTuTepU4M_5IYiLVzPBqcRXyCy7vMzg5zT31beI&_nc_zt=23&_nc_ht=scontent.fdel27-5.fna&_nc_gid=MLsn-_HoV1eT1DshJm-qbg&_nc_ss=7a389&oh=00_AQYICi8kc3T_YJE9pAjr8d0PhNOjV5khIFD9Tf0dC3tRjw&oe=6B39D39E",
+      "images": [
+        "https://scontent.fdel27-5.fna.fbcdn.net/v/t39.30808-6/933165679_29389560380682632_3852898832657244084_n.jpg?stp=dst-jpg_tt6&cstp=mx960x1280&ctp=s960x1280&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=cSs3AjPAqrkQ7kNvwGsXWKX&_nc_oc=AdqGCQI7ue5fNrggkuPUnHMLWidRPTuTepU4M_5IYiLVzPBqcRXyCy7vMzg5zT31beI&_nc_zt=23&_nc_ht=scontent.fdel27-5.fna&_nc_gid=MLsn-_HoV1eT1DshJm-qbg&_nc_ss=7a389&oh=00_AQYICi8kc3T_YJE9pAjr8d0PhNOjV5khIFD9Tf0dC3tRjw&oe=6B39D39E",
+        "https://scontent.fdel27-5.fna.fbcdn.net/v/t39.30808-6/933122720_29389560377349299_2385845980973690448_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s1280x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=G3JK9vpF-4QQ7kNvwFEzYm1&_nc_oc=AdorKwHbGkw583D6Y5ET4Nk1K6HPZ3aXs_5m80YAKZiZOeFnLhsBXbcFcZBifiKUCtc&_nc_zt=23&_nc_ht=scontent.fdel27-5.fna&_nc_gid=MLsn-_HoV1eT1DshJm-qbg&_nc_ss=7a389&oh=00_AQa8gz3GL9LAD5fTSR17MExvvxCqTeEPDnUdurqcNntW9w&oe=6B39D344",
+        "https://scontent.fdel1-5.fna.fbcdn.net/v/t39.30808-6/933164682_29389560507349286_6710599246403748647_n.jpg?stp=dst-jpg_tt6&cstp=mx960x1280&ctp=s960x1280&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=wrKOnSChO3QQ7kNvwH_iXZH&_nc_oc=AdpPNPnYwlj-_69kE_xUMFJQm2TPPnl4cgq1pIvCj9g5OERoyUQdLAHegqA7F75PQy4&_nc_zt=23&_nc_ht=scontent.fdel1-5.fna&_nc_gid=MLsn-_HoV1eT1DshJm-qbg&_nc_ss=7a389&oh=00_AQbZgol75qPd5wgZX9JRQaUrJmhyeoo_bgFvCI4tQD9urA&oe=6B39E9D0"
+      ],
+      "raw_image_count": 3,
+      "status": "verified_active",
+      "notes": "Nearest target: Guindy (2.55 km). URL points to direct listing page where indexed, else locality page."
+    }
+  ],
+  "leads_missing_deposit": [
+    {
+      "source": "FindGhosla",
+      "source_id": "f83fd445-7bad-4dac-87db-319bae406971",
+      "locality": "Adambakkam",
+      "actual_area": "Puzhuthivakkam",
+      "distance_km": 2.32,
+      "title": "2 BHK Independent House - Puzhuthivakkam",
+      "bhk": "2 BHK",
+      "rent": 15000,
+      "maintenance": null,
+      "maintenance_text": "Not stated",
+      "total_rent": 15000,
+      "deposit": null,
+      "tenant": "Anyone",
+      "furnishing": "Semi Furnished",
+      "sqft": null,
+      "available": "01/10",
+      "posted_on": "Aug 30, 2026",
+      "url": "https://findghosla.com/flats-for-rent-in-adambakkam-chennai",
+      "cover_image": null,
+      "images": [],
+      "raw_image_count": 5,
+      "status": "leads_missing_deposit",
+      "notes": "Nearest target: Adambakkam (2.32 km). URL points to direct listing page where indexed, else locality page. Original FB CDN photo URLs expired (HTTP 403)."
+    }
+  ],
+  "excluded_findghosla_direct": [
+    {
+      "reason": "outside_radius_4.33km",
+      "locality_nearest": "Adambakkam",
+      "flat_unit": "Manappakkam",
+      "rent": 12000
+    },
+    {
+      "reason": "outside_radius_4.35km",
+      "locality_nearest": "Virugambakkam",
+      "flat_unit": "Kelambakam",
+      "rent": 7000
+    },
+    {
+      "reason": "outside_radius_5.25km",
+      "locality_nearest": "Guindy",
+      "flat_unit": "teynampet",
+      "rent": 10000
+    },
+    {
+      "reason": "ladies_only (Bachelor Female)",
+      "locality_nearest": "Velachery",
+      "flat_unit": "NAvins Jasmine Buds",
+      "rent": 15000
+    },
+    {
+      "reason": "deposit_over_50k (90000)",
+      "locality_nearest": "Virugambakkam",
+      "flat_unit": "Choudary Nagar 2 Street Kesavardhini Valasaravakkam Main Road",
+      "rent": 15000
+    },
+    {
+      "reason": "outside_radius_3.54km",
+      "locality_nearest": "Velachery",
+      "flat_unit": "Peregundi Chennai Tamil Nadu",
+      "rent": 12000
+    },
+    {
+      "reason": "ladies_only (Female)",
+      "locality_nearest": "Adambakkam",
+      "flat_unit": "Adambakkam near st Thomas mount railway station and metro station",
+      "rent": 12000
+    },
+    {
+      "reason": "family_only (Family)",
+      "locality_nearest": "Velachery",
+      "flat_unit": "Periyar Street",
+      "rent": 15000
+    },
+    {
+      "reason": "family_only (Family)",
+      "locality_nearest": "Velachery",
+      "flat_unit": "Periyar Street",
+      "rent": 15000
+    },
+    {
+      "reason": "outside_radius_3.08km",
+      "locality_nearest": "Virugambakkam",
+      "flat_unit": "No. 36",
+      "rent": 10000
+    },
+    {
+      "reason": "outside_radius_3.87km",
+      "locality_nearest": "Virugambakkam",
+      "flat_unit": "mogappair near Anna Nagar West extnn",
+      "rent": 10000
+    },
+    {
+      "reason": "outside_radius_5.39km",
+      "locality_nearest": "Saligramam",
+      "flat_unit": "Malaralayam",
+      "rent": 9000
+    },
+    {
+      "reason": "outside_radius_2.79km",
+      "locality_nearest": "Velachery",
+      "flat_unit": "Taramani/ Perungudi/ Thiruvanmaiyur",
+      "rent": 12000
+    },
+    {
+      "reason": "outside_radius_4.68km",
+      "locality_nearest": "Saligramam",
+      "flat_unit": "Chabbaria House",
+      "rent": 8500
+    },
+    {
+      "reason": "outside_radius_3.87km",
+      "locality_nearest": "Virugambakkam",
+      "flat_unit": "Mogappair",
+      "rent": 10000
+    },
+    {
+      "reason": "deposit_over_50k (100000)",
+      "locality_nearest": "Virugambakkam",
+      "flat_unit": "West KK Nagar",
+      "rent": 15000
+    }
+  ],
+  "nestriqo_nearby_within_3km": [],
+  "squareyards_target_under_15k": [],
+  "findghosla_ssr_itemlist_counts": {
+    "guindy": 15,
+    "adambakkam": 15,
+    "velachery": 15,
+    "virugambakkam": 18,
+    "saligramam": 18
+  }
+}

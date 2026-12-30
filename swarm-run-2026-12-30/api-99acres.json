@@ -1,0 +1,198 @@
+{
+  "site": "99acres",
+  "status": "BLOCKED",
+  "block_evidence": {
+    "url": "https://www.99acres.com/load/verifycaptcha?redirectionPath=%2Fproperty-for-rent-in-adambakkam-chennai-south-ffid-page-3",
+    "blocked_label": "reCAPTCHA challenge page (HTTP 200)",
+    "capture_id": "cmy9utdvd",
+    "requests_before_block": 4,
+    "action_taken": "Stopped immediately per safety rules; no CAPTCHA bypass, no login, no further requests."
+  },
+  "api_anything": {
+    "site": "99acres",
+    "op": "searchRent",
+    "spec_path": "C:/Users/rjaya/.api-anything/sites/99acres.json",
+    "min_tier": 1,
+    "extraction": "embedded window.__initialData__ -> srp.pageData.properties",
+    "params": [
+      "path:string"
+    ],
+    "example": "property-for-rent-in-velachery-chennai-south-ffid-page-2",
+    "example2": "property-for-rent-in-velachery-chennai-south-ffid-page-3",
+    "verified": false,
+    "verify_skipped_reason": "Stopped all requests after hitting /load/verifycaptcha on capture #5."
+  },
+  "captures": [
+    {
+      "capture": "cmy9unato",
+      "url": "https://www.99acres.com/property-for-rent-in-guindy-chennai-south-ffid?preference=B&budget_max=15000",
+      "total_reported": 0,
+      "page_number": "1",
+      "items": 0,
+      "unique_added": 0
+    },
+    {
+      "capture": "cmy9ur46v",
+      "url": "https://www.99acres.com/property-for-rent-in-velachery-chennai-south-ffid?budget_max=15000",
+      "total_reported": 287,
+      "page_number": "1",
+      "items": 25,
+      "unique_added": 25
+    },
+    {
+      "capture": "cmy9usel1",
+      "url": "https://www.99acres.com/property-for-rent-in-velachery-chennai-south-ffid-page-2",
+      "total_reported": 287,
+      "page_number": "2",
+      "items": 25,
+      "unique_added": 25
+    },
+    {
+      "capture": "cmy9uswn5",
+      "url": "https://www.99acres.com/property-for-rent-in-velachery-chennai-south-ffid-page-3",
+      "total_reported": 287,
+      "page_number": "3",
+      "items": 25,
+      "unique_added": 25
+    }
+  ],
+  "counts": {
+    "total_unique_raw_captured": 75,
+    "with_photos_raw_captured": 57,
+    "rent_le_15000_raw": 7,
+    "verified_active": 2,
+    "leads_missing_deposit": 1,
+    "excluded": {
+      "rent_gt_15000": 68,
+      "not_bachelor": 4
+    },
+    "by_locality": {
+      "Guindy": {
+        "status": "not_scraped_blocked_or_zero",
+        "note": "Captured cmy9unato with preference=B&budget_max=15000 returned 0 properties; retry stopped due to reCAPTCHA.",
+        "verified_active": 0,
+        "leads_missing_deposit": 0
+      },
+      "Adambakkam": {
+        "status": "blocked_by_recaptcha",
+        "note": "Attempt #1 timed out; attempt #2 (page 3) redirected to /load/verifycaptcha. Earlier a99-probe.jsonl had 25 page-1 text cards (no URLs/photos) with 4 rent<=15k leads.",
+        "verified_active": 0,
+        "leads_missing_deposit": 0
+      },
+      "Velachery": {
+        "status": "partial_pages_1_to_3_of_12",
+        "total_reported": 287,
+        "captured_unique": 75,
+        "verified_active": 2,
+        "leads_missing_deposit": 1,
+        "with_photos_qualified": 1
+      },
+      "Virugambakkam": {
+        "status": "not_attempted_due_to_recaptcha",
+        "verified_active": 0,
+        "leads_missing_deposit": 0
+      },
+      "Saligramam": {
+        "status": "not_attempted_due_to_recaptcha",
+        "verified_active": 0,
+        "leads_missing_deposit": 0
+      }
+    }
+  },
+  "verified_active": [
+    {
+      "source": "99acres",
+      "prop_id": "K96933350",
+      "locality": "Velachery",
+      "sub_locality": "Nehru Nagar,Velachery, Chennai",
+      "title": "1 Bedroom House for rent in Nehru Nagar,Velachery, Chennai",
+      "bhk": "1 BHK",
+      "rent": 8000,
+      "maintenance": null,
+      "maintenance_text": null,
+      "total_rent": 8000,
+      "deposit": 40000,
+      "deposit_type": "FIXED",
+      "tenant": "Family, Single Men, Single Women",
+      "tenant_codes": "SW,SM,FA",
+      "furnishing": "Unfurnished",
+      "sqft": null,
+      "available": "Immediate",
+      "posted_on": "Yesterday",
+      "posted_by": "Owner",
+      "society": null,
+      "lat": "12.994647",
+      "lon": "80.214548",
+      "url": "https://www.99acres.com/1-bhk-bedroom-independent-house-villa-for-rent-in-nehru-nagar-velachery-chennai-south-400-sqft-spid-K96933350",
+      "cover_image": null,
+      "images": [],
+      "description_snippet": "This unfurnished 1 bhk independent house in nehru nagar, velachery offers 400 sqft of well-Laid space with 1 bedroom and 1 bathroom. Ready for immediate rent, the 5-10 year old property includes 1 open parking spot. Situated near phoenix market city and multiple temples, it blends convenience with a",
+      "status": "verified_active"
+    },
+    {
+      "source": "99acres",
+      "prop_id": "S96697732",
+      "locality": "Velachery",
+      "sub_locality": "TNHB Colony, Velachery",
+      "title": "1 Bedroom House for rent in TNHB Colony, Velachery",
+      "bhk": "1 BHK",
+      "rent": 8000,
+      "maintenance": null,
+      "maintenance_text": null,
+      "total_rent": 8000,
+      "deposit": 40000,
+      "deposit_type": "FIXED",
+      "tenant": "Single Men",
+      "tenant_codes": "SM",
+      "furnishing": "Unfurnished",
+      "sqft": null,
+      "available": "Immediate",
+      "posted_on": "19th Dec, 2026",
+      "posted_by": "Owner",
+      "society": null,
+      "lat": "12.9914162153018",
+      "lon": "80.2114300656594",
+      "url": "https://www.99acres.com/1-bhk-bedroom-independent-house-villa-for-rent-in-tnhb-colony-chennai-south-600-sqft-spid-S96697732",
+      "cover_image": "https://imagecdn.99acres.com/media1/45323/9/906469555M-1797670029956.jpg",
+      "images": [
+        "https://imagecdn.99acres.com/media1/45323/9/906469555M-1797670029956.jpg",
+        "https://imagecdn.99acres.com/media1/45323/9/906469561M-1797670030295.jpg",
+        "https://imagecdn.99acres.com/media1/45323/9/906469559M-1797670030644.jpg",
+        "https://imagecdn.99acres.com/media1/45323/9/906469557M-1797670030479.jpg"
+      ],
+      "description_snippet": "Are you looking for a 1 bhk for rent? This spacious property is available for rent in velachery. It is near to ecr, omr, taramani, guindy it hub. St thomas mount railway station is less than 1km from the house. The velachery market is 10 mts from the house.",
+      "status": "verified_active"
+    }
+  ],
+  "leads_missing_deposit": [
+    {
+      "source": "99acres",
+      "prop_id": "H96888678",
+      "locality": "Velachery",
+      "sub_locality": "Baby Nagar, Velachery",
+      "title": "Studio Apartments / 1 RK Flats for rent in Baby Nagar, Velachery",
+      "bhk": "1 RK",
+      "rent": 8000,
+      "maintenance": null,
+      "maintenance_text": null,
+      "total_rent": 8000,
+      "deposit": null,
+      "deposit_type": null,
+      "tenant": "Single Men, Single Women",
+      "tenant_codes": "SW,SM",
+      "furnishing": "Semifurnished",
+      "sqft": 150,
+      "available": "Immediate",
+      "posted_on": "27th Dec, 2026",
+      "posted_by": "Owner",
+      "society": "1st Main Road, Baby Nagar",
+      "lat": "12.977962",
+      "lon": "80.228709",
+      "url": "https://www.99acres.com/studio-apartment-flat-for-rent-in-baby-nagar-chennai-south-150-sqft-spid-H96888678",
+      "cover_image": null,
+      "images": [],
+      "description_snippet": "This semi-Furnished 1 rk studio apartment on the 2nd floor of a low-Rise building offers 150 sqft of comfortable living in baby nagar, velachery, chennai south. Available from dec 28, 2026, the 5-10 year old property features one bedroom and one bathroom, close to several religious landmarks, making",
+      "status": "leads_missing_deposit"
+    }
+  ]
+}
