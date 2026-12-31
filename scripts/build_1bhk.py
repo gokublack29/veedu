@@ -11,6 +11,7 @@ DATA_DIR = ROOT / "data"
 INPUT_JSON = DATA_DIR / "verified_rentals.json"
 META_JSON = DATA_DIR / "metadata_1bhk.json"
 RECS_JSON = DATA_DIR / "recommended_1bhk.json"
+LOCS_JSON = DATA_DIR / "locations_1bhk.json"
 OUTPUT_HTML = ROOT / "verified_rentals.html"
 SNAPSHOT_DATE = date(2026, 12, 31)
 
@@ -123,6 +124,11 @@ def main() -> None:
     recs_data = json.loads(RECS_JSON.read_text(encoding="utf-8")) if RECS_JSON.exists() else {}
     recs_list = recs_data.get("recommendations", [])
     recs_by_id = {r["id"]: r for r in recs_list}
+    locs_by_id = (
+        {r["id"]: r for r in json.loads(LOCS_JSON.read_text(encoding="utf-8"))}
+        if LOCS_JSON.exists()
+        else {}
+    )
 
     items: list[dict] = []
     for x in raw:
@@ -140,6 +146,9 @@ def main() -> None:
 
         rec = recs_by_id.get(x["id"])
         meta = meta_by_id.get(x["id"], {})
+        loc = locs_by_id.get(x["id"], {})
+        sv_img_raw = loc.get("streetview_image")
+        sv_img = sv_img_raw.replace("\\", "/") if sv_img_raw and (ROOT / sv_img_raw).exists() else None
         live_active = meta.get("live_active")
         posted_source = meta.get("live_posted_on") or x.get("posted_on")
         iso, ym, raw_date = parse_posted_date(posted_source)
@@ -188,7 +197,15 @@ def main() -> None:
             "age": meta.get("property_age"),
             "water": meta.get("water_supply"),
             "btype": meta.get("building_type"),
-            "street": meta.get("street"),
+            "street": meta.get("street") or loc.get("street"),
+            "address": loc.get("address"),
+            "lat": loc.get("lat"),
+            "lng": loc.get("lng"),
+            "loc_precision": loc.get("precision"),
+            "street_view_url": loc.get("street_view_url"),
+            "google_maps_url": loc.get("google_maps_url"),
+            "sv_img": sv_img,
+            "sv_date": loc.get("streetview_date"),
             "amenities": meta.get("amenities") or [],
             "desc": meta.get("description"),
             "url": x.get("url") or "#",
@@ -469,6 +486,9 @@ h1 {{
   gap: 8px;
 }}
 .btn-secondary {{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-height: 36px;
   padding: 6px 10px;
   border-radius: 6px;
@@ -477,6 +497,7 @@ h1 {{
   color: var(--ink);
   font-size: 0.8125rem;
   font-weight: 600;
+  text-decoration: none;
   cursor: pointer;
   position: relative;
   transition: transform 150ms var(--ease-out), border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
@@ -879,6 +900,43 @@ main {{
   flex-shrink: 0;
   transition: color 160ms var(--ease-out);
 }}
+.card-footer .footer-links {{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}}
+.card-footer .sv-link {{
+  color: var(--muted);
+  font-weight: 500;
+}}
+.dlg-sv {{
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--surface-alt);
+}}
+.dlg-sv img {{
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+}}
+.dlg-sv-cap {{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}}
+.dlg-sv-cap a {{
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}}
 
 .more-wrap {{
   display: flex;
@@ -1033,9 +1091,10 @@ dialog#viewer[open] {{
 }}
 .dlg-foot {{
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
-  gap: 12px;
+  gap: 10px;
 }}
 .btn-primary {{
   display: inline-flex;
@@ -1170,7 +1229,7 @@ button:active,
     <ul class="caveats-list">
       <li>Sharing rooms, PGs, 1RKs, 2BHKs, and 3BHK+ ads are removed from this view.</li>
       <li>Rent and deposit numbers come directly from the source sites; call the owner to confirm availability and final terms.</li>
-      <li>Localities and distances are approximate area centres, not exact street addresses.</li>
+      <li>Map pins are exact for most NoBroker, Magicbricks, and 99acres ads; OLX, Housing.com, and FindGhosla pins mark area centres.</li>
       <li>Some ads list unusually low rents or Rs 1 deposits as placeholders; check the original post before visiting.</li>
     </ul>
     <p class="footer-line">Veedu snapshot built Dec 31, 2026 from NoBroker, OLX, Housing.com, Magicbricks, 99acres, and FindGhosla. Not a broker or listing platform.</p>
@@ -1193,7 +1252,16 @@ button:active,
     <div class="amenity-row" id="dlg-amenities" hidden></div>
     <p class="dlg-desc" id="dlg-desc" hidden></p>
     <p class="dlg-obs" id="dlg-obs" hidden></p>
+    <figure class="dlg-sv" id="dlg-sv" style="margin:0" hidden>
+      <img id="dlg-sv-img" src="" alt="Google Street View" loading="lazy">
+      <figcaption class="dlg-sv-cap">
+        <span id="dlg-sv-label">Google Street View</span>
+        <a id="dlg-sv-open" href="#" target="_blank" rel="noopener noreferrer">Open interactive view</a>
+      </figcaption>
+    </figure>
     <div class="dlg-foot">
+      <a class="btn-secondary" id="dlg-maps" href="#" target="_blank" rel="noopener noreferrer" hidden>Google Maps</a>
+      <a class="btn-secondary" id="dlg-streetview" href="#" target="_blank" rel="noopener noreferrer" hidden>Street View</a>
       <a class="btn-primary" id="dlg-link" href="#" target="_blank" rel="noopener noreferrer">Open original ad</a>
     </div>
   </div>
@@ -1290,6 +1358,18 @@ function fmtRole(item) {{
   return "Unknown";
 }}
 
+function fmtPinPrecision(p) {{
+  if (p === "exact_listing") return "Exact pin";
+  if (p === "street_geocode") return "Street geocode";
+  if (p === "locality_centroid") return "Area centre";
+  return "Check ad";
+}}
+
+function svTitle(item) {{
+  if (item.lat === null || item.lat === undefined || item.lng === null || item.lng === undefined) return "Open Street View";
+  return fmtPinPrecision(item.loc_precision) + " (" + Number(item.lat).toFixed(5) + ", " + Number(item.lng).toFixed(5) + ")";
+}}
+
 function renderRecs() {{
   const grid = document.getElementById("recs-grid");
   const picks = DATA.filter(x => x.rec_rank !== null).sort((a, b) => a.rec_rank - b.rec_rank);
@@ -1325,8 +1405,9 @@ function renderRecs() {{
         <p class="rec-note">${{esc(noteText)}}</p>
         <div class="rec-actions">
           <span class="loc-meta">${{esc(locLine)}}</span>
-          <div style="display:flex;gap:10px;align-items:center;">
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;">
             <button type="button" class="btn-secondary" data-open="${{esc(item.id)}}" data-idx="0">View photos</button>
+            ${{item.street_view_url ? `<a class="btn-secondary" href="${{esc(item.street_view_url)}}" target="_blank" rel="noopener noreferrer" title="${{esc(svTitle(item))}}">Street View</a>` : ""}}
             <a class="btn-link" href="${{esc(item.url)}}" target="_blank" rel="noopener noreferrer">Open ad</a>
           </div>
         </div>
@@ -1439,7 +1520,10 @@ function render() {{
         ${{item.role === "broker" || item.role === "agent" ? `<div class="warn-note">${{fmtRole(item)}} listing${{item.pub_phone ? " - public phone: " + esc(item.pub_phone) : ""}}. Check brokerage fee.</div>` : ""}}
         <div class="card-footer">
           <span class="loc-meta">${{esc(locLine)}}</span>
-          <a href="${{esc(item.url)}}" target="_blank" rel="noopener noreferrer">Open ad on ${{esc(item.source)}}</a>
+          <div class="footer-links">
+            ${{item.street_view_url ? `<a class="sv-link" href="${{esc(item.street_view_url)}}" target="_blank" rel="noopener noreferrer" title="${{esc(svTitle(item))}}">Street View</a>` : ""}}
+            <a href="${{esc(item.url)}}" target="_blank" rel="noopener noreferrer">Open ad on ${{esc(item.source)}}</a>
+          </div>
         </div>
       </div>
     </article>`;
@@ -1551,6 +1635,8 @@ function openViewer(id, idx) {{
     ${{item.facing ? `<div class="fact"><dt>Facing</dt><dd>${{esc(item.facing)}}</dd></div>` : ""}}
     ${{item.age !== null && item.age !== undefined ? `<div class="fact"><dt>Age</dt><dd>${{esc(item.age)}} yrs</dd></div>` : ""}}
     ${{item.btype ? `<div class="fact"><dt>Type</dt><dd>${{esc(item.btype)}}</dd></div>` : ""}}
+    ${{item.lat !== null && item.lat !== undefined && item.lng !== null && item.lng !== undefined ? `<div class="fact"><dt>Map pin</dt><dd>${{esc(fmtPinPrecision(item.loc_precision))}}</dd></div>` : ""}}
+    ${{item.street ? `<div class="fact"><dt>Street</dt><dd>${{esc(item.street)}}</dd></div>` : ""}}
     <div class="fact"><dt>Source</dt><dd>${{esc(item.source)}}</dd></div>`;
   const amEl = document.getElementById("dlg-amenities");
   if (item.amenities && item.amenities.length) {{
@@ -1575,6 +1661,32 @@ function openViewer(id, idx) {{
     obs.textContent = "Note: " + item.note;
   }} else {{
     obs.hidden = true;
+  }}
+  const svWrap = document.getElementById("dlg-sv");
+  if (item.sv_img && item.street_view_url) {{
+    svWrap.hidden = false;
+    const svImg = document.getElementById("dlg-sv-img");
+    svImg.src = item.sv_img;
+    svImg.alt = "Google Street View near " + item.title;
+    document.getElementById("dlg-sv-label").textContent = "Google Street View" + (item.sv_date ? " - " + item.sv_date : "") + " (" + fmtPinPrecision(item.loc_precision) + ")";
+    document.getElementById("dlg-sv-open").href = item.street_view_url;
+  }} else {{
+    svWrap.hidden = true;
+  }}
+  const mapsLink = document.getElementById("dlg-maps");
+  if (item.google_maps_url) {{
+    mapsLink.hidden = false;
+    mapsLink.href = item.google_maps_url;
+  }} else {{
+    mapsLink.hidden = true;
+  }}
+  const svLink = document.getElementById("dlg-streetview");
+  if (item.street_view_url) {{
+    svLink.hidden = false;
+    svLink.href = item.street_view_url;
+    svLink.title = svTitle(item);
+  }} else {{
+    svLink.hidden = true;
   }}
   const link = document.getElementById("dlg-link");
   link.href = item.url;

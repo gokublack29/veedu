@@ -1,0 +1,350 @@
+{
+  "commit_sha": "ac8800f",
+  "method": "Extracted top 10 shortlisted 1BHK listings (rec_rank 1..10) from verified_rentals.html; fetched NoBroker detail pages for exact embedded lat/lng (8/10) with Nominatim fallback (veedu-rental-explorer/1.0, >=1.15s delay) for #2 and #3; verified real Google Street View pano availability via ego-browser without CAPTCHAs/keys and saved rendered screenshots; queried open street-level APIs (api.kartaview.org, Panoramax, Wikimedia Commons geosearch, Mapillary unauthenticated probe).",
+  "sources_tested": {
+    "google_maps_street_view_url": {
+      "works_without_key": true,
+      "captcha_or_login_gate": false,
+      "coverage": "10/10 real Street View panos (Jan 2025 - Apr 2026) verified and captured in ego-browser",
+      "note": "Direct URL https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={lat},{lng} redirects cleanly to the nearest pano with panoId and capture date."
+    },
+    "kartaview_api_v2": {
+      "endpoint": "https://api.kartaview.org/2.0/photo/",
+      "works_without_key": true,
+      "captcha_or_login_gate": false,
+      "coverage": "3/10 listings had nearby photos within 250m (9 photos total: #2=6, #7=1, #10=2, dated 2020-2021)",
+      "note": "Legacy domain api.openstreetcam.org fails SSL hostname verification; api.kartaview.org works cleanly with HTTP 200 and no API key."
+    },
+    "wikimedia_commons_geosearch": {
+      "endpoint": "https://commons.wikimedia.org/w/api.php",
+      "works_without_key": true,
+      "captcha_or_login_gate": false,
+      "coverage": "2/10 listings had nearby geotagged files within 300m (#1=1, #5=1)",
+      "note": "Open API, low coverage for residential streets."
+    },
+    "panoramax_api": {
+      "endpoint": "https://api.panoramax.xyz/api/search",
+      "works_without_key": true,
+      "captcha_or_login_gate": false,
+      "coverage": "0/10 listings had imagery within ~250m bbox",
+      "note": "API responds HTTP 200 cleanly without keys, but has no Chennai coverage at these 10 points."
+    },
+    "mapillary_graph_api": {
+      "endpoint": "https://graph.mapillary.com/images",
+      "works_without_key": false,
+      "captcha_or_login_gate": false,
+      "coverage": "Blocked (requires OAuth 2.0 access token)",
+      "note": "Returned HTTP 500 with MLYApiException code 190: 'Invalid OAuth 2.0 Access Token'."
+    }
+  },
+  "coverage_summary": {
+    "total_shortlisted": 10,
+    "exact_listing_coords": 8,
+    "street_geocode_coords": 1,
+    "locality_centroid_coords": 1,
+    "google_streetview_available": 10,
+    "google_streetview_captured_pngs": 10,
+    "listings_with_kartaview_photos": 3,
+    "total_kartaview_photos": 9,
+    "listings_with_wikimedia_photos": 2,
+    "total_wikimedia_photos": 2,
+    "total_nearby_open_photos": 11
+  },
+  "listings": [
+    {
+      "id": "nb-ff80818168f64a740168f64fb4360390",
+      "rec_rank": 1,
+      "locality": "Velachery",
+      "street": "Ram Nagar,  Near Flintoclass preschool",
+      "lat": 12.974171847242301,
+      "lng": 80.21522517786727,
+      "precision": "exact_listing",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.974171847242301,80.21522517786727",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.974171847242301,80.21522517786727",
+      "streetview_available": true,
+      "streetview_pano_id": "lLv6COcKI0HMp892k5Cx1w",
+      "streetview_date": "Mar 2026",
+      "streetview_location_title": "8 1st St",
+      "nearby_street_photos": [
+        {
+          "source": "wikimedia_commons",
+          "id": "89302729",
+          "title": "File:Kolam Tamil Tradition .jpg",
+          "date": "2020-04-20T18:33:02Z",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Kolam_Tamil_Tradition_.jpg/960px-Kolam_Tamil_Tradition_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kolam_Tamil_Tradition_.jpg",
+          "width": 640,
+          "height": 853
+        }
+      ],
+      "captured_image_path": "data/streetview/gsv_rank01.png",
+      "note": "nobroker_json_latitude_longitude (status=200); GSV pano=lLv6COcKI0HMp892k5Cx1w date=Mar 2026 title='8 1st St - Google Maps'; Wikimedia=1 nearby geotagged files within 300m; saved_png_bytes=1455611"
+    },
+    {
+      "id": "nb-8a9ff3848a30e73c018a31ac40c64146",
+      "rec_rank": 2,
+      "locality": "Virugambakkam",
+      "street": "Selliamman Nagar, near Pavitra Chickens",
+      "lat": 13.0688386,
+      "lng": 80.1838987,
+      "precision": "locality_centroid",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0688386,80.1838987",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0688386,80.1838987",
+      "streetview_available": true,
+      "streetview_pano_id": "HCzJr3lb96jMGNnH2KqpjQ",
+      "streetview_date": "Apr 2026",
+      "streetview_location_title": "Mosque St",
+      "nearby_street_photos": [
+        {
+          "source": "kartaview",
+          "id": "602228674",
+          "lat": 13.070626,
+          "lng": 80.18317,
+          "date": "2020-03-16 06:36:00.000",
+          "heading": "0",
+          "distance_m": "8.14",
+          "url": "https://storage13.openstreetcam.org/files/photo/2020/3/16/lth/2090418_7_08669_24.jpg"
+        },
+        {
+          "source": "kartaview",
+          "id": "1094721346",
+          "lat": 13.070715,
+          "lng": 80.18312,
+          "date": "2020-09-17 10:50:10.000",
+          "heading": "68.39",
+          "distance_m": "0.00",
+          "url": "https://storage13.openstreetcam.org/files/photo/2020/9/17/lth/3036510_a87f32704e075d43c6a69260be361eef.jpg"
+        },
+        {
+          "source": "kartaview",
+          "id": "1099052930",
+          "lat": 13.070649,
+          "lng": 80.1831,
+          "date": "2020-09-20 05:03:55.000",
+          "heading": "246.92",
+          "distance_m": "0.00",
+          "url": "https://storage13.openstreetcam.org/files/photo/2020/9/20/lth/3054602_e0c448ff4af3b5b87c81bf2119b72a4c.jpg"
+        },
+        {
+          "source": "kartaview",
+          "id": "1200798333",
+          "lat": 13.070765,
+          "lng": 80.183182,
+          "date": "2020-12-07 05:57:18.000",
+          "heading": "65.96",
+          "distance_m": "0.00",
+          "url": "https://storage13.openstreetcam.org/files/photo/2020/12/7/lth/3316469_763398c24eea9bf498e7e2058235cf6e.jpg"
+        },
+        {
+          "source": "kartaview",
+          "id": "1276043145",
+          "lat": 13.070699,
+          "lng": 80.183089,
+          "date": "2021-04-12 04:44:05.000",
+          "heading": "66.87",
+          "distance_m": "0.00",
+          "url": "https://storage13.openstreetcam.org/files/photo/2021/4/17/lth/3512089_648b9_607abdd53ad8a.jpg"
+        },
+        {
+          "source": "kartaview",
+          "id": "1322156817",
+          "lat": 13.070721,
+          "lng": 80.183181,
+          "date": "2021-06-10 12:35:09.000",
+          "heading": "68.73",
+          "distance_m": "25.88",
+          "url": "https://storage13.openstreetcam.org/files/photo/2021/6/13/lth/3662233_e5dfe_60c62f6e8dc81.jpg"
+        }
+      ],
+      "captured_image_path": "data/streetview/gsv_rank02.png",
+      "note": "no_coords_in_html (status=200, bytes=25527); nominatim_locality='Nerkundram, Zone 11 Valasaravakkam, Chennai, Chennai Metropolitan Area, Maduravoyal, Chennai Distric'; GSV pano=HCzJr3lb96jMGNnH2KqpjQ date=Apr 2026 title='Mosque St - Google Maps'; KartaView=6 nearby photos within 250m; saved_png_bytes=1046078"
+    },
+    {
+      "id": "nb-8a9f865c71f60b7f0171fd91a4be2ef1",
+      "rec_rank": 3,
+      "locality": "Velachery",
+      "street": "Lakshmi Nagar velachery",
+      "lat": 12.9854291,
+      "lng": 80.212138,
+      "precision": "street_geocode",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9854291,80.212138",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9854291,80.212138",
+      "streetview_available": true,
+      "streetview_pano_id": "ek8baEaONX3cGAdeKwrxXw",
+      "streetview_date": "Jan 2025",
+      "streetview_location_title": "38 EB colony First St",
+      "nearby_street_photos": [],
+      "captured_image_path": "data/streetview/gsv_rank03.png",
+      "note": "no_coords_in_html (status=200, bytes=24777); nominatim_street='Lakshmi Hayagriva Nagar, Ward 177, Zone 13 Adyar, Chennai, Chennai Metropolitan Area, Velachery, Che'; GSV pano=ek8baEaONX3cGAdeKwrxXw date=Jan 2025 title='38 EB colony First St - Google Maps'; saved_png_bytes=1271854"
+    },
+    {
+      "id": "nb-8a9fa183957286dd0195736423ec0511",
+      "rec_rank": 4,
+      "locality": "Velachery",
+      "street": "Dandeeshwaram Main Rd, near Dhandeeswaram church",
+      "lat": 12.982639614730594,
+      "lng": 80.22296309577771,
+      "precision": "exact_listing",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.982639614730594,80.22296309577771",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.982639614730594,80.22296309577771",
+      "streetview_available": true,
+      "streetview_pano_id": "9Wm7I7eM5jHpe3jNNWWAqQ",
+      "streetview_date": "Mar 2026",
+      "streetview_location_title": "50 Dandeeshwaram Main Rd",
+      "nearby_street_photos": [],
+      "captured_image_path": "data/streetview/gsv_rank04.png",
+      "note": "nobroker_json_latitude_longitude (status=200); GSV pano=9Wm7I7eM5jHpe3jNNWWAqQ date=Mar 2026 title='50 Dandeeshwaram Main Rd - Google Maps'; saved_png_bytes=1254540"
+    },
+    {
+      "id": "nb-8aa9a86c9e88c0b1019e88ec38b00e5c",
+      "rec_rank": 5,
+      "locality": "Guindy",
+      "street": "Ramapuram, Narasinga Colony, near Sky MEN`S HOSTEL",
+      "lat": 13.003203079684814,
+      "lng": 80.20978490478146,
+      "precision": "exact_listing",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.003203079684814,80.20978490478146",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.003203079684814,80.20978490478146",
+      "streetview_available": true,
+      "streetview_pano_id": "wZr4cNRdelnJAqNQkzSZEw",
+      "streetview_date": "Mar 2025",
+      "streetview_location_title": "8 1st Cross St",
+      "nearby_street_photos": [
+        {
+          "source": "wikimedia_commons",
+          "id": "72254573",
+          "title": "File:Chennai city seen from aeroplane.jpg",
+          "date": "2018-09-02T03:22:32Z",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chennai_city_seen_from_aeroplane.jpg/960px-Chennai_city_seen_from_aeroplane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Chennai_city_seen_from_aeroplane.jpg",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "captured_image_path": "data/streetview/gsv_rank05.png",
+      "note": "nobroker_json_latitude_longitude (status=200); GSV pano=wZr4cNRdelnJAqNQkzSZEw date=Mar 2025 title='8 1st Cross St - Google Maps'; Wikimedia=1 nearby geotagged files within 300m; saved_png_bytes=1300483"
+    },
+    {
+      "id": "nb-8aa9b5259c1c4e0a019c1cbe95a11d85",
+      "rec_rank": 6,
+      "locality": "Virugambakkam",
+      "street": "7,Rajiv Nagar, 1st, street, Mettukuppam, Chennai-600207",
+      "lat": 13.05603,
+      "lng": 80.1802,
+      "precision": "exact_listing",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05603,80.1802",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05603,80.1802",
+      "streetview_available": true,
+      "streetview_pano_id": "sNI5FVe_emdmIms6_wVUVg",
+      "streetview_date": "Apr 2026",
+      "streetview_location_title": "2 Ottrai Vaadai St",
+      "nearby_street_photos": [],
+      "captured_image_path": "data/streetview/gsv_rank06.png",
+      "note": "nobroker_json_latitude_longitude (status=200); GSV pano=sNI5FVe_emdmIms6_wVUVg date=Apr 2026 title='2 Ottrai Vaadai St - Google Maps'; saved_png_bytes=1357645"
+    },
+    {
+      "id": "nb-8a9fac838b9965ec018b9a7c34c96795",
+      "rec_rank": 7,
+      "locality": "Virugambakkam",
+      "street": "ramapuram main road near Kamarajar Salai",
+      "lat": 13.03161776995491,
+      "lng": 80.188636424809,
+      "precision": "exact_listing",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03161776995491,80.188636424809",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03161776995491,80.188636424809",
+      "streetview_available": true,
+      "streetview_pano_id": "sOSTdZEDiokwkXmFzRPKzg",
+      "streetview_date": "Mar 2026",
+      "streetview_location_title": "76 Kamarajar Salai",
+      "nearby_street_photos": [
+        {
+          "source": "kartaview",
+          "id": "1276041249",
+          "lat": 13.031545,
+          "lng": 80.18858,
+          "date": "2021-04-11 11:57:04.000",
+          "heading": "86.74",
+          "distance_m": "0.00",
+          "url": "https://storage13.openstreetcam.org/files/photo/2021/4/17/lth/3512085_caeb0_607abd8b9fa2c.jpg"
+        }
+      ],
+      "captured_image_path": "data/streetview/gsv_rank07.png",
+      "note": "nobroker_json_latitude_longitude (status=200); GSV pano=sOSTdZEDiokwkXmFzRPKzg date=Mar 2026 title='76 Kamarajar Salai - Google Maps'; KartaView=1 nearby photos within 250m; saved_png_bytes=1135072"
+    },
+    {
+      "id": "nb-8aa9a4afa2a0f65001a2a18a11c5374a",
+      "rec_rank": 8,
+      "locality": "Velachery",
+      "street": "mosque",
+      "lat": 12.9909469,
+      "lng": 80.2119136,
+      "precision": "exact_listing",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9909469,80.2119136",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9909469,80.2119136",
+      "streetview_available": true,
+      "streetview_pano_id": "dOMI-rtCj4QzRzYH1yeA7w",
+      "streetview_date": "Mar 2025",
+      "streetview_location_title": "1387 10th St",
+      "nearby_street_photos": [],
+      "captured_image_path": "data/streetview/gsv_rank08.png",
+      "note": "nobroker_json_latitude_longitude (status=200); GSV pano=dOMI-rtCj4QzRzYH1yeA7w date=Mar 2025 title='1387 10th St - Google Maps'; saved_png_bytes=1349042"
+    },
+    {
+      "id": "nb-8aa9ae929c5fae35019c5fea2b3a17f6",
+      "rec_rank": 9,
+      "locality": "Velachery",
+      "street": "Throwpathi Amman Koil st, Thaj Motton And Chicken Stall",
+      "lat": 12.98818023258984,
+      "lng": 80.22020325064659,
+      "precision": "exact_listing",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98818023258984,80.22020325064659",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98818023258984,80.22020325064659",
+      "streetview_available": true,
+      "streetview_pano_id": "VwpOTWQhKlcnVk8MrSNK4w",
+      "streetview_date": "Mar 2026",
+      "streetview_location_title": "66 Throwpathy Amman Koil St",
+      "nearby_street_photos": [],
+      "captured_image_path": "data/streetview/gsv_rank09.png",
+      "note": "nobroker_json_latitude_longitude (status=200); GSV pano=VwpOTWQhKlcnVk8MrSNK4w date=Mar 2026 title='66 Throwpathy Amman Koil St - Google Maps'; saved_png_bytes=1223661"
+    },
+    {
+      "id": "nb-8a9fad828460feeb0184615718ba37cd",
+      "rec_rank": 10,
+      "locality": "Adambakkam",
+      "street": "Police station  19 street neuru colony",
+      "lat": 12.9830781,
+      "lng": 80.1847155,
+      "precision": "exact_listing",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9830781,80.1847155",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9830781,80.1847155",
+      "streetview_available": true,
+      "streetview_pano_id": "LXzx7nT7hy5fwupcqozUig",
+      "streetview_date": "Mar 2025",
+      "streetview_location_title": "12 19th St Nehru Colony",
+      "nearby_street_photos": [
+        {
+          "source": "kartaview",
+          "id": "1276124725",
+          "lat": 12.981128,
+          "lng": 80.185188,
+          "date": "2021-04-14 03:54:21.000",
+          "heading": "242.84",
+          "distance_m": "0.00",
+          "url": "https://storage13.openstreetcam.org/files/photo/2021/4/17/lth/3512161_8de80_607acb57852b0.jpg"
+        },
+        {
+          "source": "kartaview",
+          "id": "1324151709",
+          "lat": 12.981119,
+          "lng": 80.185201,
+          "date": "2021-06-18 10:51:11.000",
+          "heading": "240.31",
+          "distance_m": "0.00",
+          "url": "https://storage13.openstreetcam.org/files/photo/2021/6/18/lth/3675525_d2007_60ccabdea1002.jpg"
+        }
+      ],
+      "captured_image_path": "data/streetview/gsv_rank10.png",
+      "note": "nobroker_json_latitude_longitude (status=200); GSV pano=LXzx7nT7hy5fwupcqozUig date=Mar 2025 title='12 19th St Nehru Colony - Google Maps'; KartaView=2 nearby photos within 250m; saved_png_bytes=1235635"
+    }
+  ]
+}
