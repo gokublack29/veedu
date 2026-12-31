@@ -99,172 +99,8 @@
   "recommendations": [
     {
       "rank": 1,
-      "id": "nb-8aa9ae929c5fae35019c5fea2b3a17f6",
-      "tier": "Best build quality in target locality",
-      "title": "1 BHK House for Rent  In 52, Throwpathy Amman Koil 1st St, Lakshmi Puram, Velachery, Chennai, Tamil Nadu 600042, India",
-      "locality": "Velachery",
-      "sub_locality": "52, Throwpathy Amman Koil 1st St, Lakshmi Puram, Velachery, Chennai, Tamil Nadu 600042, India",
-      "scope": "target",
-      "dist_km": 0.78,
-      "rent": 14000,
-      "maintenance": 0,
-      "total_rent": 14000,
-      "deposit": 30000,
-      "sqft": "500 sqft",
-      "furnishing": "Unfurnished",
-      "tenant": "Male",
-      "posted_raw": "Dec 27, 2026",
-      "posted_iso": "2026-12-27",
-      "relative_date": "4d ago",
-      "status": "verified_active",
-      "source": "NoBroker",
-      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-52-throwpathy-amman-koil-1st-st-lakshmi-puram-velachery-chennai-tamil-nadu-600042-india-chennai-for-rs-14000/8aa9ae929c5fae35019c5fea2b3a17f6/detail",
-      "cover_image": "https://images.nobroker.in/images/8aa9ae929c5fae35019c5fea2b3a17f6/8aa9ae929c5fae35019c5fea2b3a17f6_16445_enhance_large.jpg",
-      "gallery_count": 17,
-      "strengths": [
-        "Verified active in target Velachery (0.78 km)",
-        "Low deposit (Rs.30,000, ~2.1x rent) for Velachery",
-        "17 gallery photos and fresh posting (4d ago)"
-      ],
-      "caveats": [
-        "Higher rent (Rs.14,000/mo) and unfurnished",
-        "Listed for Male tenants only",
-        "Open kitchen shelves only (no closed cabinets)"
-      ],
-      "image_files_inspected": [
-        "c04_3a17f6_0.jpg",
-        "c04_3a17f6_1.jpg"
-      ],
-      "image_observations": "Clean, fresh cream paint and polished dark maroon/grey granite slab flooring. Bright kitchen with sliding grilled window directly above the counter for ventilation, stainless steel sink, and checkered beige backsplash. Minor dust on counter needs a wipe. NoBroker watermark present; no dampness or wall stains seen.",
-      "available": "Nov 30, 2026"
-    },
-    {
-      "rank": 2,
-      "id": "nb-8a9fac838b9965ec018b9a7c34c96795",
-      "tier": "Best overall space and interior finish",
-      "title": "1 BHK House for Rent  In Ramapuram",
-      "locality": "Virugambakkam",
-      "sub_locality": "Ramapuram",
-      "scope": "nearby",
-      "dist_km": 2.43,
-      "rent": 12000,
-      "maintenance": 0,
-      "total_rent": 12000,
-      "deposit": 50000,
-      "sqft": "800 sqft",
-      "furnishing": "Semi-furnished",
-      "tenant": "Male",
-      "posted_raw": "Dec 17, 2026",
-      "posted_iso": "2026-12-17",
-      "relative_date": "2w ago",
-      "status": "verified_active",
-      "source": "NoBroker",
-      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-ramapuram-chennai-for-rs-12000/8a9fac838b9965ec018b9a7c34c96795/detail",
-      "cover_image": "https://images.nobroker.in/images/8a9fac838b9965ec018b9a7c34c96795/8a9fac838b9965ec018b9a7c34c96795_66192_661304_large.jpg",
-      "gallery_count": 5,
-      "strengths": [
-        "Large 800 sqft 1BHK at Rs.12,000/mo (Rs.15/sqft)",
-        "Semi-furnished with ceiling fan and crisp vitrified tiles",
-        "Verified active in Ramapuram (2.43 km from Virugambakkam)"
-      ],
-      "caveats": [
-        "Deposit is Rs.50,000 (~4.2x rent)",
-        "Posted 2 weeks ago (2026-12-17), verify availability",
-        "Listed for Male tenants only"
-      ],
-      "image_files_inspected": [
-        "c19_c96795_0.jpg",
-        "c19_c96795_1.jpg"
-      ],
-      "image_observations": "Spotless glossy pale beige vitrified tiles, fresh orange accent wall in entry corridor, carved wooden door, and bright tube light. Bedroom feels airy and spacious with a ceiling fan, large grilled wooden window, crisp white and lavender walls, and clean skirting. Zero clutter, zero water stains.",
-      "available": "Dec 23, 2026"
-    },
-    {
-      "rank": 3,
-      "id": "nb-8aa9a86c9e88c0b1019e88ec38b00e5c",
-      "tier": "Best value in target locality",
-      "title": "1 BHK House for Rent  In Guindy",
-      "locality": "Guindy",
-      "sub_locality": "Guindy",
-      "scope": "target",
-      "dist_km": 1.24,
-      "rent": 10000,
-      "maintenance": 500,
-      "total_rent": 10500,
-      "deposit": 40000,
-      "sqft": "450 sqft",
-      "furnishing": "Unfurnished",
-      "tenant": "Male",
-      "posted_raw": "Dec 29, 2026",
-      "posted_iso": "2026-12-29",
-      "relative_date": "2d ago",
-      "status": "verified_active",
-      "source": "NoBroker",
-      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-guindy-chennai-for-rs-10000/8aa9a86c9e88c0b1019e88ec38b00e5c/detail",
-      "cover_image": "https://images.nobroker.in/images/8aa9a86c9e88c0b1019e88ec38b00e5c/8aa9a86c9e88c0b1019e88ec38b00e5c_30463_441814_large.jpg",
-      "gallery_count": 14,
-      "strengths": [
-        "Very fresh verified listing (2d ago) in target Guindy (1.24 km)",
-        "Balanced rent (Rs.10,500) and Rs.40,000 deposit",
-        "14 gallery photos for thorough inspection"
-      ],
-      "caveats": [
-        "Unfurnished and compact 450 sqft",
-        "Listed for Male tenants only",
-        "Narrow alcove kitchen without closed cabinets"
-      ],
-      "image_files_inspected": [
-        "c03_b00e5c_0.jpg",
-        "c03_b00e5c_1.jpg"
-      ],
-      "image_observations": "Fresh cream/off-white walls, bright natural daylight through a grilled wooden window facing a green tree, glossy patterned beige floor tiles, and clean skirting. Kitchen alcove has a black stone sink, granite counter, and clean tiled backsplash. Neat, uncluttered, and well-maintained.",
-      "available": "Dec 28, 2026"
-    },
-    {
-      "rank": 4,
-      "id": "nb-8a9fad828460feeb0184615718ba37cd",
-      "tier": "Best kitchen and open tenant policy",
-      "title": "1 BHK House for Rent  In 19th Street Nehru Colony",
-      "locality": "Adambakkam",
-      "sub_locality": "19th Street Nehru Colony",
-      "scope": "nearby",
-      "dist_km": 2.24,
-      "rent": 14000,
-      "maintenance": 300,
-      "total_rent": 14300,
-      "deposit": 50000,
-      "sqft": "600 sqft",
-      "furnishing": "Fully furnished",
-      "tenant": "Anyone",
-      "posted_raw": "Dec 29, 2026",
-      "posted_iso": "2026-12-29",
-      "relative_date": "2d ago",
-      "status": "verified_active",
-      "source": "NoBroker",
-      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-19th-street-nehru-colony-chennai-for-rs-14000/8a9fad828460feeb0184615718ba37cd/detail",
-      "cover_image": "https://images.nobroker.in/images/8a9fad828460feeb0184615718ba37cd/8a9fad828460feeb0184615718ba37cd_74095_317108_large.jpg",
-      "gallery_count": 3,
-      "strengths": [
-        "Open to Anyone (no gender/family restriction)",
-        "Very fresh (2d ago) near Adambakkam (Nehru Colony, 2.24 km)",
-        "600 sqft with closed lower kitchen cabinets"
-      ],
-      "caveats": [
-        "Highest rent in shortlist (Rs.14,300/mo) and Rs.50,000 deposit",
-        "Verify 'Fully furnished' claim: inspected shots look closer to semi-furnished",
-        "Chipped laminate on bookshelf and door frame"
-      ],
-      "image_files_inspected": [
-        "c18_ba37cd_0.jpg",
-        "c18_ba37cd_1.jpg"
-      ],
-      "image_observations": "Very practical, bright kitchen with L-shaped black granite counter, closed lower cabinets, stainless sink, dual taps, white textured backsplash, and sliding grilled window. Room shows clean grey vitrified tiles and off-white walls, but particle-board shelving and door frame have visible peeling veneer and a looped cable on the wall.",
-      "available": "Sep 28, 2025"
-    },
-    {
-      "rank": 5,
       "id": "nb-8a9ff3848a30e73c018a31ac40c64146",
-      "tier": "Best budget large-space pick for anyone",
+      "tier": "Best overall value, space, and metadata",
       "title": "1 BHK House for Rent  In Nerkundram",
       "locality": "Virugambakkam",
       "sub_locality": "Nerkundram",
@@ -300,53 +136,15 @@
         "c08_c64146_1.jpg"
       ],
       "image_observations": "Older terrazzo flooring in clean condition, built-in concrete wall shelves, and grilled window letting in daylight. Walls are painted bright sky blue in one room and light green in the next. No dampness, mold, or clutter visible; generous room proportions.",
-      "available": "Dec 25, 2026"
+      "available": "Dec 25, 2026",
+      "meta_score": 84,
+      "live_active": true,
+      "listed_by_role": "owner"
     },
     {
-      "rank": 6,
-      "id": "nb-8aa9a4afa2a0f65001a2a18a11c5374a",
-      "tier": "Clean target Velachery mid-budget backup",
-      "title": "1 BHK House for Rent  In Tnhb Colony, Velachery",
-      "locality": "Velachery",
-      "sub_locality": "TNHB Colony, Velachery",
-      "scope": "target",
-      "dist_km": 0.84,
-      "rent": 12000,
-      "maintenance": 0,
-      "total_rent": 12000,
-      "deposit": 50000,
-      "sqft": "442 sqft",
-      "furnishing": "Semi-furnished",
-      "tenant": "Male",
-      "posted_raw": "Dec 23, 2026",
-      "posted_iso": "2026-12-23",
-      "relative_date": "8d ago",
-      "status": "verified_active",
-      "source": "NoBroker",
-      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-tnhb-colony-velachery-chennai-for-rs-12000/8aa9a4afa2a0f65001a2a18a11c5374a/detail",
-      "cover_image": "https://images.nobroker.in/images/8aa9a4afa2a0f65001a2a18a11c5374a/8aa9a4afa2a0f65001a2a18a11c5374a_61971_436155_large.jpg",
-      "gallery_count": 3,
-      "strengths": [
-        "Verified active in TNHB Colony, Velachery (0.84 km)",
-        "Semi-furnished with built-in granite shelving",
-        "Rs.12,000/mo in a core target neighborhood"
-      ],
-      "caveats": [
-        "Higher deposit (Rs.50,000) for 442 sqft",
-        "Listed for Male tenants only",
-        "Only 3 gallery photos; verify paint completion"
-      ],
-      "image_files_inspected": [
-        "c16_c5374a_0.jpg",
-        "c16_c5374a_1.jpg"
-      ],
-      "image_observations": "Clean glossy pale green/cream vitrified floor tiles, soft pink painted walls, and 3-tier built-in black granite shelf. Small grilled window visible in first shot. A few small paint tins sit neatly in one corner, suggesting recent repainting. No water damage observed.",
-      "available": "Dec 22, 2026"
-    },
-    {
-      "rank": 7,
+      "rank": 2,
       "id": "nb-8a9f865c71f60b7f0171fd91a4be2ef1",
-      "tier": "Best central Velachery location and low deposit",
+      "tier": "Best central Velachery location and deposit",
       "title": "1 BHK House for Rent  In Velachery",
       "locality": "Velachery",
       "sub_locality": "Velachery",
@@ -382,12 +180,59 @@
         "c01_be2ef1_1.jpg"
       ],
       "image_observations": "Older mosaic terrazzo floor with cream walls and dark brown recessed wall shelf. Paint cans and buckets sit on the shelf and under the L-shaped black granite kitchen counter, indicating active repainting/maintenance. Kitchen has floral backsplash tiles and LED tube light. Needs post-paint cleaning.",
-      "available": "Dec 25, 2026"
+      "available": "Dec 25, 2026",
+      "meta_score": 84,
+      "live_active": true,
+      "listed_by_role": "owner"
     },
     {
-      "rank": 8,
+      "rank": 3,
+      "id": "nb-8aa9a86c9e88c0b1019e88ec38b00e5c",
+      "tier": "Best fresh Guindy target 1BHK",
+      "title": "1 BHK House for Rent  In Guindy",
+      "locality": "Guindy",
+      "sub_locality": "Guindy",
+      "scope": "target",
+      "dist_km": 1.24,
+      "rent": 10000,
+      "maintenance": 500,
+      "total_rent": 10500,
+      "deposit": 40000,
+      "sqft": "450 sqft",
+      "furnishing": "Unfurnished",
+      "tenant": "Male",
+      "posted_raw": "Dec 29, 2026",
+      "posted_iso": "2026-12-29",
+      "relative_date": "2d ago",
+      "status": "verified_active",
+      "source": "NoBroker",
+      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-guindy-chennai-for-rs-10000/8aa9a86c9e88c0b1019e88ec38b00e5c/detail",
+      "cover_image": "https://images.nobroker.in/images/8aa9a86c9e88c0b1019e88ec38b00e5c/8aa9a86c9e88c0b1019e88ec38b00e5c_30463_441814_large.jpg",
+      "gallery_count": 14,
+      "strengths": [
+        "Very fresh verified listing (2d ago) in target Guindy (1.24 km)",
+        "Balanced rent (Rs.10,500) and Rs.40,000 deposit",
+        "14 gallery photos for thorough inspection"
+      ],
+      "caveats": [
+        "Unfurnished and compact 450 sqft",
+        "Listed for Male tenants only",
+        "Narrow alcove kitchen without closed cabinets"
+      ],
+      "image_files_inspected": [
+        "c03_b00e5c_0.jpg",
+        "c03_b00e5c_1.jpg"
+      ],
+      "image_observations": "Fresh cream/off-white walls, bright natural daylight through a grilled wooden window facing a green tree, glossy patterned beige floor tiles, and clean skirting. Kitchen alcove has a black stone sink, granite counter, and clean tiled backsplash. Neat, uncluttered, and well-maintained.",
+      "available": "Dec 28, 2026",
+      "meta_score": 82,
+      "live_active": true,
+      "listed_by_role": "owner"
+    },
+    {
+      "rank": 4,
       "id": "nb-8aa9b5259c1c4e0a019c1cbe95a11d85",
-      "tier": "Best immediate budget 1BHK near Virugambakkam",
+      "tier": "Best new-build immediate 1BHK near Virugambakkam",
       "title": "1 BHK House for Rent In Mettukuppam Fish Market",
       "locality": "Virugambakkam",
       "sub_locality": "Mettukuppam Fish Market",
@@ -422,7 +267,186 @@
       "image_files_inspected": [
         "avail_photos/nb-8aa9b5259c1c4e0a019c1cbe95a11d85_0.jpg"
       ],
-      "image_observations": "Clean navy exterior and solid L-shaped black granite kitchen counter with white backsplash; minor paint drips on window frame."
+      "image_observations": "Clean navy exterior and solid L-shaped black granite kitchen counter with white backsplash; minor paint drips on window frame.",
+      "meta_score": 76,
+      "live_active": true,
+      "listed_by_role": "owner"
+    },
+    {
+      "rank": 5,
+      "id": "nb-8aa9a4afa2a0f65001a2a18a11c5374a",
+      "tier": "Clean TNHB Colony Velachery backup",
+      "title": "1 BHK House for Rent  In Tnhb Colony, Velachery",
+      "locality": "Velachery",
+      "sub_locality": "TNHB Colony, Velachery",
+      "scope": "target",
+      "dist_km": 0.84,
+      "rent": 12000,
+      "maintenance": 0,
+      "total_rent": 12000,
+      "deposit": 50000,
+      "sqft": "442 sqft",
+      "furnishing": "Semi-furnished",
+      "tenant": "Male",
+      "posted_raw": "Dec 23, 2026",
+      "posted_iso": "2026-12-23",
+      "relative_date": "8d ago",
+      "status": "verified_active",
+      "source": "NoBroker",
+      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-tnhb-colony-velachery-chennai-for-rs-12000/8aa9a4afa2a0f65001a2a18a11c5374a/detail",
+      "cover_image": "https://images.nobroker.in/images/8aa9a4afa2a0f65001a2a18a11c5374a/8aa9a4afa2a0f65001a2a18a11c5374a_61971_436155_large.jpg",
+      "gallery_count": 3,
+      "strengths": [
+        "Verified active in TNHB Colony, Velachery (0.84 km)",
+        "Semi-furnished with built-in granite shelving",
+        "Rs.12,000/mo in a core target neighborhood"
+      ],
+      "caveats": [
+        "Higher deposit (Rs.50,000) for 442 sqft",
+        "Listed for Male tenants only",
+        "Only 3 gallery photos; verify paint completion"
+      ],
+      "image_files_inspected": [
+        "c16_c5374a_0.jpg",
+        "c16_c5374a_1.jpg"
+      ],
+      "image_observations": "Clean glossy pale green/cream vitrified floor tiles, soft pink painted walls, and 3-tier built-in black granite shelf. Small grilled window visible in first shot. A few small paint tins sit neatly in one corner, suggesting recent repainting. No water damage observed.",
+      "available": "Dec 22, 2026",
+      "meta_score": 76,
+      "live_active": true,
+      "listed_by_role": "owner"
+    },
+    {
+      "rank": 6,
+      "id": "nb-8aa9ae929c5fae35019c5fea2b3a17f6",
+      "tier": "Best build finish in Velachery (live posted Nov 28)",
+      "title": "1 BHK House for Rent  In 52, Throwpathy Amman Koil 1st St, Lakshmi Puram, Velachery, Chennai, Tamil Nadu 600042, India",
+      "locality": "Velachery",
+      "sub_locality": "52, Throwpathy Amman Koil 1st St, Lakshmi Puram, Velachery, Chennai, Tamil Nadu 600042, India",
+      "scope": "target",
+      "dist_km": 0.78,
+      "rent": 14000,
+      "maintenance": 0,
+      "total_rent": 14000,
+      "deposit": 30000,
+      "sqft": "500 sqft",
+      "furnishing": "Unfurnished",
+      "tenant": "Male",
+      "posted_raw": "Dec 27, 2026",
+      "posted_iso": "2026-11-28",
+      "relative_date": "4d ago",
+      "status": "verified_active",
+      "source": "NoBroker",
+      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-52-throwpathy-amman-koil-1st-st-lakshmi-puram-velachery-chennai-tamil-nadu-600042-india-chennai-for-rs-14000/8aa9ae929c5fae35019c5fea2b3a17f6/detail",
+      "cover_image": "https://images.nobroker.in/images/8aa9ae929c5fae35019c5fea2b3a17f6/8aa9ae929c5fae35019c5fea2b3a17f6_16445_enhance_large.jpg",
+      "gallery_count": 17,
+      "strengths": [
+        "Verified active in target Velachery (0.78 km)",
+        "Low deposit (Rs.30,000, ~2.1x rent) for Velachery",
+        "17 gallery photos and fresh posting (4d ago)"
+      ],
+      "caveats": [
+        "Higher rent (Rs.14,000/mo) and unfurnished",
+        "Listed for Male tenants only",
+        "Open kitchen shelves only (no closed cabinets)"
+      ],
+      "image_files_inspected": [
+        "c04_3a17f6_0.jpg",
+        "c04_3a17f6_1.jpg"
+      ],
+      "image_observations": "Clean, fresh cream paint and polished dark maroon/grey granite slab flooring. Bright kitchen with sliding grilled window directly above the counter for ventilation, stainless steel sink, and checkered beige backsplash. Minor dust on counter needs a wipe. NoBroker watermark present; no dampness or wall stains seen.",
+      "available": "Nov 30, 2026",
+      "meta_score": 73,
+      "live_active": true,
+      "listed_by_role": "owner"
+    },
+    {
+      "rank": 7,
+      "id": "nb-8a9fac838b9965ec018b9a7c34c96795",
+      "tier": "Largest 800 sqft new-build near Virugambakkam",
+      "title": "1 BHK House for Rent  In Ramapuram",
+      "locality": "Virugambakkam",
+      "sub_locality": "Ramapuram",
+      "scope": "nearby",
+      "dist_km": 2.43,
+      "rent": 12000,
+      "maintenance": 0,
+      "total_rent": 12000,
+      "deposit": 50000,
+      "sqft": "800 sqft",
+      "furnishing": "Semi-furnished",
+      "tenant": "Male",
+      "posted_raw": "Dec 17, 2026",
+      "posted_iso": "2026-12-17",
+      "relative_date": "2w ago",
+      "status": "verified_active",
+      "source": "NoBroker",
+      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-ramapuram-chennai-for-rs-12000/8a9fac838b9965ec018b9a7c34c96795/detail",
+      "cover_image": "https://images.nobroker.in/images/8a9fac838b9965ec018b9a7c34c96795/8a9fac838b9965ec018b9a7c34c96795_66192_661304_large.jpg",
+      "gallery_count": 5,
+      "strengths": [
+        "Large 800 sqft 1BHK at Rs.12,000/mo (Rs.15/sqft)",
+        "Semi-furnished with ceiling fan and crisp vitrified tiles",
+        "Verified active in Ramapuram (2.43 km from Virugambakkam)"
+      ],
+      "caveats": [
+        "Deposit is Rs.50,000 (~4.2x rent)",
+        "Posted 2 weeks ago (2026-12-17), verify availability",
+        "Listed for Male tenants only"
+      ],
+      "image_files_inspected": [
+        "c19_c96795_0.jpg",
+        "c19_c96795_1.jpg"
+      ],
+      "image_observations": "Spotless glossy pale beige vitrified tiles, fresh orange accent wall in entry corridor, carved wooden door, and bright tube light. Bedroom feels airy and spacious with a ceiling fan, large grilled wooden window, crisp white and lavender walls, and clean skirting. Zero clutter, zero water stains.",
+      "available": "Dec 23, 2026",
+      "meta_score": 69,
+      "live_active": true,
+      "listed_by_role": "owner"
+    },
+    {
+      "rank": 8,
+      "id": "nb-8a9fad828460feeb0184615718ba37cd",
+      "tier": "Best kitchen, 2 baths, open to Anyone",
+      "title": "1 BHK House for Rent  In 19th Street Nehru Colony",
+      "locality": "Adambakkam",
+      "sub_locality": "19th Street Nehru Colony",
+      "scope": "nearby",
+      "dist_km": 2.24,
+      "rent": 14000,
+      "maintenance": 300,
+      "total_rent": 14300,
+      "deposit": 50000,
+      "sqft": "600 sqft",
+      "furnishing": "Fully furnished",
+      "tenant": "Anyone",
+      "posted_raw": "Dec 29, 2026",
+      "posted_iso": "2026-12-29",
+      "relative_date": "2d ago",
+      "status": "verified_active",
+      "source": "NoBroker",
+      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-19th-street-nehru-colony-chennai-for-rs-14000/8a9fad828460feeb0184615718ba37cd/detail",
+      "cover_image": "https://images.nobroker.in/images/8a9fad828460feeb0184615718ba37cd/8a9fad828460feeb0184615718ba37cd_74095_317108_large.jpg",
+      "gallery_count": 3,
+      "strengths": [
+        "Open to Anyone (no gender/family restriction)",
+        "Very fresh (2d ago) near Adambakkam (Nehru Colony, 2.24 km)",
+        "600 sqft with closed lower kitchen cabinets"
+      ],
+      "caveats": [
+        "Highest rent in shortlist (Rs.14,300/mo) and Rs.50,000 deposit",
+        "Verify 'Fully furnished' claim: inspected shots look closer to semi-furnished",
+        "Chipped laminate on bookshelf and door frame"
+      ],
+      "image_files_inspected": [
+        "c18_ba37cd_0.jpg",
+        "c18_ba37cd_1.jpg"
+      ],
+      "image_observations": "Very practical, bright kitchen with L-shaped black granite counter, closed lower cabinets, stainless sink, dual taps, white textured backsplash, and sliding grilled window. Room shows clean grey vitrified tiles and off-white walls, but particle-board shelving and door frame have visible peeling veneer and a looped cable on the wall.",
+      "available": "Sep 28, 2025",
+      "meta_score": 66,
+      "live_active": true,
+      "listed_by_role": "owner"
     }
   ],
   "rejected_after_visual_review": [
@@ -491,5 +515,6 @@
       "available": "Jan 09, 2027",
       "reason": "Future possession date (Jan 09, 2027); user needs keys immediately"
     }
-  ]
+  ],
+  "rescored_as_of": "2026-12-31"
 }

@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 INPUT_JSON = DATA_DIR / "verified_rentals.json"
+META_JSON = DATA_DIR / "metadata_1bhk.json"
 RECS_JSON = DATA_DIR / "recommended_1bhk.json"
 OUTPUT_HTML = ROOT / "verified_rentals.html"
 SNAPSHOT_DATE = date(2026, 12, 31)
@@ -118,6 +119,7 @@ def parse_available(raw: str | None) -> tuple[str, str | None, str]:
 
 def main() -> None:
     raw = json.loads(INPUT_JSON.read_text(encoding="utf-8"))
+    meta_by_id = json.loads(META_JSON.read_text(encoding="utf-8")) if META_JSON.exists() else {}
     recs_data = json.loads(RECS_JSON.read_text(encoding="utf-8")) if RECS_JSON.exists() else {}
     recs_list = recs_data.get("recommendations", [])
     recs_by_id = {r["id"]: r for r in recs_list}
@@ -137,8 +139,18 @@ def main() -> None:
             imgs.insert(0, cover)
 
         rec = recs_by_id.get(x["id"])
-        avail_status, avail_iso, avail_label = parse_available(x.get("available"))
-        avail_raw = (x.get("available") or "Check ad").strip() or "Check ad"
+        meta = meta_by_id.get(x["id"], {})
+        live_active = meta.get("live_active")
+        posted_source = meta.get("live_posted_on") or x.get("posted_on")
+        iso, ym, raw_date = parse_posted_date(posted_source)
+        if meta.get("live_posted_iso"):
+            iso = meta["live_posted_iso"]
+            ym = iso[:7]
+        is_dec = (ym == "2026-12")
+        avail_source = meta.get("live_available") or x.get("available")
+        avail_status, avail_iso, avail_label = parse_available(avail_source)
+        avail_raw = (avail_source or "Check ad").strip() or "Check ad"
+        role = meta.get("listed_by_role") or "unknown"
         items.append({
             "id": x["id"],
             "source": x.get("source") or "Listing",
@@ -163,12 +175,29 @@ def main() -> None:
             "posted_month": ym,
             "posted_raw": raw_date,
             "is_dec": is_dec,
+            "live_active": live_active,
+            "role": role,
+            "pub_name": meta.get("public_contact_name"),
+            "pub_phone": meta.get("public_contact_phone"),
+            "contact_gate": meta.get("contact_gate"),
+            "floor_label": meta.get("floor_label"),
+            "bathrooms": meta.get("bathrooms"),
+            "balconies": meta.get("balconies"),
+            "parking": meta.get("parking"),
+            "facing": meta.get("facing"),
+            "age": meta.get("property_age"),
+            "water": meta.get("water_supply"),
+            "btype": meta.get("building_type"),
+            "street": meta.get("street"),
+            "amenities": meta.get("amenities") or [],
+            "desc": meta.get("description"),
             "url": x.get("url") or "#",
             "cover_image": cover,
             "images": imgs,
             "note": (x.get("note") or "").strip(),
             "rec_rank": rec["rank"] if rec else None,
             "rec_tier": rec["tier"] if rec else None,
+            "rec_score": rec.get("meta_score") if rec else None,
             "rec_obs": rec["image_observations"] if rec else None,
             "rec_strengths": rec["strengths"] if rec else None,
             "rec_caveats": rec["caveats"] if rec else None,
@@ -182,6 +211,8 @@ def main() -> None:
     ))
 
     total_count = len(items)
+    live_dead_count = sum(1 for r in items if r["live_active"] is False)
+    owner_count = sum(1 for r in items if r["role"] == "owner")
     dec_count = sum(1 for r in items if r["is_dec"])
     imm_count = sum(1 for r in items if r["avail_status"] == "immediate")
     dec_imm_count = sum(1 for r in items if r["is_dec"] and r["avail_status"] == "immediate")
@@ -782,6 +813,39 @@ main {{
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }}
+.meta-strip {{
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}}
+.amenity-row {{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}}
+.amenity-pill {{
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}}
+.dlg-desc {{
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+  max-height: 9rem;
+  overflow-y: auto;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}}
 .warn-note {{
   background: var(--warn-bg);
   color: var(--warn-ink);
@@ -1019,7 +1083,7 @@ button:active,
   <div class="wrap header-inner">
     <div>
       <h1>Chennai 1BHK houses</h1>
-      <p class="summary">{total_count} non-shared 1BHKs from six sites. {dec_imm_count} posted in December 2026 with immediate key possession ({imm_count} ready now overall). Updated Dec 31, 2026.</p>
+      <p class="summary">{total_count} non-shared 1BHKs from six sites ({owner_count} owner-listed, {live_dead_count} rented out). {dec_imm_count} posted in Dec 2026 with immediate key possession. Updated Dec 31, 2026.</p>
     </div>
     <a class="nav-link" href="chennai_rent_map.html">Open full OLX map</a>
   </div>
@@ -1086,6 +1150,7 @@ button:active,
         </select>
         <input type="search" id="search-input" placeholder="Search area or title" aria-label="Search by area, street, or title">
         <label class="check-pill"><input type="checkbox" id="photos-only"> With photos</label>
+        <label class="check-pill"><input type="checkbox" id="owner-only"> Owner only</label>
         <button type="button" class="reset-btn" id="reset-btn" hidden>Reset filters</button>
       </div>
     </div>
@@ -1125,6 +1190,8 @@ button:active,
   </div>
   <div class="dlg-details">
     <dl class="dlg-facts" id="dlg-facts"></dl>
+    <div class="amenity-row" id="dlg-amenities" hidden></div>
+    <p class="dlg-desc" id="dlg-desc" hidden></p>
     <p class="dlg-obs" id="dlg-obs" hidden></p>
     <div class="dlg-foot">
       <a class="btn-primary" id="dlg-link" href="#" target="_blank" rel="noopener noreferrer">Open original ad</a>
@@ -1149,6 +1216,7 @@ const state = {{
   sort: "newest_photos",
   q: "",
   photosOnly: false,
+  ownerOnly: false,
   limit: BATCH
 }};
 
@@ -1206,6 +1274,22 @@ function fmtDist(d) {{
   return Number(d).toFixed(1) + " km";
 }}
 
+function fmtMetaStrip(item) {{
+  const parts = [];
+  if (item.floor_label) parts.push(item.floor_label);
+  if (item.parking && String(item.parking).toLowerCase() !== "none") parts.push(item.parking + " park");
+  if (item.water) parts.push(item.water);
+  return parts.join(" - ");
+}}
+
+function fmtRole(item) {{
+  const r = item.role || "unknown";
+  if (r === "owner") return "Owner";
+  if (r === "broker") return "Broker";
+  if (r === "agent") return "Agent";
+  return "Unknown";
+}}
+
 function renderRecs() {{
   const grid = document.getElementById("recs-grid");
   const picks = DATA.filter(x => x.rec_rank !== null).sort((a, b) => a.rec_rank - b.rec_rank);
@@ -1225,7 +1309,7 @@ function renderRecs() {{
         ${{item.images.length ? `<span class="badge-br">${{item.images.length}} ${{item.images.length === 1 ? "photo" : "photos"}}</span>` : ""}}
       </div>
       <div class="rec-body">
-        <span class="rec-tier">${{esc(item.rec_tier)}}</span>
+        <span class="rec-tier">${{esc(item.rec_tier)}}${{item.rec_score ? " (" + item.rec_score + "/100)" : ""}}</span>
         <div class="price-row">
           <div><span class="rent-figure">${{fmtMoney(item.total_rent)}}/mo</span><span class="maint-text">${{fmtMaint(item.maintenance)}}</span></div>
           <span class="type-tag">1BHK</span>
@@ -1237,6 +1321,7 @@ function renderRecs() {{
           <div class="fact"><dt>Furnishing</dt><dd>${{esc(item.furnishing)}}</dd></div>
           <div class="fact"><dt>Possession</dt><dd title="${{esc(item.avail_raw)}}">${{esc(item.avail_label)}}</dd></div>
         </dl>
+        ${{fmtMetaStrip(item) ? `<div class="meta-strip">${{esc(fmtMetaStrip(item))}}</div>` : ""}}
         <p class="rec-note">${{esc(noteText)}}</p>
         <div class="rec-actions">
           <span class="loc-meta">${{esc(locLine)}}</span>
@@ -1253,7 +1338,7 @@ function renderRecs() {{
 function isFiltered() {{
   return !state.decOnly || !state.immOnly || state.scope !== "all" || state.loc !== "all" ||
     state.source !== "all" || state.status !== "all" || state.maxRent !== 15000 ||
-    state.furn !== "all" || state.sort !== "newest_photos" || state.q.trim() !== "" || state.photosOnly;
+    state.furn !== "all" || state.sort !== "newest_photos" || state.q.trim() !== "" || state.photosOnly || state.ownerOnly;
 }}
 
 function getFiltered() {{
@@ -1268,6 +1353,8 @@ function getFiltered() {{
     if (x.total_rent > state.maxRent) return false;
     if (state.furn !== "all" && x.furnishing !== state.furn) return false;
     if (state.photosOnly && !x.cover_image) return false;
+    if (state.ownerOnly && x.role !== "owner") return false;
+    if (x.live_active === false) return false;
     if (q) {{
       const blob = (x.title + " " + x.locality + " " + x.sub_locality + " " + x.source + " " + x.note).toLowerCase();
       if (!blob.includes(q)) return false;
@@ -1347,7 +1434,9 @@ function render() {{
           <div class="fact"><dt>Furnishing</dt><dd>${{esc(item.furnishing)}}</dd></div>
           <div class="fact"><dt>Possession</dt><dd title="${{esc(item.avail_raw)}}">${{esc(item.avail_label)}}</dd></div>
         </dl>
+        ${{fmtMetaStrip(item) ? `<div class="meta-strip">${{esc(fmtMetaStrip(item))}}</div>` : ""}}
         ${{item.total_rent < 4000 ? `<div class="warn-note">Low rent: check that this is not a typo or shared bed.</div>` : ""}}
+        ${{item.role === "broker" || item.role === "agent" ? `<div class="warn-note">${{fmtRole(item)}} listing${{item.pub_phone ? " - public phone: " + esc(item.pub_phone) : ""}}. Check brokerage fee.</div>` : ""}}
         <div class="card-footer">
           <span class="loc-meta">${{esc(locLine)}}</span>
           <a href="${{esc(item.url)}}" target="_blank" rel="noopener noreferrer">Open ad on ${{esc(item.source)}}</a>
@@ -1378,6 +1467,7 @@ function resetFilters() {{
   state.sort = "newest_photos";
   state.q = "";
   state.photosOnly = false;
+  state.ownerOnly = false;
   state.limit = BATCH;
 
   const decBtn = document.getElementById("dec-toggle");
@@ -1403,6 +1493,7 @@ function resetFilters() {{
   document.getElementById("sort-sel").value = "newest_photos";
   document.getElementById("search-input").value = "";
   document.getElementById("photos-only").checked = false;
+  document.getElementById("owner-only").checked = false;
   render();
 }}
 
@@ -1450,7 +1541,31 @@ function openViewer(id, idx) {{
     <div class="fact"><dt>Tenant</dt><dd>${{esc(item.tenant)}}</dd></div>
     <div class="fact"><dt>Possession</dt><dd>${{esc(item.avail_label)}} (${{esc(item.avail_raw)}})</dd></div>
     <div class="fact"><dt>Posted</dt><dd>${{esc(rd.label)}} (${{esc(rd.tip.replace("Posted ", ""))}})</dd></div>
+    <div class="fact"><dt>Listed by</dt><dd>${{esc(fmtRole(item))}}${{item.pub_name ? " - " + esc(item.pub_name) : ""}}</dd></div>
+    ${{item.pub_phone ? `<div class="fact"><dt>Public phone</dt><dd>${{esc(item.pub_phone)}}</dd></div>` : `<div class="fact"><dt>Contact</dt><dd>${{item.contact_gate === "gated_behind_login" ? "Login on site" : "Check ad"}}</dd></div>`}}
+    ${{item.floor_label ? `<div class="fact"><dt>Floor</dt><dd>${{esc(item.floor_label)}}</dd></div>` : ""}}
+    ${{item.bathrooms ? `<div class="fact"><dt>Bathrooms</dt><dd>${{esc(item.bathrooms)}}</dd></div>` : ""}}
+    ${{item.balconies ? `<div class="fact"><dt>Balconies</dt><dd>${{esc(item.balconies)}}</dd></div>` : ""}}
+    ${{item.parking ? `<div class="fact"><dt>Parking</dt><dd>${{esc(item.parking)}}</dd></div>` : ""}}
+    ${{item.water ? `<div class="fact"><dt>Water</dt><dd>${{esc(item.water)}}</dd></div>` : ""}}
+    ${{item.facing ? `<div class="fact"><dt>Facing</dt><dd>${{esc(item.facing)}}</dd></div>` : ""}}
+    ${{item.age !== null && item.age !== undefined ? `<div class="fact"><dt>Age</dt><dd>${{esc(item.age)}} yrs</dd></div>` : ""}}
+    ${{item.btype ? `<div class="fact"><dt>Type</dt><dd>${{esc(item.btype)}}</dd></div>` : ""}}
     <div class="fact"><dt>Source</dt><dd>${{esc(item.source)}}</dd></div>`;
+  const amEl = document.getElementById("dlg-amenities");
+  if (item.amenities && item.amenities.length) {{
+    amEl.hidden = false;
+    amEl.innerHTML = item.amenities.map(a => `<span class="amenity-pill">${{esc(a)}}</span>`).join("");
+  }} else {{
+    amEl.hidden = true;
+  }}
+  const descEl = document.getElementById("dlg-desc");
+  if (item.desc) {{
+    descEl.hidden = false;
+    descEl.textContent = item.desc;
+  }} else {{
+    descEl.hidden = true;
+  }}
   const obs = document.getElementById("dlg-obs");
   if (item.rec_obs) {{
     obs.hidden = false;
@@ -1528,6 +1643,7 @@ document.getElementById("furn-sel").addEventListener("change", e => {{ state.fur
 document.getElementById("sort-sel").addEventListener("change", e => {{ state.sort = e.target.value; render(); }});
 document.getElementById("search-input").addEventListener("input", e => {{ state.q = e.target.value; state.limit = BATCH; render(); }});
 document.getElementById("photos-only").addEventListener("change", e => {{ state.photosOnly = e.target.checked; state.limit = BATCH; render(); }});
+document.getElementById("owner-only").addEventListener("change", e => {{ state.ownerOnly = e.target.checked; state.limit = BATCH; render(); }});
 document.getElementById("reset-btn").addEventListener("click", resetFilters);
 document.getElementById("more-btn").addEventListener("click", () => {{ state.limit += BATCH; render(); }});
 
