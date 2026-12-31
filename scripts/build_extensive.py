@@ -3,8 +3,10 @@ import json
 import os
 import re
 
-ROOT = r"C:\Users\rjaya\Desktop\currently-working-projects\veedu"
-SWARM = os.path.join(ROOT, "swarm-run-2026-12-30")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SWARM = os.path.join(ROOT, "archive", "swarm-2026-12-30")
+API_DOCS = os.path.join(ROOT, "docs", "api")
+DATA_DIR = os.path.join(ROOT, "data")
 
 TARGETS = [
     ("Saligramam", ("saligramam", "saligram")),
@@ -270,7 +272,7 @@ def main():
             })
 
     # 3. Housing.com (api-housing.json)
-    h_path = os.path.join(SWARM, "api-housing.json")
+    h_path = os.path.join(API_DOCS, "api-housing.json")
     if os.path.exists(h_path):
         hd = json.load(open(h_path, encoding="utf-8"))
         for bucket, st in (("verified_active", "verified_active"), ("leads_missing_deposit", "lead_confirm_deposit")):
@@ -306,7 +308,7 @@ def main():
                 })
 
     # 4. Magicbricks (api-magicbricks.json)
-    mb_path = os.path.join(SWARM, "api-magicbricks.json")
+    mb_path = os.path.join(API_DOCS, "api-magicbricks.json")
     if os.path.exists(mb_path):
         md = json.load(open(mb_path, encoding="utf-8"))
         for bucket, st in (("verified_active", "verified_active"), ("leads_missing_deposit", "lead_confirm_deposit")):
@@ -342,7 +344,7 @@ def main():
                 })
 
     # 5. 99acres (api-99acres.json)
-    a99_path = os.path.join(SWARM, "api-99acres.json")
+    a99_path = os.path.join(API_DOCS, "api-99acres.json")
     if os.path.exists(a99_path):
         ad = json.load(open(a99_path, encoding="utf-8"))
         for bucket, st in (("verified_active", "verified_active"), ("leads_missing_deposit", "lead_confirm_deposit")):
@@ -375,7 +377,7 @@ def main():
                 })
 
     # 6. FindGhosla (api-niche.json)
-    n_path = os.path.join(SWARM, "api-niche.json")
+    n_path = os.path.join(API_DOCS, "api-niche.json")
     if os.path.exists(n_path):
         nd = json.load(open(n_path, encoding="utf-8"))
         for bucket, st in (("verified_active", "verified_active"), ("leads_missing_deposit", "lead_confirm_deposit")):
@@ -486,7 +488,7 @@ def main():
         r["total_rent"] or 99999,
     ))
 
-    out_json = os.path.join(ROOT, "verified_rentals.json")
+    out_json = os.path.join(DATA_DIR, "verified_rentals.json")
     with open(out_json, "w", encoding="utf-8") as f:
         json.dump(listings, f, ensure_ascii=False)
 

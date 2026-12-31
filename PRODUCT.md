@@ -25,7 +25,7 @@ It is not a listing site and runs no ads; it is a viewing layer over someone els
 
 ## Operating Context
 
-The page is a local HTML file rebuilt by `uv run olx_rent.py`, then opened from disk or shared as a file.
+The page is a local HTML file rebuilt by `uv run scripts/olx_rent.py`, then opened from disk or shared as a file.
 Tiles and Leaflet load from CDNs, so it needs a network connection.
 The data files next to it hold the full records for anyone who wants a spreadsheet.
 
@@ -39,7 +39,7 @@ The data files next to it hold the full records for anyone who wants a spreadshe
 
 ## Evidence on Hand
 
-- `chennai_rent.json` and `chennai_rent.csv`: 3,041 live ads, captured 14 Dec 2026.
+- `data/chennai_rent.json` and `data/chennai_rent.csv`: 3,041 live ads, captured 14 Dec 2026.
 - Sample ad links resolve to the matching OLX pages.
 - No exact addresses, no photos beyond OLX's own image URLs, no seller contact details.
 

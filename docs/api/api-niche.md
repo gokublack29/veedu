@@ -60,4 +60,4 @@ Every retained image URL returned HTTP 200 with an `image/*` content type.
 - SquareYards locality pages returned 25 to 28 cards each, with only 6 exact-locality cards across the five targets (Guindy 1, Velachery 3, Saligramam 2, Adambakkam 0, Virugambakkam 0), none at or under Rs 15,000.
 - ChennaiRents (`pins_public`) is mostly crowdsourced rent reports (129 pins total) with only 4 listings flagged `is_listing=true` (OMR, Anna Nagar, and two Rs 30,000 family listings).
 - Commonfloor served a reCAPTCHA challenge page on the first capture, so probing stopped immediately.
-- Machine-readable output is in [api-niche.json](file:///C:/Users/rjaya/Desktop/currently-working-projects/veedu/swarm-run-2026-12-30/api-niche.json).
+- Machine-readable output is in [api-niche.json](file:///C:/Users/rjaya/Desktop/currently-working-projects/veedu/docs/api/api-niche.json).

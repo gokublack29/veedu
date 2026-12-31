@@ -27,7 +27,7 @@ The first step was a broad web search for Chennai rental listing websites.
 That search ran through agent-reach on its web channel.
 The web channel returned a `RATE_LIMITED` error because the Exa free limit had been reached.
 The error hint said to use the built-in web search instead, so the remaining discovery used built-in web search.
-The OLX dataset already in this repo (`chennai_rent.csv`, captured 14 Dec 2026) was not used in this run.
+The OLX dataset already in this repo (`data/chennai_rent.csv`, captured 14 Dec 2026) was not used in this run.
 
 Sites found in the discovery round, grouped by type:
 

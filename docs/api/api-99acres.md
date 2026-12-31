@@ -83,6 +83,6 @@ Earlier `a99-probe.jsonl` contained 25 page-1 text cards for Adambakkam (no URLs
 
 ## Output files
 
-- [api-99acres.json](file:///C:/Users/rjaya/Desktop/currently-working-projects/veedu/swarm-run-2026-12-30/api-99acres.json)
-- [api-99acres.md](file:///C:/Users/rjaya/Desktop/currently-working-projects/veedu/swarm-run-2026-12-30/api-99acres.md)
+- [api-99acres.json](file:///C:/Users/rjaya/Desktop/currently-working-projects/veedu/docs/api/api-99acres.json)
+- [api-99acres.md](file:///C:/Users/rjaya/Desktop/currently-working-projects/veedu/docs/api/api-99acres.md)
 - [99acres.json](file:///C:/Users/rjaya/.api-anything/sites/99acres.json)

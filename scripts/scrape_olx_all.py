@@ -8,7 +8,7 @@ import urllib.parse
 import urllib.request
 
 API_URL = "https://api.olx.in/relevance/v4/search"
-OUT_PATH = r"C:\Users\rjaya\Desktop\currently-working-projects\veedu\swarm-run-2026-12-30\olx_raw.json"
+OUT_PATH = r"C:\Users\rjaya\Desktop\currently-working-projects\veedu\archive\swarm-2026-12-30\olx_raw.json"
 
 HEADERS = {
     "User-Agent": (

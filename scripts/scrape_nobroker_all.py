@@ -8,7 +8,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-OUT_PATH = r"C:\Users\rjaya\Desktop\currently-working-projects\veedu\swarm-run-2026-12-30\nobroker_raw.json"
+OUT_PATH = r"C:\Users\rjaya\Desktop\currently-working-projects\veedu\archive\swarm-2026-12-30\nobroker_raw.json"
 API_URL = "https://www.nobroker.in/api/v3/multi/property/RENT/filter"
 HEADERS = {
     "User-Agent": (

@@ -9,8 +9,8 @@ The listing page is server-rendered, but its data comes from OLX's own
 relevance API (the same request the frontend makes). This talks to that
 endpoint directly, so no browser is needed.
 
-Run:  uv run olx_rent.py
-Out:  chennai_rent.json, chennai_rent.csv, chennai_rent_map.html
+Run:  uv run scripts/olx_rent.py
+Out:  data/chennai_rent.json, data/chennai_rent.csv, chennai_rent_map.html
 """
 
 from __future__ import annotations
@@ -254,14 +254,16 @@ def scrape(max_pages: int | None = None) -> list[dict]:
     return records
 
 
-def write_outputs(records: list[dict], out_dir: str) -> tuple[str, str, str]:
+def write_outputs(records: list[dict], out_dir: str, data_dir: str | None = None) -> tuple[str, str, str]:
     from pathlib import Path
 
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
+    data = Path(data_dir) if data_dir else (out / "data" if out == Path(".") else out)
+    data.mkdir(parents=True, exist_ok=True)
     now = datetime.now(timezone.utc)
 
-    json_path = out / "chennai_rent.json"
+    json_path = data / "chennai_rent.json"
     payload = {
         "meta": {
             "city": CITY,
@@ -274,7 +276,7 @@ def write_outputs(records: list[dict], out_dir: str) -> tuple[str, str, str]:
     }
     json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    csv_path = out / "chennai_rent.csv"
+    csv_path = data / "chennai_rent.csv"
     columns = [
         "id", "title", "rent", "rent_display", "bhk", "bathrooms", "area_sqft",
         "property_type", "furnishing", "listed_by", "bachelors", "parking", "floor",
@@ -1313,13 +1315,14 @@ def render_map(records: list[dict], now: datetime) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Scrape Chennai rentals from OLX and build a map.")
     parser.add_argument("--max-pages", type=int, default=None, help="stop after N API pages (for testing)")
-    parser.add_argument("--out-dir", default=".", help="where to write the JSON, CSV and HTML (default: .)")
+    parser.add_argument("--out-dir", default=".", help="where to write the HTML map (default: .)")
+    parser.add_argument("--data-dir", default=None, help="where to write JSON and CSV (default: data/ when out-dir is .)")
     args = parser.parse_args()
 
     started = time.time()
     print(f"Fetching houses and apartments for rent in {CITY}...")
     records = scrape(args.max_pages)
-    json_path, csv_path, map_path = write_outputs(records, args.out_dir)
+    json_path, csv_path, map_path = write_outputs(records, args.out_dir, args.data_dir)
     elapsed = time.time() - started
     print(f"Wrote {json_path}")
     print(f"Wrote {csv_path}")
