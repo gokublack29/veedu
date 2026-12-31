@@ -95,6 +95,27 @@ def clean_title(title: str | None) -> str:
     return t or "1BHK House for Rent"
 
 
+def parse_available(raw: str | None) -> tuple[str, str | None, str]:
+    s = (raw or "").strip()
+    if not s or s.lower() in ("check ad", "not stated", "n/a"):
+        return "unknown", None, "Check ad"
+    low = s.lower()
+    if any(k in low for k in ("immediately", "immediate", "available now", "ready to move")):
+        return "immediate", SNAPSHOT_DATE.isoformat(), "Ready now"
+    iso, ym, _ = parse_posted_date(s)
+    if iso:
+        d = date.fromisoformat(iso)
+        if d <= SNAPSHOT_DATE:
+            return "immediate", iso, "Ready now"
+        return "future", iso, d.strftime("%b %d")
+    if ym:
+        yr, mo = (int(v) for v in ym.split("-"))
+        if (yr, mo) <= (SNAPSHOT_DATE.year, SNAPSHOT_DATE.month):
+            return "immediate", None, "Ready now"
+        return "future", None, s
+    return "unknown", None, "Check ad"
+
+
 def main() -> None:
     raw = json.loads(INPUT_JSON.read_text(encoding="utf-8"))
     recs_data = json.loads(RECS_JSON.read_text(encoding="utf-8")) if RECS_JSON.exists() else {}
@@ -116,6 +137,8 @@ def main() -> None:
             imgs.insert(0, cover)
 
         rec = recs_by_id.get(x["id"])
+        avail_status, avail_iso, avail_label = parse_available(x.get("available"))
+        avail_raw = (x.get("available") or "Check ad").strip() or "Check ad"
         items.append({
             "id": x["id"],
             "source": x.get("source") or "Listing",
@@ -132,6 +155,10 @@ def main() -> None:
             "furnishing": norm_furnishing(x.get("furnishing")),
             "tenant": (x.get("tenant") or "Not listed").strip() or "Not listed",
             "sqft": (x.get("sqft") or "").strip(),
+            "avail_status": avail_status,
+            "avail_iso": avail_iso,
+            "avail_label": avail_label,
+            "avail_raw": avail_raw,
             "posted_iso": iso,
             "posted_month": ym,
             "posted_raw": raw_date,
@@ -156,6 +183,8 @@ def main() -> None:
 
     total_count = len(items)
     dec_count = sum(1 for r in items if r["is_dec"])
+    imm_count = sum(1 for r in items if r["avail_status"] == "immediate")
+    dec_imm_count = sum(1 for r in items if r["is_dec"] and r["avail_status"] == "immediate")
     dec_photo_count = sum(1 for r in items if r["is_dec"] and r["cover_image"])
     target_count = sum(1 for r in items if r["scope"] == "target")
     nearby_count = sum(1 for r in items if r["scope"] == "nearby")
@@ -990,7 +1019,7 @@ button:active,
   <div class="wrap header-inner">
     <div>
       <h1>Chennai 1BHK houses</h1>
-      <p class="summary">{total_count} non-shared 1BHKs from six sites. {dec_count} posted in December 2026, {dec_photo_count} with photos. Updated Dec 31, 2026.</p>
+      <p class="summary">{total_count} non-shared 1BHKs from six sites. {dec_imm_count} posted in December 2026 with immediate key possession ({imm_count} ready now overall). Updated Dec 31, 2026.</p>
     </div>
     <a class="nav-link" href="chennai_rent_map.html">Open full OLX map</a>
   </div>
@@ -1011,6 +1040,7 @@ button:active,
     <div class="filter-row">
       <div class="chip-rail">
         <button type="button" class="chip primary-toggle active" id="dec-toggle" aria-pressed="true">December 2026 only ({dec_count})</button>
+        <button type="button" class="chip primary-toggle active" id="imm-toggle" aria-pressed="true">Immediate possession ({imm_count})</button>
         <span class="rail-sep" aria-hidden="true"></span>
         <button type="button" class="chip active" data-scope="all" aria-pressed="true">All areas</button>
         <button type="button" class="chip" data-scope="target" aria-pressed="false">Target ({target_count})</button>
@@ -1020,7 +1050,7 @@ button:active,
         <button type="button" class="chip active" data-loc="all" aria-pressed="true">All localities</button>
         {loc_chip_html}
       </div>
-      <span class="result-count" id="result-count" aria-live="polite">Showing {dec_count} of {total_count} 1BHKs</span>
+      <span class="result-count" id="result-count" aria-live="polite">Showing {dec_imm_count} of {total_count} 1BHKs</span>
     </div>
     <div class="filter-row">
       <div class="controls-grid">
@@ -1109,6 +1139,7 @@ const BATCH = 24;
 
 const state = {{
   decOnly: true,
+  immOnly: true,
   scope: "all",
   loc: "all",
   source: "all",
@@ -1204,7 +1235,7 @@ function renderRecs() {{
           <div class="fact"><dt>Deposit</dt><dd>${{fmtDeposit(item.deposit)}}</dd></div>
           <div class="fact"><dt>Area</dt><dd>${{esc(item.sqft || "Not listed")}}</dd></div>
           <div class="fact"><dt>Furnishing</dt><dd>${{esc(item.furnishing)}}</dd></div>
-          <div class="fact"><dt>Tenant</dt><dd>${{esc(item.tenant)}}</dd></div>
+          <div class="fact"><dt>Possession</dt><dd title="${{esc(item.avail_raw)}}">${{esc(item.avail_label)}}</dd></div>
         </dl>
         <p class="rec-note">${{esc(noteText)}}</p>
         <div class="rec-actions">
@@ -1220,7 +1251,7 @@ function renderRecs() {{
 }}
 
 function isFiltered() {{
-  return !state.decOnly || state.scope !== "all" || state.loc !== "all" ||
+  return !state.decOnly || !state.immOnly || state.scope !== "all" || state.loc !== "all" ||
     state.source !== "all" || state.status !== "all" || state.maxRent !== 15000 ||
     state.furn !== "all" || state.sort !== "newest_photos" || state.q.trim() !== "" || state.photosOnly;
 }}
@@ -1229,6 +1260,7 @@ function getFiltered() {{
   const q = state.q.trim().toLowerCase();
   const list = DATA.filter(x => {{
     if (state.decOnly && !x.is_dec) return false;
+    if (state.immOnly && x.avail_status !== "immediate") return false;
     if (state.scope !== "all" && x.scope !== state.scope) return false;
     if (state.loc !== "all" && x.locality !== state.loc) return false;
     if (state.source !== "all" && x.source !== state.source) return false;
@@ -1268,9 +1300,11 @@ function render() {{
 
   const grid = document.getElementById("grid");
   if (items.length === 0) {{
-    const body = state.decOnly
-      ? "Try turning off December 2026 only, raising the rent limit, or clearing your search."
-      : "Try raising the rent limit, switching to All areas, or clearing your search.";
+    const body = state.immOnly
+      ? "Try turning off Immediate possession, turning off December 2026 only, or raising the rent limit."
+      : (state.decOnly
+        ? "Try turning off December 2026 only, raising the rent limit, or clearing your search."
+        : "Try raising the rent limit, switching to All areas, or clearing your search.");
     grid.innerHTML = `<div class="empty-state">
       <h3>No 1BHKs match these filters.</h3>
       <p>${{body}}</p>
@@ -1311,7 +1345,7 @@ function render() {{
           <div class="fact"><dt>Deposit</dt><dd>${{fmtDeposit(item.deposit)}}</dd></div>
           <div class="fact"><dt>Area</dt><dd>${{esc(item.sqft || "Not listed")}}</dd></div>
           <div class="fact"><dt>Furnishing</dt><dd>${{esc(item.furnishing)}}</dd></div>
-          <div class="fact"><dt>Tenant</dt><dd>${{esc(item.tenant)}}</dd></div>
+          <div class="fact"><dt>Possession</dt><dd title="${{esc(item.avail_raw)}}">${{esc(item.avail_label)}}</dd></div>
         </dl>
         ${{item.total_rent < 4000 ? `<div class="warn-note">Low rent: check that this is not a typo or shared bed.</div>` : ""}}
         <div class="card-footer">
@@ -1334,6 +1368,7 @@ function render() {{
 
 function resetFilters() {{
   state.decOnly = true;
+  state.immOnly = true;
   state.scope = "all";
   state.loc = "all";
   state.source = "all";
@@ -1348,6 +1383,9 @@ function resetFilters() {{
   const decBtn = document.getElementById("dec-toggle");
   decBtn.classList.add("active");
   decBtn.setAttribute("aria-pressed", "true");
+  const immBtn = document.getElementById("imm-toggle");
+  immBtn.classList.add("active");
+  immBtn.setAttribute("aria-pressed", "true");
   document.querySelectorAll("[data-scope]").forEach(b => {{
     const on = b.dataset.scope === "all";
     b.classList.toggle("active", on);
@@ -1410,6 +1448,7 @@ function openViewer(id, idx) {{
     <div class="fact"><dt>Area</dt><dd>${{esc(item.sqft || "Not listed")}}</dd></div>
     <div class="fact"><dt>Furnishing</dt><dd>${{esc(item.furnishing)}}</dd></div>
     <div class="fact"><dt>Tenant</dt><dd>${{esc(item.tenant)}}</dd></div>
+    <div class="fact"><dt>Possession</dt><dd>${{esc(item.avail_label)}} (${{esc(item.avail_raw)}})</dd></div>
     <div class="fact"><dt>Posted</dt><dd>${{esc(rd.label)}} (${{esc(rd.tip.replace("Posted ", ""))}})</dd></div>
     <div class="fact"><dt>Source</dt><dd>${{esc(item.source)}}</dd></div>`;
   const obs = document.getElementById("dlg-obs");
@@ -1448,6 +1487,13 @@ document.getElementById("dec-toggle").addEventListener("click", e => {{
   state.decOnly = !state.decOnly;
   e.currentTarget.classList.toggle("active", state.decOnly);
   e.currentTarget.setAttribute("aria-pressed", String(state.decOnly));
+  state.limit = BATCH;
+  render();
+}});
+document.getElementById("imm-toggle").addEventListener("click", e => {{
+  state.immOnly = !state.immOnly;
+  e.currentTarget.classList.toggle("active", state.immOnly);
+  e.currentTarget.setAttribute("aria-pressed", String(state.immOnly));
   state.limit = BATCH;
   render();
 }});

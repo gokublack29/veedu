@@ -135,7 +135,8 @@
         "c04_3a17f6_0.jpg",
         "c04_3a17f6_1.jpg"
       ],
-      "image_observations": "Clean, fresh cream paint and polished dark maroon/grey granite slab flooring. Bright kitchen with sliding grilled window directly above the counter for ventilation, stainless steel sink, and checkered beige backsplash. Minor dust on counter needs a wipe. NoBroker watermark present; no dampness or wall stains seen."
+      "image_observations": "Clean, fresh cream paint and polished dark maroon/grey granite slab flooring. Bright kitchen with sliding grilled window directly above the counter for ventilation, stainless steel sink, and checkered beige backsplash. Minor dust on counter needs a wipe. NoBroker watermark present; no dampness or wall stains seen.",
+      "available": "Nov 30, 2026"
     },
     {
       "rank": 2,
@@ -175,7 +176,8 @@
         "c19_c96795_0.jpg",
         "c19_c96795_1.jpg"
       ],
-      "image_observations": "Spotless glossy pale beige vitrified tiles, fresh orange accent wall in entry corridor, carved wooden door, and bright tube light. Bedroom feels airy and spacious with a ceiling fan, large grilled wooden window, crisp white and lavender walls, and clean skirting. Zero clutter, zero water stains."
+      "image_observations": "Spotless glossy pale beige vitrified tiles, fresh orange accent wall in entry corridor, carved wooden door, and bright tube light. Bedroom feels airy and spacious with a ceiling fan, large grilled wooden window, crisp white and lavender walls, and clean skirting. Zero clutter, zero water stains.",
+      "available": "Dec 23, 2026"
     },
     {
       "rank": 3,
@@ -215,7 +217,8 @@
         "c03_b00e5c_0.jpg",
         "c03_b00e5c_1.jpg"
       ],
-      "image_observations": "Fresh cream/off-white walls, bright natural daylight through a grilled wooden window facing a green tree, glossy patterned beige floor tiles, and clean skirting. Kitchen alcove has a black stone sink, granite counter, and clean tiled backsplash. Neat, uncluttered, and well-maintained."
+      "image_observations": "Fresh cream/off-white walls, bright natural daylight through a grilled wooden window facing a green tree, glossy patterned beige floor tiles, and clean skirting. Kitchen alcove has a black stone sink, granite counter, and clean tiled backsplash. Neat, uncluttered, and well-maintained.",
+      "available": "Dec 28, 2026"
     },
     {
       "rank": 4,
@@ -255,7 +258,8 @@
         "c18_ba37cd_0.jpg",
         "c18_ba37cd_1.jpg"
       ],
-      "image_observations": "Very practical, bright kitchen with L-shaped black granite counter, closed lower cabinets, stainless sink, dual taps, white textured backsplash, and sliding grilled window. Room shows clean grey vitrified tiles and off-white walls, but particle-board shelving and door frame have visible peeling veneer and a looped cable on the wall."
+      "image_observations": "Very practical, bright kitchen with L-shaped black granite counter, closed lower cabinets, stainless sink, dual taps, white textured backsplash, and sliding grilled window. Room shows clean grey vitrified tiles and off-white walls, but particle-board shelving and door frame have visible peeling veneer and a looped cable on the wall.",
+      "available": "Sep 28, 2025"
     },
     {
       "rank": 5,
@@ -295,7 +299,8 @@
         "c08_c64146_0.jpg",
         "c08_c64146_1.jpg"
       ],
-      "image_observations": "Older terrazzo flooring in clean condition, built-in concrete wall shelves, and grilled window letting in daylight. Walls are painted bright sky blue in one room and light green in the next. No dampness, mold, or clutter visible; generous room proportions."
+      "image_observations": "Older terrazzo flooring in clean condition, built-in concrete wall shelves, and grilled window letting in daylight. Walls are painted bright sky blue in one room and light green in the next. No dampness, mold, or clutter visible; generous room proportions.",
+      "available": "Dec 25, 2026"
     },
     {
       "rank": 6,
@@ -335,7 +340,8 @@
         "c16_c5374a_0.jpg",
         "c16_c5374a_1.jpg"
       ],
-      "image_observations": "Clean glossy pale green/cream vitrified floor tiles, soft pink painted walls, and 3-tier built-in black granite shelf. Small grilled window visible in first shot. A few small paint tins sit neatly in one corner, suggesting recent repainting. No water damage observed."
+      "image_observations": "Clean glossy pale green/cream vitrified floor tiles, soft pink painted walls, and 3-tier built-in black granite shelf. Small grilled window visible in first shot. A few small paint tins sit neatly in one corner, suggesting recent repainting. No water damage observed.",
+      "available": "Dec 22, 2026"
     },
     {
       "rank": 7,
@@ -375,47 +381,48 @@
         "c01_be2ef1_0.jpg",
         "c01_be2ef1_1.jpg"
       ],
-      "image_observations": "Older mosaic terrazzo floor with cream walls and dark brown recessed wall shelf. Paint cans and buckets sit on the shelf and under the L-shaped black granite kitchen counter, indicating active repainting/maintenance. Kitchen has floral backsplash tiles and LED tube light. Needs post-paint cleaning."
+      "image_observations": "Older mosaic terrazzo floor with cream walls and dark brown recessed wall shelf. Paint cans and buckets sit on the shelf and under the L-shaped black granite kitchen counter, indicating active repainting/maintenance. Kitchen has floral backsplash tiles and LED tube light. Needs post-paint cleaning.",
+      "available": "Dec 25, 2026"
     },
     {
       "rank": 8,
-      "id": "nb-8a9f88438e07a267018e07e83f6925b8",
-      "tier": "Best Perungudi budget backup with low deposit",
-      "title": "1 BHK House for Rent  In Perungudi",
-      "locality": "Velachery",
-      "sub_locality": "Perungudi",
-      "scope": "extended",
-      "dist_km": 2.55,
+      "id": "nb-8aa9b5259c1c4e0a019c1cbe95a11d85",
+      "tier": "Best immediate budget 1BHK near Virugambakkam",
+      "title": "1 BHK House for Rent In Mettukuppam Fish Market",
+      "locality": "Virugambakkam",
+      "sub_locality": "Mettukuppam Fish Market",
+      "scope": "nearby",
+      "dist_km": 1.34,
       "rent": 10000,
       "maintenance": 0,
       "total_rent": 10000,
-      "deposit": 30000,
+      "deposit": 50000,
       "sqft": "600 sqft",
-      "furnishing": "Semi-furnished",
-      "tenant": "Bachelor",
-      "posted_raw": "Dec 27, 2026",
-      "posted_iso": "2026-12-27",
-      "relative_date": "4d ago",
+      "furnishing": "Unfurnished",
+      "tenant": "Anyone",
+      "available": "Dec 21, 2026",
+      "posted_raw": "Dec 22, 2026",
+      "posted_iso": "2026-12-22",
+      "relative_date": "9d ago",
       "status": "verified_active",
       "source": "NoBroker",
-      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-perungudi-chennai-for-rs-10000/8a9f88438e07a267018e07e83f6925b8/detail",
-      "cover_image": "https://images.nobroker.in/images/8a9f88438e07a267018e07e83f6925b8/8a9f88438e07a267018e07e83f6925b8_329988_446192_large.jpg",
-      "gallery_count": 10,
+      "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-mettukuppam-fish-market-chennai-for-rs-10000/8aa9b5259c1c4e0a019c1cbe95a11d85/detail",
+      "cover_image": "https://images.nobroker.in/images/8aa9b5259c1c4e0a019c1cbe95a11d85/8aa9b5259c1c4e0a019c1cbe95a11d85_79520_601300_large.jpg",
+      "gallery_count": 6,
       "strengths": [
-        "Rs.10,000/mo with low Rs.30,000 deposit (3x rent)",
-        "600 sqft, semi-furnished, Bachelor OK, 10 gallery photos",
-        "Verified active, posted 4d ago"
+        "Immediate possession (available since Dec 21, 2026)",
+        "Rs.10,000/mo for 600 sqft, open to Anyone",
+        "6 gallery photos in nearby Mettukuppam (1.34 km from Virugambakkam)"
       ],
       "caveats": [
-        "Extended scope (Perungudi, 2.55 km from Velachery)",
-        "Older wall paint with minor hairline crack below window",
-        "No kitchen shot in first 2 photos; check full gallery"
+        "Deposit is Rs.50,000 (5x rent)",
+        "Unfurnished; minor paint drips on window frame",
+        "Fish market street nearby: check noise and parking on visit"
       ],
       "image_files_inspected": [
-        "c20_6925b8_0.jpg",
-        "c20_6925b8_1.jpg"
+        "avail_photos/nb-8aa9b5259c1c4e0a019c1cbe95a11d85_0.jpg"
       ],
-      "image_observations": "Room features a large built-in red wooden wardrobe/display cabinet, geometric brown/cream floor tiles, and dusty mauve/pink walls. Small high sliding window lets in daylight. Minor scuffs, nail holes, and a hairline plaster crack under the window frame; shelves inside the cabinet look dusty."
+      "image_observations": "Clean navy exterior and solid L-shaped black granite kitchen counter with white backsplash; minor paint drips on window frame."
     }
   ],
   "rejected_after_visual_review": [
@@ -476,6 +483,13 @@
     {
       "id": "nb-8aa9af75a2a62bfc01a2a65f0f280d1a",
       "note": "Listed as 'guduvanchery (0.76 km from Saligramam)' - geocoding error"
+    }
+  ],
+  "rejected_for_future_possession": [
+    {
+      "id": "nb-8a9f88438e07a267018e07e83f6925b8",
+      "available": "Jan 09, 2027",
+      "reason": "Future possession date (Jan 09, 2027); user needs keys immediately"
     }
   ]
 }
