@@ -1,77 +1,67 @@
-# Chennai house hunt
+# Veedu - Chennai house hunt
 
-Every house and flat listed for rent in Chennai on OLX, on one map.
+Every house and flat listed for rent in Chennai on OLX, plus a focused 1BHK explorer across six listing sites.
 
-About 3,000 live ads across 800+ localities, captured on 14 Dec 2026.
+Open `verified_rentals.html` for non-shared 1BHK houses (with relative dates, December 2026 filter, and photo-vetted picks).
+Open `chennai_rent_map.html` for the full OLX map (about 3,000 ads across 800+ localities, captured 14 Dec 2026).
 
-Open `chennai_rent_map.html` in a browser to use the map.
-It works offline from the file system; the tiles and Leaflet come from CDNs, so it needs a network connection.
+Both pages work directly from the file system.
+Map tiles, Leaflet, and web fonts load from CDNs when online.
 
-## What is here
+## Repository layout
 
-| File | What it is |
+| Path | What it is |
 | --- | --- |
-| `olx_rent.py` | Scraper and map builder, one file, standard library only |
-| `chennai_rent_map.html` | Leaflet map with price band colours, BHK and rent filters, clustered pins |
-| `chennai_rent.json` | Full ad records with metadata |
-| `chennai_rent.csv` | Same records, one row per ad, for Excel or Sheets |
+| `index.html` | Landing redirect to the map |
+| `verified_rentals.html` | Redesigned non-shared 1BHK explorer (relative dates, Dec 2026 filter, shortlisted picks) |
+| `chennai_rent_map.html` | Leaflet map of Chennai OLX rentals with price bands and filters |
+| `scripts/build_1bhk.py` | Builds `verified_rentals.html` from `data/verified_rentals.json` and `data/recommended_1bhk.json` |
+| `scripts/olx_rent.py` | OLX scraper and map builder (standard library only) |
+| `scripts/build_extensive.py` | Multi-site verified dataset builder |
+| `scripts/scrape_nobroker_all.py` | NoBroker bulk scraper |
+| `scripts/scrape_olx_all.py` | OLX targeted scraper |
+| `data/verified_rentals.json` | Full multi-site rental snapshot (714 records) |
+| `data/recommended_1bhk.json` | Curated 1BHK shortlist with photo inspection notes |
+| `data/chennai_rent.json` | Full OLX ad records with metadata |
+| `data/chennai_rent.csv` | OLX records for Excel or Sheets |
+| `docs/chennai_rental_search_2026-12-30.md` | Search notes and locality findings |
+| `docs/api/` | API notes and sample payloads for 99acres, Housing.com, Magicbricks, and niche sites |
+| `COPY.md` | Locked UI copy specification for `verified_rentals.html` |
+| `DESIGN.md` | Locked visual system and motion specification for `verified_rentals.html` |
+| `PRODUCT.md` | Product context and constraints |
 
-## Run it
+## Rebuild commands
 
-```powershell
-uv run olx_rent.py
-```
-
-It takes about a minute and rewrites all three output files.
-
-Useful flags:
-
-```powershell
-uv run olx_rent.py --max-pages 2          # quick smoke test
-uv run olx_rent.py --out-dir data         # write elsewhere
-```
-
-## How it gets the data
-
-OLX renders its listing pages on the server, but the list itself is fetched from `https://api.olx.in/relevance/v4/search`.
-This script calls that endpoint directly with the Chennai location id (`4059162`) and the "For Rent: Houses & Apartments" category (`1723`), 40 ads per page, newest first.
-It pages until the API returns an empty page and deduplicates by ad id.
-
-The endpoint accepts plain HTTP requests but the edge stalls requests that look like a stock Python client.
-The script sends Chrome's `sec-ch-ua` and `sec-fetch-*` headers, which is what unblocks it.
-
-I found the endpoint with ego-browser watching the site's own network traffic, then saved the working request as an api-anything op:
+Rebuild the 1BHK explorer:
 
 ```powershell
-api-anything call olx search_rentals page=1
+uv run python scripts/build_1bhk.py
 ```
 
-That op returns `id`, `title`, `rent`, `rent_display`, `lat`, `lon`, `locality`, `city`, `created` and `utype`.
-The Python script asks for more fields (BHK, bathrooms, area, furnishing, floor, parking, facing, seller, description, photos) because it reads the raw payload.
+Rebuild the OLX map and data files:
 
-## Output fields
+```powershell
+uv run scripts/olx_rent.py
+```
 
-`id`, `title`, `rent`, `rent_display`, `bhk`, `bathrooms`, `area_sqft`, `property_type`, `furnishing`, `listed_by`, `bachelors`, `parking`, `floor`, `total_floors`, `facing`, `locality`, `city`, `state`, `lat`, `lon`, `created_at`, `seller`, `seller_type`, `status`, `url`, `image`, `description`.
+Useful flags for `scripts/olx_rent.py`:
 
-Listing links use `https://www.olx.in/item/{id}`, which redirects to the canonical ad URL.
+```powershell
+uv run scripts/olx_rent.py --max-pages 2          # quick smoke test
+uv run scripts/olx_rent.py --out-dir out          # write HTML, JSON, CSV elsewhere
+uv run scripts/olx_rent.py --data-dir data        # override JSON and CSV directory
+```
 
-## What to know before trusting the pins
+## What to know before trusting the data
 
 **Locations are approximate.**
-OLX gives a latitude and longitude per locality, not per house, so pins sit on the locality centre.
-To keep stacked ads readable the map shifts each pin by up to about 110 m, seeded by the ad id, so the same ad lands in the same spot every run.
-That shift is cosmetic. The pin tells you the neighbourhood, and the ad link gives you the address.
+Source sites give a locality pin rather than a street address, so map pins are jittered up to about 110 m.
+Use the original ad link to confirm the exact street and availability.
 
-**The map covers 40 km around central Chennai.**
-OLX's Chennai location also contains ads from Puducherry, Nellore, Tirupati, Vellore and other towns 100 km away.
-759 of those stayed in the CSV and JSON and are left off the map so the city stays readable.
-The panel shows how many were left out.
+**Check unusual rents and deposits.**
+Some ads enter placeholder numbers like Rs 1 deposits or very low rents.
+Call the owner to confirm total rent, maintenance, and deposit before visiting.
 
-Some ads are miscategorised, mostly commercial leases and a few listings with sale prices, so the top price band reaches into crores.
-Filter by rent to skip them.
-
-## Stack
-
-Leaflet 1.9 and Leaflet.markercluster from unpkg, Esri World Street Map tiles, plain HTML and CSS for the panel.
-Esri stops serving Chennai street tiles at zoom 17, so the map upscales those and offers an Esri satellite layer (good to zoom 19) from the layer button in the bottom left.
-Everything else is Python standard library: `urllib`, `json`, `csv`, `math`, `random`.
+**40 km map window.**
+OLX's Chennai location includes towns 100 km away such as Puducherry, Nellore, Tirupati, and Vellore.
+Those stay in `data/chennai_rent.csv` and `data/chennai_rent.json` and are left off the map so the city stays readable.
