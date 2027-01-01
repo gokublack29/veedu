@@ -2,292 +2,300 @@
  "as_of": "2026-12-31",
  "source_file": "C:\\Users\\rjaya\\Desktop\\currently-working-projects\\veedu\\verified_rentals.json",
  "counts": {
-  "total_records": 714,
-  "bhk1_non_shared": 291,
-  "strict_iso_parsed": 276,
-  "dec_2026_strict": 260,
-  "nov_2026_strict": 16,
-  "unparseable_dates": 15,
-  "truncated_dec_included_if_relaxed": 8,
-  "dec_2026_if_truncated_included": 268,
-  "bhk1_non_shared_with_photo": 129,
-  "bhk1_non_shared_no_photo": 162,
-  "dec_2026_strict_with_photo": 111,
-  "dec_2026_strict_no_photo": 149,
-  "dec_2026_with_photo_if_truncated_included": 115
+  "total_records": 1131,
+  "bhk1_non_shared": 504,
+  "strict_iso_parsed": 504,
+  "dec_2026_strict": 416,
+  "nov_2026_strict": 73,
+  "unparseable_dates": 0,
+  "truncated_dec_included_if_relaxed": 0,
+  "dec_2026_if_truncated_included": 416,
+  "bhk1_non_shared_with_photo": 212,
+  "bhk1_non_shared_no_photo": 292,
+  "dec_2026_strict_with_photo": 171,
+  "dec_2026_strict_no_photo": 245,
+  "dec_2026_with_photo_if_truncated_included": 171
  },
- "unparseable_dates": [
-  {
-   "id": "mb-69990733",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Dec "
-  },
-  {
-   "id": "a99-S96697732",
-   "source": "99acres",
-   "raw_posted_on": "19th Dec, 20"
-  },
-  {
-   "id": "mb-86332535",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Oct "
-  },
-  {
-   "id": "mb-87811795",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Dec "
-  },
-  {
-   "id": "mb-87168329",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Oct "
-  },
-  {
-   "id": "mb-86877757",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Dec "
-  },
-  {
-   "id": "mb-58103881",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Oct "
-  },
-  {
-   "id": "mb-88036759",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Dec "
-  },
-  {
-   "id": "mb-61117783",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Dec "
-  },
-  {
-   "id": "mb-87376499",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Nov "
-  },
-  {
-   "id": "mb-87904559",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Dec "
-  },
-  {
-   "id": "mb-87614153",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Nov "
-  },
-  {
-   "id": "mb-87552955",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Nov "
-  },
-  {
-   "id": "mb-38506853",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Nov "
-  },
-  {
-   "id": "mb-87715849",
-   "source": "Magicbricks",
-   "raw_posted_on": "Posted: Dec "
-  }
- ],
- "candidates_visually_inspected": 30,
- "images_downloaded_and_inspected": 70,
- "broken_images": 0,
+ "unparseable_dates": [],
+ "candidates_visually_inspected": 130,
+ "images_downloaded_and_inspected": 567,
+ "broken_images": 43,
  "recommendations": [
   {
    "rank": 1,
-   "id": "nb-ff80818168f64a740168f64fb4360390",
-   "tier": "Best condition and lowest deposit",
-   "title": "1 BHK House for Rent  In Velachery",
-   "locality": "Velachery",
-   "sub_locality": "Velachery",
+   "id": "nb-8a9fac838b9965ec018b9a7c34c96795",
+   "tier": "Fresh 800 sqft new build",
+   "title": "1 BHK House for Rent In Ramapuram",
+   "locality": "Ramapuram",
+   "sub_locality": "Ramapuram",
    "scope": "target",
-   "dist_km": 0.87,
-   "rent": 15000,
+   "dist_km": 2.43,
+   "rent": 12000,
    "maintenance": 0,
-   "total_rent": 15000,
-   "deposit": 30000,
-   "sqft": "450 sqft",
-   "furnishing": "Unfurnished",
-   "tenant": "Bachelor",
-   "posted_raw": "Dec 16, 2026",
-   "posted_iso": "2026-12-03",
-   "relative_date": "28d ago",
+   "total_rent": 12000,
+   "deposit": 50000,
+   "sqft": "800 sqft",
+   "furnishing": "Semi-furnished",
+   "tenant": "Male",
+   "posted_raw": "2026-12-17",
+   "posted_iso": "2026-12-17",
+   "relative_date": "2w ago",
    "status": "verified_active",
    "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-velachery-chennai-for-rs-15000/ff80818168f64a740168f64fb4360390/detail",
-   "cover_image": "https://images.nobroker.in/images/ff80818168f64a740168f64fb4360390/ff80818168f64a740168f64fb4360390_6978_535947_large.jpg",
-   "gallery_count": 6,
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-ramapuram-chennai-for-rs-12000/8a9fac838b9965ec018b9a7c34c96795/detail",
+   "cover_image": "https://images.nobroker.in/images/8a9fac838b9965ec018b9a7c34c96795/8a9fac838b9965ec018b9a7c34c96795_66192_661304_large.jpg",
+   "gallery_count": 5,
    "strengths": [
-    "Fresh pale-pink walls, patterned mosaic tiles and built-in shelves throughout",
-    "Deposit Rs.30,000 is 2x rent; total move-in Rs.45,000",
-    "Bachelor-friendly ground floor in Velachery, 0.87 km from locality centre",
-    "Corporation and borewell water with dedicated bike parking"
+    "800 sqft new independent house at Rs.12,000/month with maintenance included",
+    "Fresh vivid paint, glossy cream vitrified tiles and clean lime-green kitchen",
+    "Ground floor, north-facing, owner-listed and verified active on 17 Dec 2026",
+    "Corporation and borewell water; open to two male bachelors"
    ],
    "caveats": [
-    "Rent Rs.15,000 is at the top of the budget",
-    "Unfurnished; kitchen counter and bathroom are bare-basic",
-    "No lift; 450 sqft with compact rooms",
-    "No gated security or power backup listed"
+    "Rs.50,000 deposit (4.2x rent); total move-in Rs.62,000",
+    "No bathroom photo and no furniture visible despite semi-furnished tag",
+    "Male bachelors only, maximum two members, no parking",
+    "Ramapuram is 2.43 km from the locality centre, outside the focus cores"
    ],
    "image_files_inspected": [
-    "b4360390_01.jpg",
-    "b4360390_02.jpg",
-    "b4360390_03.jpg",
-    "b4360390_04.jpg",
-    "b4360390_05.jpg",
-    "b4360390_06.jpg"
+    "nb-8a9fac838b9965ec018b9a7c34c96795_1.jpg"
    ],
-   "image_observations": "Clean, empty 1BHK with patterned pink-and-cream floor tiles, pale pink walls, a green bedroom and built-in concrete shelves. Kitchen has a dark stone counter, tiled backsplash, stainless sink and window. Bathroom is basic wet-area finish with a small ventilator. No dampness, mould or clutter visible across six photos.",
-   "available": "06 Dec 2026",
-   "meta_score": 88,
+   "image_observations": "Five bright photos of a freshly finished ground-floor house. Living area has cream walls with a bright orange accent wall, glossy cream vitrified floor tiles and a tube light. Bedroom is painted lilac and pink with a grey vitrified floor, ceiling fan and grilled wooden window. Kitchen is lime green with light tile counters, a steel sink, tiled backsplash, wall shelves and a wooden grille window. A corridor/balcony has terracotta floor tiles, black metal railing and white walls looking out to palms. Paint looks fresh, floors clean, no cracks or damp seen. No bathroom photo and no furniture visible despite semi-furnished tag.",
+   "available": "24 Dec 2026",
+   "meta_score": 78,
    "live_active": true,
    "listed_by_role": "owner"
   },
   {
    "rank": 2,
-   "id": "nb-8a9ff3848a30e73c018a31ac40c64146",
-   "tier": "Best space per rupee",
-   "title": "1 BHK House for Rent  In Nerkundram",
-   "locality": "Virugambakkam",
-   "sub_locality": "Nerkundram",
-   "scope": "nearby",
-   "dist_km": 1.75,
-   "rent": 10000,
-   "maintenance": 0,
-   "total_rent": 10000,
+   "id": "nb-8aa9b832a2ab42cf01a2ab51b4e4023b",
+   "tier": "Best core-locality space",
+   "title": "1 BHK House for Rent In Bank Of Baroda Colony",
+   "locality": "Adambakkam",
+   "sub_locality": "Bank of Baroda Colony",
+   "scope": "extended",
+   "dist_km": 3.6,
+   "rent": 12500,
+   "maintenance": 500,
+   "total_rent": 13000,
    "deposit": 50000,
-   "sqft": "750 sqft",
+   "sqft": "650 sqft",
    "furnishing": "Semi-furnished",
    "tenant": "Anyone",
-   "posted_raw": "Dec 26, 2026",
-   "posted_iso": "2026-12-26",
-   "relative_date": "5d ago",
+   "posted_raw": "2026-12-25",
+   "posted_iso": "2026-12-25",
+   "relative_date": "6d ago",
    "status": "verified_active",
    "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-nerkundram-chennai-for-rs-10000/8a9ff3848a30e73c018a31ac40c64146/detail",
-   "cover_image": "https://images.nobroker.in/images/8a9ff3848a30e73c018a31ac40c64146/8a9ff3848a30e73c018a31ac40c64146_43831_381347_large.jpg",
-   "gallery_count": 5,
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-bank-of-baroda-colony---chennai-for-rs-12500/8aa9b832a2ab42cf01a2ab51b4e4023b/detail",
+   "cover_image": "https://images.nobroker.in/images/8aa9b832a2ab42cf01a2ab51b4e4023b/8aa9b832a2ab42cf01a2ab51b4e4023b_8886_436799_large.jpg",
+   "gallery_count": 6,
    "strengths": [
-    "Spacious 750 sqft at Rs.10,000/mo (Rs.13.3/sqft)",
-    "Open to Anyone, semi-furnished",
-    "Verified active in Nerkundram (1.75 km from Virugambakkam)"
+    "650 sqft first-floor house at Rs.12,500 rent (Rs.13,000 total)",
+    "Clean speckled terrazzo floors, neat mint built-in storage and tidy granite kitchen",
+    "Open to Anyone, owner-listed and verified active on 25 Dec 2026",
+    "Adambakkam core location with immediate possession"
    ],
    "caveats": [
-    "Deposit is Rs.50,000 (5x rent)",
-    "Dated bright blue/green wall paint colors",
-    "Nearby border (Nerkundram), not inside core target locality"
+    "Rs.50,000 deposit (4x rent); total move-in Rs.63,000",
+    "No bathroom photo; bathroom condition unconfirmed",
+    "Bike parking only, borewell water only, no lift",
+    "Description places it near Velankanni School, Madipakkam side"
    ],
    "image_files_inspected": [
-    "c08_c64146_0.jpg",
-    "c08_c64146_1.jpg"
+    "nb-8aa9b832a2ab42cf01a2ab51b4e4023b_1.jpg"
    ],
-   "image_observations": "Older terrazzo flooring in clean condition, built-in concrete wall shelves, and grilled window letting in daylight. Walls are painted bright sky blue in one room and light green in the next. No dampness, mold, or clutter visible; generous room proportions.",
-   "available": "Dec 25, 2026",
-   "meta_score": 86,
+   "image_observations": "6 photos of a well-kept 650 sqft first-floor house. All rooms painted uniform mint-green/turquoise with speckled grey terrazzo floors that look clean and polished. Built-in mint shelves line the walls and nooks, windows have dark wood frames with floral-etched glass. Kitchen has green leaf-pattern tiles, black granite counter and built-in mint concrete storage shelves; counters are clean. No bathroom photo. No visible damp, cracks or grime; paint and surfaces look neat, just dated retro finish.",
+   "available": "25 Dec 2026",
+   "meta_score": 77,
    "live_active": true,
    "listed_by_role": "owner"
   },
   {
    "rank": 3,
-   "id": "nb-8a9f865c71f60b7f0171fd91a4be2ef1",
-   "tier": "Best central Velachery location and deposit",
-   "title": "1 BHK House for Rent  In Velachery",
-   "locality": "Velachery",
-   "sub_locality": "Velachery",
+   "id": "a99-X96785440",
+   "tier": "Clean compact Adambakkam unit",
+   "title": "1 Bedroom House for rent in Nilamangai Nagar, Adambakkam, Chennai",
+   "locality": "Adambakkam",
+   "sub_locality": "Nilamangai Nagar, Adambakkam",
    "scope": "target",
-   "dist_km": 0.15,
-   "rent": 11500,
-   "maintenance": 200,
-   "total_rent": 11700,
-   "deposit": 30000,
-   "sqft": "600 sqft",
-   "furnishing": "Semi-furnished",
-   "tenant": "Bachelor",
-   "posted_raw": "Dec 26, 2026",
-   "posted_iso": "2026-12-26",
-   "relative_date": "5d ago",
+   "dist_km": 0.0,
+   "rent": 12000,
+   "maintenance": 0,
+   "total_rent": 12000,
+   "deposit": 50000,
+   "sqft": "350 sqft",
+   "furnishing": "Semifurnished",
+   "tenant": "Bachelor (Single Men)",
+   "posted_raw": "2026-12-23",
+   "posted_iso": "2026-12-23",
+   "relative_date": "1w ago",
    "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-velachery-chennai-for-rs-11500/8a9f865c71f60b7f0171fd91a4be2ef1/detail",
-   "cover_image": "https://images.nobroker.in/images/8a9f865c71f60b7f0171fd91a4be2ef1/8a9f865c71f60b7f0171fd91a4be2ef1_74444_373543_large.jpg",
+   "source": "99acres",
+   "url": "https://www.99acres.com/1-bhk-bedroom-independent-house-villa-for-rent-in-nilamangai-nagar-chennai-south-350-sqft-spid-X96785440",
+   "cover_image": "https://imagecdn.99acres.com/media1/45484/12/909692247M-1798001974851.jpg",
    "gallery_count": 5,
    "strengths": [
-    "Core central Velachery (0.15 km) at Rs.11,700/mo",
-    "Low deposit (Rs.30,000, ~2.6x rent)",
-    "600 sqft, semi-furnished, Bachelor OK"
+    "Clean cream walls and intact patterned ceramic floor tiles with no damp or stains",
+    "Kitchen with black granite counter and open shelving",
+    "Adambakkam core location, available now, owner-listed on 99acres",
+    "Bathroom photographed and looks clean"
    ],
    "caveats": [
-    "Older mosaic flooring and mid-repainting clutter in photos",
-    "Verify final cleaned handover condition before paying",
-    "No closed kitchen cabinets",
-    "Photos are low-resolution and one is stamped June 2020; verify current condition in person"
+    "Compact 350 sqft at Rs.12,000 rent",
+    "Rs.50,000 deposit (4.2x rent); total move-in Rs.62,000",
+    "Semi-furnished label but no furniture visible; confirm fixtures",
+    "Bathroom toilet not clearly framed; dated tile finish"
    ],
    "image_files_inspected": [
-    "c01_be2ef1_0.jpg",
-    "c01_be2ef1_1.jpg"
+    "a99-X96785440_1.jpg"
    ],
-   "image_observations": "Older mosaic terrazzo floor with cream walls and dark brown recessed wall shelf. Paint cans and buckets sit on the shelf and under the L-shaped black granite kitchen counter, indicating active repainting/maintenance. Kitchen has floral backsplash tiles and LED tube light. Needs post-paint cleaning.",
-   "available": "Dec 25, 2026",
-   "meta_score": 85,
-   "live_active": true,
-   "listed_by_role": "owner"
+   "image_observations": "5 photos cover living room, carved dark-wood double door, kitchen, bedroom and bathroom. Floors are intact pink/beige floral patterned ceramic tiles throughout; walls and ceiling are clean cream with no visible damp or stains. Living room has a recessed open shelf niche. Kitchen has black granite counter with open wall shelves and same patterned tiles. Bathroom has pale green walls, pink tiled floor and towel rod; toilet not clearly framed but surface is clean. Bright lighting, older style but well kept.",
+   "available": "Available now",
+   "meta_score": 75,
+   "live_active": null,
+   "listed_by_role": null
   },
   {
    "rank": 4,
-   "id": "nb-8a9fa183957286dd0195736423ec0511",
-   "tier": "Cheapest clean Velachery option",
-   "title": "1 BHK House for Rent  In Velachery",
-   "locality": "Velachery",
-   "sub_locality": "Velachery",
+   "id": "nb-8a9fac8499b39d760199b3e3c9ba21b0",
+   "tier": "Fresh 600 sqft near Koyambedu",
+   "title": "1 BHK House for Rent In Nerkundram",
+   "locality": "Nerkundram",
+   "sub_locality": "Nerkundram",
    "scope": "target",
-   "dist_km": 0.55,
+   "dist_km": 0.24,
    "rent": 10000,
-   "maintenance": 0,
-   "total_rent": 10000,
+   "maintenance": 500,
+   "total_rent": 10500,
    "deposit": 50000,
-   "sqft": "350 sqft",
-   "furnishing": "Unfurnished",
-   "tenant": "Bachelor",
-   "posted_raw": "Dec 27, 2026",
-   "posted_iso": "2026-12-27",
-   "relative_date": "4d ago",
+   "sqft": "600 sqft",
+   "furnishing": "Semi-furnished",
+   "tenant": "Male",
+   "posted_raw": "2026-12-15",
+   "posted_iso": "2026-12-15",
+   "relative_date": "2w ago",
    "status": "verified_active",
    "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-velachery-chennai-for-rs-10000/8a9fa183957286dd0195736423ec0511/detail",
-   "cover_image": "https://images.nobroker.in/images/8a9fa183957286dd0195736423ec0511/8a9fa183957286dd0195736423ec0511_793880_595553_large.jpg",
-   "gallery_count": 3,
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-nerkundram-chennai-for-rs-10000/8a9fac8499b39d760199b3e3c9ba21b0/detail",
+   "cover_image": "https://images.nobroker.in/images/8a9fac8499b39d760199b3e3c9ba21b0/8a9fac8499b39d760199b3e3c9ba21b0_39822_492260_large.jpg",
+   "gallery_count": 9,
    "strengths": [
-    "Rs.10,000 rent with zero maintenance in target Velachery",
-    "24-hour corporation water on a quiet street",
-    "Clean yellow, blue and white-tile interior",
-    "Bachelor-friendly ground floor, owner-listed"
+    "600 sqft for Rs.10,000/month with maintenance included",
+    "Clean off-white walls, beige vitrified tiles and black granite kitchen counter",
+    "3-year-old unit near the Koyambedu belt, owner-listed and verified active",
+    "9 photos cover rooms and kitchen"
    ],
    "caveats": [
-    "Very compact 350 sqft",
-    "Deposit Rs.50,000 is 5x rent",
-    "No balcony; only a bike parking spot",
-    "Kitchen is a single granite counter with open shelves"
+    "Rs.50,000 deposit (5x rent); total move-in Rs.60,500",
+    "No bathroom photo; borewell water only",
+    "Photos are dim and tilted; layout not fully clear",
+    "Semi-furnished label but no furniture visible; no parking"
    ],
    "image_files_inspected": [
-    "23ec0511_01.jpg",
-    "23ec0511_02.jpg",
-    "23ec0511_03.jpg"
+    "nb-8a9fac8499b39d760199b3e3c9ba21b0_1.jpg"
    ],
-   "image_observations": "Compact, clean 1BHK with pale yellow walls, a blue accent wall, white marbled floor tiles and a grilled window. Kitchen has a black granite counter, patterned backsplash, wall shelves and matching white floor tiles. Bedroom and bathroom are basic but tidy. No dampness, stains or clutter visible.",
-   "available": "27 Dec 2026",
-   "meta_score": 84,
+   "image_observations": "9 photos of a recently built (age 3) cream-coloured unit: dark wood-and-cream flush doors, off-white walls, large plain beige vitrified tiles, dark-framed grilled windows. Kitchen has black granite counter, dark blue wall tiles, open shelves and a sink under a grilled window; clean but dim natural light and some tilted/awkward camera angles. Rooms are bare and clean, no damp or stains. Bathroom is not shown.",
+   "available": "14 Dec 2026",
+   "meta_score": 75,
    "live_active": true,
    "listed_by_role": "owner"
   },
   {
    "rank": 5,
+   "id": "nb-8a9fbf82813878ad018138f0a67d55f8",
+   "tier": "Largest clean unit, few photos",
+   "title": "1 BHK House for Rent In Mowlivakkam,",
+   "locality": "Porur",
+   "sub_locality": "Mowlivakkam,",
+   "scope": "extended",
+   "dist_km": 2.78,
+   "rent": 12000,
+   "maintenance": 0,
+   "total_rent": 12000,
+   "deposit": 40000,
+   "sqft": "700 sqft",
+   "furnishing": "Unfurnished",
+   "tenant": "Anyone",
+   "posted_raw": "2026-12-06",
+   "posted_iso": "2026-12-06",
+   "relative_date": "3w ago",
+   "status": "verified_active",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-mowlivakkam--chennai-for-rs-12000/8a9fbf82813878ad018138f0a67d55f8/detail",
+   "cover_image": "https://images.nobroker.in/images/8a9fbf82813878ad018138f0a67d55f8/8a9fbf82813878ad018138f0a67d55f8_40495_776796_large.jpg",
+   "gallery_count": 2,
+   "strengths": [
+    "700 sqft for Rs.12,000/month, best space value on this list",
+    "Bright freshly finished white hall with glossy granite flooring",
+    "White kitchen with black granite counter and sink",
+    "Open to Anyone, owner-listed and verified active on 6 Dec 2026"
+   ],
+   "caveats": [
+    "Only 2 photos; bedroom and bathroom not shown",
+    "Rs.40,000 deposit (3.3x rent); total move-in Rs.52,000",
+    "Mowlivakkam is in extended scope, 2.78 km from Porur",
+    "Unfurnished, first floor with bike parking only, no lift"
+   ],
+   "image_files_inspected": [
+    "nb-8a9fbf82813878ad018138f0a67d55f8_1.jpg"
+   ],
+   "image_observations": "2 photos: a large bright hall with white walls, glossy dark blue-black granite floor, white marble-framed window, two ceiling fans and dark wood door with grille gate; second photo shows a white kitchen with black granite open shelves, dark granite counter with sink and white tiled wall. Surfaces look clean, freshly painted and damp-free. Only two angles, so bedroom and bathroom are not shown.",
+   "available": "31 Dec 2026",
+   "meta_score": 75,
+   "live_active": true,
+   "listed_by_role": "owner"
+  },
+  {
+   "rank": 6,
+   "id": "nb-ff8081816c6fc482016c6fcd2dbd0481",
+   "tier": "New-look Adambakkam flat",
+   "title": "1 BHK House for Rent In Adambakkam",
+   "locality": "Adambakkam",
+   "sub_locality": "Adambakkam",
+   "scope": "target",
+   "dist_km": 0.73,
+   "rent": 15000,
+   "maintenance": 0,
+   "total_rent": 15000,
+   "deposit": 45000,
+   "sqft": "400 sqft",
+   "furnishing": "Unfurnished",
+   "tenant": "Anyone",
+   "posted_raw": "2026-12-21",
+   "posted_iso": "2026-12-21",
+   "relative_date": "1w ago",
+   "status": "verified_active",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-adambakkam-chennai-for-rs-15000/ff8081816c6fc482016c6fcd2dbd0481/detail",
+   "cover_image": "https://images.nobroker.in/images/ff8081816c6fc482016c6fcd2dbd0481/ff8081816c6fc482016c6fcd2dbd0481_6395_56264_large.jpg",
+   "gallery_count": 4,
+   "strengths": [
+    "Freshly painted new-look interior with clean white floor tiles",
+    "Granite kitchen counter and neat tiled corridor",
+    "Open to Anyone, owner-listed and verified active on 21 Dec 2026",
+    "Adambakkam core location, property age 0"
+   ],
+   "caveats": [
+    "Rs.15,000 for 400 sqft is steep per sqft",
+    "Rs.45,000 deposit (3x rent); total move-in Rs.60,000",
+    "No bathroom photo; bold mint and blue paint scheme",
+    "Unfurnished label despite visible bed and steel wardrobe"
+   ],
+   "image_files_inspected": [
+    "nb-ff8081816c6fc482016c6fcd2dbd0481_1.jpg"
+   ],
+   "image_observations": "4 photos show a freshly painted interior: one room with mint-green walls, built-in green arched shelf unit, white floor tiles, ceiling fan and a bed with floral cover; kitchen with maroon granite counter, grey tile backsplash, open shelving and yellow-beige tiled floor; corridor with glossy white tiles, mint walls and maroon-patterned arch trim; a second room painted bright blue/teal with a steel wardrobe and floor mat. Surfaces are clean and bright, no damp. Bathroom is not shown.",
+   "available": "16 Nov 2026",
+   "meta_score": 73,
+   "live_active": true,
+   "listed_by_role": "owner"
+  },
+  {
+   "rank": 7,
    "id": "nb-8aa9a86c9e88c0b1019e88ec38b00e5c",
-   "tier": "Cleanest Guindy pick",
-   "title": "1 BHK House for Rent  In Guindy",
+   "tier": "Cleanest central Guindy pick",
+   "title": "1 BHK House for Rent In Guindy",
    "locality": "Guindy",
    "sub_locality": "Guindy",
    "scope": "target",
@@ -299,7 +307,7 @@
    "sqft": "450 sqft",
    "furnishing": "Unfurnished",
    "tenant": "Male",
-   "posted_raw": "Dec 29, 2026",
+   "posted_raw": "2026-12-29",
    "posted_iso": "2026-12-29",
    "relative_date": "2d ago",
    "status": "verified_active",
@@ -308,29 +316,256 @@
    "cover_image": "https://images.nobroker.in/images/8aa9a86c9e88c0b1019e88ec38b00e5c/8aa9a86c9e88c0b1019e88ec38b00e5c_30463_441814_large.jpg",
    "gallery_count": 14,
    "strengths": [
-    "Very fresh verified listing (2d ago) in target Guindy (1.24 km)",
-    "Balanced rent (Rs.10,500) and Rs.40,000 deposit",
-    "14 gallery photos for thorough inspection"
+    "Very clean cream walls and glossy patterned floor tiles across 14 photos",
+    "Guindy core at 1.24 km, fresh listing posted 29 Dec 2026",
+    "Black granite kitchen counter with tiled backsplash",
+    "Corporation and borewell water; ground floor, owner-listed"
    ],
    "caveats": [
-    "Unfurnished and compact 450 sqft",
-    "Listed for Male tenants only",
-    "Narrow alcove kitchen without closed cabinets"
+    "Rs.10,000 rent plus Rs.500 maintenance for 450 sqft",
+    "Rs.40,000 deposit (4x rent); total move-in Rs.50,500",
+    "Male-only lease, unfurnished, no parking",
+    "Bathroom fixtures not clearly shown; dated tile pattern"
    ],
    "image_files_inspected": [
-    "c03_b00e5c_0.jpg",
-    "c03_b00e5c_1.jpg"
+    "nb-8aa9a86c9e88c0b1019e88ec38b00e5c_1.jpg",
+    "nb-8aa9a86c9e88c0b1019e88ec38b00e5c_2.jpg"
    ],
-   "image_observations": "Fresh cream/off-white walls, bright natural daylight through a grilled wooden window facing a green tree, glossy patterned beige floor tiles, and clean skirting. Kitchen alcove has a black stone sink, granite counter, and clean tiled backsplash. Neat, uncluttered, and well-maintained.",
-   "available": "Dec 28, 2026",
-   "meta_score": 81,
+   "image_observations": "Well-kept, clean empty interior across 14 photos. Walls are smooth cream/off-white with no visible damp or stains. Floor is glossy patterned ceramic tile in brown/beige geometric motifs, intact and shiny. Kitchen has a black granite slab counter with white patterned tile backsplash and open wall shelves. Doors are polished dark red-brown wood with a decorative oval glass panel; windows have yellow grilles and security bars. Bathroom seen only through the open reddish-brown door showing light interior and patterned floor. Good natural light from window (photo 1, 8).",
+   "available": "29 Dec 2026",
+   "meta_score": 73,
    "live_active": true,
    "listed_by_role": "owner"
   },
   {
-   "rank": 6,
+   "rank": 8,
+   "id": "nb-8a9ff3848a30e73c018a31ac40c64146",
+   "tier": "Best value near Koyambedu",
+   "title": "1 BHK House for Rent In Nerkundram",
+   "locality": "Nerkundram",
+   "sub_locality": "Nerkundram",
+   "scope": "target",
+   "dist_km": 1.75,
+   "rent": 10000,
+   "maintenance": 0,
+   "total_rent": 10000,
+   "deposit": 50000,
+   "sqft": "750 sqft",
+   "furnishing": "Semi-furnished",
+   "tenant": "Anyone",
+   "posted_raw": "2026-12-26",
+   "posted_iso": "2026-12-26",
+   "relative_date": "5d ago",
+   "status": "verified_active",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-nerkundram-chennai-for-rs-10000/8a9ff3848a30e73c018a31ac40c64146/detail",
+   "cover_image": "https://images.nobroker.in/images/8a9ff3848a30e73c018a31ac40c64146/8a9ff3848a30e73c018a31ac40c64146_43831_381347_large.jpg",
+   "gallery_count": 5,
+   "strengths": [
+    "750 sqft for Rs.10,000/month, maintenance included",
+    "Clean terrazzo floors and fresh paint; bathroom shown",
+    "3-year-old gated independent house, owner-listed and verified active",
+    "Open to Anyone, near Koyambedu"
+   ],
+   "caveats": [
+    "Rs.50,000 deposit (5x rent); total move-in Rs.60,000",
+    "Very loud blue and lime paint scheme",
+    "No furniture visible despite semi-furnished tag",
+    "First floor with no lift; tight camera angles"
+   ],
+   "image_files_inspected": [
+    "nb-8a9ff3848a30e73c018a31ac40c64146_1.jpg"
+   ],
+   "image_observations": "5 interior photos: bright blue room with built-in blue wall shelves, lime-green kitchen/hall walls, speckled terrazzo floor that looks clean, small green kitchen seen from hallway, bathroom with beige/brown checkerboard tiles and white European WC. Paint looks fresh, no damp or cracks visible. Colors are loud and the bathroom finish is basic; photos do not show any furniture despite semi-furnished label beyond built-in shelves.",
+   "available": "26 Dec 2026",
+   "meta_score": 73,
+   "live_active": true,
+   "listed_by_role": "owner"
+  },
+  {
+   "rank": 9,
+   "id": "mb-88046979",
+   "tier": "Best photographed all-room flat",
+   "title": "1BHK Residential House for Rent in Valasaravakkam",
+   "locality": "Valasaravakkam",
+   "sub_locality": "Valasaravakkam",
+   "scope": "target",
+   "dist_km": 0.0,
+   "rent": 10000,
+   "maintenance": 0,
+   "total_rent": 10000,
+   "deposit": null,
+   "sqft": "450 sqft",
+   "furnishing": "Semi-Furnished",
+   "tenant": "Family/Bachelor",
+   "posted_raw": "2026-12-28",
+   "posted_iso": "2026-12-28",
+   "relative_date": "3d ago",
+   "status": "lead_confirm_deposit",
+   "source": "Magicbricks",
+   "url": "https://www.magicbricks.com/propertyDetails/1-BHK-450-Sq-ft-Residential-House-FOR-Rent-Valasaravakkam-in-Chennai&id=4d423838303436393739",
+   "cover_image": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVE88E9dsIbqLTPs4ugtg-miD0H4OnB/Photo_h470_w1080/88046979_6_3_470_1080.jpeg",
+   "gallery_count": 7,
+   "strengths": [
+    "Every room photographed: bedroom, kitchen, bathroom and entry, all clean",
+    "Polished speckled granite floors and fresh paint",
+    "Rs.10,000 rent in Valasaravakkam, open to family or bachelor",
+    "Owner-listed on Magicbricks, posted 28 Dec 2026, available now"
+   ],
+   "caveats": [
+    "Deposit not stated; confirm amount before visiting",
+    "Bright pink wall colour scheme and small kitchen opening",
+    "450 sqft is modest; no floor, parking or water metadata",
+    "Photos carry Magicbricks watermarks"
+   ],
+   "image_files_inspected": [
+    "mb-88046979_1.jpg"
+   ],
+   "image_observations": "Seven interior photos: bedrooms/rooms with bright pink and cream walls, polished dark red/black speckled granite flooring, carved wooden doors and clean skirting; a room with built-in open shelves/wardrobe niche and a blue door; kitchen viewed through an opening in the pink wall with grey granite counter, white wall tiles, blue-grille window and wall shelves; entrance landing with wooden door and steel grille gate; bathroom with white WC, shower, geyser point and clean brown/white patterned wall tiles. Surfaces look fresh and tidy.",
+   "available": "Available now",
+   "meta_score": 73,
+   "live_active": null,
+   "listed_by_role": "owner"
+  },
+  {
+   "rank": 10,
+   "id": "nb-8aa9a4afa2a0f65001a2a18a11c5374a",
+   "tier": "Clean Velachery TNHB unit",
+   "title": "1 BHK House for Rent In Tnhb Colony, Velachery",
+   "locality": "Velachery",
+   "sub_locality": "TNHB Colony, Velachery",
+   "scope": "target",
+   "dist_km": 0.84,
+   "rent": 12000,
+   "maintenance": 0,
+   "total_rent": 12000,
+   "deposit": 50000,
+   "sqft": "442 sqft",
+   "furnishing": "Semi-furnished",
+   "tenant": "Male",
+   "posted_raw": "2026-12-23",
+   "posted_iso": "2026-12-23",
+   "relative_date": "1w ago",
+   "status": "verified_active",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-tnhb-colony-velachery-chennai-for-rs-12000/8aa9a4afa2a0f65001a2a18a11c5374a/detail",
+   "cover_image": "https://images.nobroker.in/images/8aa9a4afa2a0f65001a2a18a11c5374a/8aa9a4afa2a0f65001a2a18a11c5374a_61971_436155_large.jpg",
+   "gallery_count": 3,
+   "strengths": [
+    "Clean baby-pink walls and well-kept gray-tiled bathroom",
+    "Rs.12,000/month with maintenance included in Velachery TNHB Colony",
+    "Male bachelor-friendly, Corporation and borewell water",
+    "Owner-listed and verified active on 23 Dec 2026"
+   ],
+   "caveats": [
+    "Only 3 photos; kitchen and bedroom not shown",
+    "Rs.50,000 deposit (4.2x rent); total move-in Rs.62,000",
+    "Ground floor with bike parking only, no power backup",
+    "Semi-furnished appears limited to built-in shelves"
+   ],
+   "image_files_inspected": [
+    "nb-8aa9a4afa2a0f65001a2a18a11c5374a_1.jpg"
+   ],
+   "image_observations": "3 photos: two show a room painted uniform baby pink with green/brown patterned ceramic floor tiles and heavy grey skirting; walls look smooth and clean with no damp or stains, bright artificial lighting. Photo 2 shows built-in black open shelves recessed in the pink wall and a small dark door; a couple of small paint pots sit on the floor. Bathroom is tiled floor to ceiling in grey leaf-pattern tiles with a decorative geometric border band, a clean shower fixture, frosted louvred window, green bucket and no visible grime.",
+   "available": "23 Dec 2026",
+   "meta_score": 73,
+   "live_active": true,
+   "listed_by_role": "owner"
+  },
+  {
+   "rank": 11,
+   "id": "nb-8aa9b1ee9c405e25019c412cea7c5518",
+   "tier": "Lowest deposit for 750 sqft",
+   "title": "1 BHK House for Rent In Anna Nagar West",
+   "locality": "Koyambedu",
+   "sub_locality": "Anna Nagar West",
+   "scope": "nearby",
+   "dist_km": 1.95,
+   "rent": 10000,
+   "maintenance": 0,
+   "total_rent": 10000,
+   "deposit": 30000,
+   "sqft": "750 sqft",
+   "furnishing": "Unfurnished",
+   "tenant": "Bachelor",
+   "posted_raw": "2026-12-31",
+   "posted_iso": "2026-12-31",
+   "relative_date": "Today",
+   "status": "verified_active",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-anna-nagar-west-chennai-for-rs-10000/8aa9b1ee9c405e25019c412cea7c5518/detail",
+   "cover_image": "https://images.nobroker.in/images/8aa9b1ee9c405e25019c412cea7c5518/8aa9b1ee9c405e25019c412cea7c5518_64075_934080_large.jpg",
+   "gallery_count": 5,
+   "strengths": [
+    "750 sqft for Rs.10,000/month, best space per rupee",
+    "Deposit Rs.30,000 (3x rent); total move-in only Rs.40,000",
+    "Clean tiled interior with western toilet and steel sink",
+    "Koyambedu target belt, owner-listed and verified active on 31 Dec 2026"
+   ],
+   "caveats": [
+    "Owner note mentions 3 spinsters while lease tag says Bachelor; confirm eligibility",
+    "Loud purple, lime-green and blue paint scheme",
+    "Some floor tile scuffing and a mismatched lighter tile patch",
+    "Unfurnished; amenity claims a servant room not photographed"
+   ],
+   "image_files_inspected": [
+    "nb-8aa9b1ee9c405e25019c412cea7c5518_1.jpg"
+   ],
+   "image_observations": "Five photos. Room 1 has lilac walls, a purple accent wall with white damask stencil motifs, beige square floor tiles with a lighter rectangular patch, and a wooden door. Kitchen has lime-green walls, white wall tiles with small floral decals, stainless steel sink, open green shelves and a concrete slab loft. Room 2 has blue walls with white damask motifs, dark-bordered beige floor tiles that show some scuffing, and a small bright window. Bathroom has blue mosaic floor tiles, white and blue patterned wall tiles, a clean white western toilet and hand shower.",
+   "available": "30 Dec 2026",
+   "meta_score": 72,
+   "live_active": true,
+   "listed_by_role": "owner"
+  },
+  {
+   "rank": 12,
+   "id": "a99-V96175660",
+   "tier": "Core Velachery with full room coverage",
+   "title": "1 Bedroom House for rent in Velachery, Chennai",
+   "locality": "Velachery",
+   "sub_locality": "Velachery",
+   "scope": "target",
+   "dist_km": 0.0,
+   "rent": 12500,
+   "maintenance": 0,
+   "total_rent": 12500,
+   "deposit": null,
+   "sqft": "450 sqft",
+   "furnishing": "Unfurnished",
+   "tenant": "Bachelor (Single Men)",
+   "posted_raw": "2026-12-12",
+   "posted_iso": "2026-12-12",
+   "relative_date": "2w ago",
+   "status": "lead_confirm_deposit",
+   "source": "99acres",
+   "url": "https://www.99acres.com/1-bhk-bedroom-independent-house-villa-for-rent-in-velachery-chennai-south-450-sqft-spid-V96175660",
+   "cover_image": "https://imagecdn.99acres.com/media1/45126/6/902526873M-1797222734630.jpg",
+   "gallery_count": 6,
+   "strengths": [
+    "Clean soft pink interior with glossy veined tile floor",
+    "Kitchen and bathroom both photographed and well maintained",
+    "Velachery core location, available now",
+    "Fits a solo male renter, owner-listed on 99acres"
+   ],
+   "caveats": [
+    "Deposit not stated; confirm amount before visiting",
+    "Rs.12,500 for 450 sqft is high rent for the size",
+    "Unfurnished with only a built-in shelf",
+    "Bachelor single men only; loud pink and purple colour scheme"
+   ],
+   "image_files_inspected": [
+    "a99-V96175660_1.jpg"
+   ],
+   "image_observations": "6 photos: interior with soft pink walls, glossy brown-and-white veined marble-pattern tile floor with dark green border, built-in pink wall shelf, kitchen with pink granite counter and sink, brown-orange backsplash tiles and pale pink walls; bathroom has pink and white patterned tiles with a white WC and shower; exterior is a purple and yellow painted building. Walls, tiles and kitchen look clean and well maintained, no damp or cracks seen. Heavy dark marble-pattern tiling makes the 450 sqft read smaller visually.",
+   "available": "Available now",
+   "meta_score": 72,
+   "live_active": null,
+   "listed_by_role": null
+  },
+  {
+   "rank": 13,
    "id": "nb-8aa9b5259c1c4e0a019c1cbe95a11d85",
-   "tier": "Largest Virugambakkam-side flat",
+   "tier": "Fresh Virugambakkam-side new build",
    "title": "1 BHK House for Rent In Mettukuppam Fish Market",
    "locality": "Virugambakkam",
    "sub_locality": "Mettukuppam Fish Market",
@@ -343,291 +578,308 @@
    "sqft": "600 sqft",
    "furnishing": "Unfurnished",
    "tenant": "Anyone",
-   "available": "Dec 21, 2026",
-   "posted_raw": "Dec 22, 2026",
+   "posted_raw": "2026-12-22",
    "posted_iso": "2026-12-22",
-   "relative_date": "9d ago",
+   "relative_date": "1w ago",
    "status": "verified_active",
    "source": "NoBroker",
    "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-mettukuppam-fish-market-chennai-for-rs-10000/8aa9b5259c1c4e0a019c1cbe95a11d85/detail",
    "cover_image": "https://images.nobroker.in/images/8aa9b5259c1c4e0a019c1cbe95a11d85/8aa9b5259c1c4e0a019c1cbe95a11d85_79520_601300_large.jpg",
    "gallery_count": 6,
    "strengths": [
-    "Immediate possession (available since Dec 21, 2026)",
-    "Rs.10,000/mo for 600 sqft, open to Anyone",
-    "6 gallery photos in nearby Mettukuppam (1.34 km from Virugambakkam)"
+    "New 600 sqft house at Rs.10,000 with maintenance included",
+    "Fresh paint, patterned mosaic floors and granite kitchen counter",
+    "Open to Anyone, ground floor, owner-listed and verified active",
+    "Corporation and borewell water; 1.34 km from Virugambakkam"
    ],
    "caveats": [
-    "Deposit is Rs.50,000 (5x rent)",
-    "Unfurnished; minor paint drips on window frame",
-    "Fish market street nearby: check noise and parking on visit"
+    "No bathroom photo among 6 images",
+    "Rs.50,000 deposit (5x rent); total move-in Rs.60,000",
+    "Uniform pink and salmon colour scheme throughout",
+    "Bike parking only; open kitchen with no cabinets"
    ],
    "image_files_inspected": [
-    "avail_photos/nb-8aa9b5259c1c4e0a019c1cbe95a11d85_0.jpg"
+    "nb-8aa9b5259c1c4e0a019c1cbe95a11d85_1.jpg"
    ],
-   "image_observations": "Clean navy exterior and solid L-shaped black granite kitchen counter with white backsplash; minor paint drips on window frame.",
-   "meta_score": 77,
-   "live_active": true,
-   "listed_by_role": "owner"
-  },
-  {
-   "rank": 7,
-   "id": "nb-8a9fac838b9965ec018b9a7c34c96795",
-   "tier": "Most space, farther out",
-   "title": "1 BHK House for Rent  In Ramapuram",
-   "locality": "Virugambakkam",
-   "sub_locality": "Ramapuram",
-   "scope": "nearby",
-   "dist_km": 2.43,
-   "rent": 12000,
-   "maintenance": 0,
-   "total_rent": 12000,
-   "deposit": 50000,
-   "sqft": "800 sqft",
-   "furnishing": "Semi-furnished",
-   "tenant": "Male",
-   "posted_raw": "Dec 17, 2026",
-   "posted_iso": "2026-12-17",
-   "relative_date": "2w ago",
-   "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-ramapuram-chennai-for-rs-12000/8a9fac838b9965ec018b9a7c34c96795/detail",
-   "cover_image": "https://images.nobroker.in/images/8a9fac838b9965ec018b9a7c34c96795/8a9fac838b9965ec018b9a7c34c96795_66192_661304_large.jpg",
-   "gallery_count": 5,
-   "strengths": [
-    "Large 800 sqft 1BHK at Rs.12,000/mo (Rs.15/sqft)",
-    "Semi-furnished with ceiling fan and crisp vitrified tiles",
-    "Verified active in Ramapuram (2.43 km from Virugambakkam)"
-   ],
-   "caveats": [
-    "Deposit is Rs.50,000 (~4.2x rent)",
-    "Posted 2 weeks ago (2026-12-17), verify availability",
-    "Listed for Male tenants only"
-   ],
-   "image_files_inspected": [
-    "c19_c96795_0.jpg",
-    "c19_c96795_1.jpg"
-   ],
-   "image_observations": "Spotless glossy pale beige vitrified tiles, fresh orange accent wall in entry corridor, carved wooden door, and bright tube light. Bedroom feels airy and spacious with a ceiling fan, large grilled wooden window, crisp white and lavender walls, and clean skirting. Zero clutter, zero water stains.",
-   "available": "Dec 23, 2026",
-   "meta_score": 74,
-   "live_active": true,
-   "listed_by_role": "owner"
-  },
-  {
-   "rank": 8,
-   "id": "nb-8aa9a4afa2a0f65001a2a18a11c5374a",
-   "tier": "Compact Velachery backup",
-   "title": "1 BHK House for Rent  In Tnhb Colony, Velachery",
-   "locality": "Velachery",
-   "sub_locality": "TNHB Colony, Velachery",
-   "scope": "target",
-   "dist_km": 0.84,
-   "rent": 12000,
-   "maintenance": 0,
-   "total_rent": 12000,
-   "deposit": 50000,
-   "sqft": "442 sqft",
-   "furnishing": "Semi-furnished",
-   "tenant": "Male",
-   "posted_raw": "Dec 23, 2026",
-   "posted_iso": "2026-12-23",
-   "relative_date": "8d ago",
-   "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-tnhb-colony-velachery-chennai-for-rs-12000/8aa9a4afa2a0f65001a2a18a11c5374a/detail",
-   "cover_image": "https://images.nobroker.in/images/8aa9a4afa2a0f65001a2a18a11c5374a/8aa9a4afa2a0f65001a2a18a11c5374a_61971_436155_large.jpg",
-   "gallery_count": 3,
-   "strengths": [
-    "Verified active in TNHB Colony, Velachery (0.84 km)",
-    "Semi-furnished with built-in granite shelving",
-    "Rs.12,000/mo in a core target neighborhood"
-   ],
-   "caveats": [
-    "Higher deposit (Rs.50,000) for 442 sqft",
-    "Listed for Male tenants only",
-    "Only 3 gallery photos; verify paint completion"
-   ],
-   "image_files_inspected": [
-    "c16_c5374a_0.jpg",
-    "c16_c5374a_1.jpg"
-   ],
-   "image_observations": "Clean glossy pale green/cream vitrified floor tiles, soft pink painted walls, and 3-tier built-in black granite shelf. Small grilled window visible in first shot. A few small paint tins sit neatly in one corner, suggesting recent repainting. No water damage observed.",
-   "available": "Dec 22, 2026",
-   "meta_score": 73,
-   "live_active": true,
-   "listed_by_role": "owner"
-  },
-  {
-   "rank": 9,
-   "id": "nb-8aa9ae929c5fae35019c5fea2b3a17f6",
-   "tier": "Near Velachery centre, low deposit",
-   "title": "1 BHK House for Rent  In 52, Throwpathy Amman Koil 1st St, Lakshmi Puram, Velachery, Chennai, Tamil Nadu 600042, India",
-   "locality": "Velachery",
-   "sub_locality": "52, Throwpathy Amman Koil 1st St, Lakshmi Puram, Velachery, Chennai, Tamil Nadu 600042, India",
-   "scope": "target",
-   "dist_km": 0.78,
-   "rent": 14000,
-   "maintenance": 0,
-   "total_rent": 14000,
-   "deposit": 30000,
-   "sqft": "500 sqft",
-   "furnishing": "Unfurnished",
-   "tenant": "Male",
-   "posted_raw": "Dec 27, 2026",
-   "posted_iso": "2026-11-28",
-   "relative_date": "4d ago",
-   "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-52-throwpathy-amman-koil-1st-st-lakshmi-puram-velachery-chennai-tamil-nadu-600042-india-chennai-for-rs-14000/8aa9ae929c5fae35019c5fea2b3a17f6/detail",
-   "cover_image": "https://images.nobroker.in/images/8aa9ae929c5fae35019c5fea2b3a17f6/8aa9ae929c5fae35019c5fea2b3a17f6_16445_enhance_large.jpg",
-   "gallery_count": 17,
-   "strengths": [
-    "Verified active in target Velachery (0.78 km)",
-    "Low deposit (Rs.30,000, ~2.1x rent) for Velachery",
-    "17 gallery photos and fresh posting (4d ago)"
-   ],
-   "caveats": [
-    "Higher rent (Rs.14,000/mo) and unfurnished",
-    "Listed for Male tenants only",
-    "Open kitchen shelves only (no closed cabinets)"
-   ],
-   "image_files_inspected": [
-    "c04_3a17f6_0.jpg",
-    "c04_3a17f6_1.jpg"
-   ],
-   "image_observations": "Clean, fresh cream paint and polished dark maroon/grey granite slab flooring. Bright kitchen with sliding grilled window directly above the counter for ventilation, stainless steel sink, and checkered beige backsplash. Minor dust on counter needs a wipe. NoBroker watermark present; no dampness or wall stains seen.",
-   "available": "Nov 30, 2026",
-   "meta_score": 71,
-   "live_active": true,
-   "listed_by_role": "owner"
-  },
-  {
-   "rank": 10,
-   "id": "nb-8a9fad828460feeb0184615718ba37cd",
-   "tier": "Furnished Adambakkam backup",
-   "title": "1 BHK House for Rent  In 19th Street Nehru Colony",
-   "locality": "Adambakkam",
-   "sub_locality": "19th Street Nehru Colony",
-   "scope": "nearby",
-   "dist_km": 2.24,
-   "rent": 14000,
-   "maintenance": 300,
-   "total_rent": 14300,
-   "deposit": 50000,
-   "sqft": "600 sqft",
-   "furnishing": "Fully furnished",
-   "tenant": "Anyone",
-   "posted_raw": "Dec 29, 2026",
-   "posted_iso": "2026-12-29",
-   "relative_date": "2d ago",
-   "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-19th-street-nehru-colony-chennai-for-rs-14000/8a9fad828460feeb0184615718ba37cd/detail",
-   "cover_image": "https://images.nobroker.in/images/8a9fad828460feeb0184615718ba37cd/8a9fad828460feeb0184615718ba37cd_74095_317108_large.jpg",
-   "gallery_count": 3,
-   "strengths": [
-    "Open to Anyone (no gender/family restriction)",
-    "Very fresh (2d ago) near Adambakkam (Nehru Colony, 2.24 km)",
-    "600 sqft with closed lower kitchen cabinets"
-   ],
-   "caveats": [
-    "Highest rent in shortlist (Rs.14,300/mo) and Rs.50,000 deposit",
-    "Verify 'Fully furnished' claim: inspected shots look closer to semi-furnished",
-    "Chipped laminate on bookshelf and door frame",
-    "Listing note is garbled about a tenant vacating on the 5th; confirm keys"
-   ],
-   "image_files_inspected": [
-    "c18_ba37cd_0.jpg",
-    "c18_ba37cd_1.jpg"
-   ],
-   "image_observations": "Very practical, bright kitchen with L-shaped black granite counter, closed lower cabinets, stainless sink, dual taps, white textured backsplash, and sliding grilled window. Room shows clean grey vitrified tiles and off-white walls, but particle-board shelving and door frame have visible peeling veneer and a looped cable on the wall.",
-   "available": "Sep 28, 2025",
-   "meta_score": 66,
+   "image_observations": "6 photos: freshly finished house exterior in navy blue, white and cream with compound wall; open kitchen with salmon-pink walls, white square tile backsplash, dark granite slab on peach masonry counters and dark stone cooking hearth; living room with pink walls, patterned mosaic tile floor, wooden window shutters, built-in corner shelves, decorative rope lights and a lit niche; empty bedroom with pink walls, built-in wall shelves and brown border tile floor; pooja alcove with arch niche, shelves and inlaid marble floor; clean tiled entry. Paint, tiles and counters look new with no stains or damp; no bathroom shown.",
+   "available": "22 Dec 2026",
+   "meta_score": 72,
    "live_active": true,
    "listed_by_role": "owner"
   }
  ],
  "rejected_after_visual_review": [
   {
-   "id": "nb-8a9fbf82806553cf0180656b18e10c63",
-   "reason": "Corrugated metal/asbestos sheet roof, makeshift aluminum partition, dim stained utility corner"
-  },
-  {
-   "id": "nb-8a9f92c392aa74d70192aae30f341241",
-   "reason": "Misleading 'Fully furnished' label; empty room under corrugated sheet roof with paint splatters and buckets"
-  },
-  {
-   "id": "nb-8a9fd282865487d7018654cd019a2f9f",
-   "reason": "Low-res blurry photos of dirty open shelves only, no room overview"
-  },
-  {
-   "id": "nb-8a9f9130747ca4810174818864a72471",
-   "reason": "Heavy staining/mold/grime on kitchen backsplash and sink corner"
-  },
-  {
-   "id": "nb-8a9f92d173ca553b0173cc9fc74e4f2d",
-   "reason": "Exterior-only photos showing severe black mold/algae water damage and peeling paint"
-  },
-  {
-   "id": "nb-8a9fad08800230cc0180025cada01307",
-   "reason": "Dirty raw cement floor with paint splatters and stained alcove shelves"
-  },
-  {
-   "id": "nb-8a9f9b8495bc42a60195bc9e46652dca",
-   "reason": "Dim interior photos stamped 22/03/2025 (~21 months old)"
-  },
-  {
-   "id": "nb-8aa9a3899c78771f019c79244c0711df",
-   "reason": "Narrow layout, harsh hot-pink walls with scuffs/peeling near ceiling; budget fallback only"
-  },
-  {
-   "id": "nb-8a9f928279cb8be80179cbb4846d15b3",
-   "reason": "Older worn terrazzo floor with wet/oily patches and people sitting in cover photo"
-  },
-  {
-   "id": "nb-ff80818151424e5c015143abbd491927",
-   "reason": "Visible lower-wall dampness/scuffing and very compact 400 sqft at Rs.12,500"
-  },
-  {
-   "id": "nb-8a9fb98494a250760194a29ff96a1f2b",
-   "reason": "Rusted rear security grille door and ladder/paint can mid-work in room"
-  },
-  {
-   "id": "nb-ff80818158e8f4560158ecf6e526657a",
-   "reason": "First 2 photos show only grilled balcony facing stained neighbor wall and front door"
-  },
-  {
-   "id": "nb-8a9f86ab7062bc9901706d38cff304b3",
-   "reason": "Only low-resolution photos of a door, old terrazzo floor and worn built-in shelf; no clear bedroom, kitchen or bathroom view"
-  },
-  {
-   "id": "nb-8aa9b484a2ad9ee301a2adefaf3814cb",
-   "reason": "Single exterior photo of the house facade; no interior, kitchen or bathroom photos to judge condition"
-  },
-  {
-   "id": "nb-ff808181663915f1016639427faa16ed",
-   "reason": "Faded exterior above closed shop shutters; old dark-brown tiled kitchen and empty room give weak value at Rs.14,000"
-  },
-  {
-   "id": "nb-8a9f80c970ac23fe0170ae89435957ca",
-   "reason": "Cluttered dusty room with boxes and shoes; building sits above busy market shops on a commercial street"
-  },
-  {
-   "id": "nb-8aa9ada99d2d5a71019d2d9884ce11b5",
-   "reason": "Worn corridor with exposed brick and peeling paint, old cracked door and basic bathroom; Rs.15,000 too high for condition"
-  },
-  {
-   "id": "nb-8a9fd182883942ac0188394b592c020c",
-   "reason": "Corrugated metal roof ceiling and paint buckets on the floor; 1RK at Rs.8,500 still asks Rs.50,000 deposit"
-  },
-  {
    "id": "nb-8a9f880392ebb0710192ebf827a8160a",
-   "reason": "Corrugated metal shed interior with concrete floor and plastic chair; not a finished 1BHK home"
+   "reason": "Makeshift/unsafe structure: photos show an unfinished corrugated metal shed with exposed steel trusses and bare concrete floor, not a livable 1BHK."
+  },
+  {
+   "id": "nb-8a9faf827aa3d421017aa418c9cc25b2",
+   "reason": "Photos do not show the home: one exterior shot of a weathered, stained facade with a TO LET sign; 225 sqft for Rs 14,000 total is also tiny and poor value."
+  },
+  {
+   "id": "nb-8a9fef83846f287201846fb80c1a75a5",
+   "reason": "Heavy damp/mould and peeling paint over the building exterior and wash area, with a grimy moss-stained bathroom stall; poor, neglected condition and no clean interior rooms shown."
+  },
+  {
+   "id": "nb-8a9f98827c3b4f3e017c448f5fa97d72",
+   "reason": "Photos do not show the home: a single exterior shot of a weathered building with an open shed, no interior rooms, kitchen or bathroom shown; 350 sqft at Rs 12,000 is also weak value."
+  },
+  {
+   "id": "nb-8a9fa0827786e73c0177870dc1e50f58",
+   "reason": "Photos show only the exterior; description admits a common/shared bathroom for 2 members, so it is not a self-contained 1BHK."
+  },
+  {
+   "id": "nb-8a9f92438cdc8c7b018cddd9b2a778e2",
+   "reason": "Photos show stained, peeling walls, a soiled floor and a crammed dim kitchen, so the unit is in poor condition, and the deposit is 8.3x rent."
+  },
+  {
+   "id": "nb-8a9fef8389025940018905db755f7335",
+   "reason": "Photos show only the exterior building facade and gate, no interior; ad describes cement sheet construction and asks 10x rent deposit."
+  },
+  {
+   "id": "nb-8aa9b588a25e035c01a25e3920c50d71",
+   "reason": "It is a cement sheet shed-style house shared by 2-3 male bachelors, with grimy stained kitchen walls and no proper rooms shown."
+  },
+  {
+   "id": "nb-ff80818168277865016827e324dd4e56",
+   "reason": "Photos do not show the home: the single image is a generic builder rendering, so condition cannot be verified."
+  },
+  {
+   "id": "a99-M96475894",
+   "reason": "Photo shows an unfinished cement-block structure with corrugated sheet roof, debris and exposed wiring; uninhabitable."
+  },
+  {
+   "id": "nb-ff8081816687300d01668ad2a6a847e2",
+   "reason": "Photos do not show the home: the only image is the exterior gate, so interior condition is unknown."
+  },
+  {
+   "id": "nb-8aa9b4a99abef9a2019abf1411170b64",
+   "reason": "The only photo is a weathered exterior; the listing does not show the home, kitchen or bathroom at all."
+  },
+  {
+   "id": "nb-8a9fab827e677e39017e67cb3733237d",
+   "reason": "The only photo is an exterior facade with rubble outside; the home interior is not shown at all."
+  },
+  {
+   "id": "nb-8a9fa5827c1b1f84017c1d353f8e08a8",
+   "reason": "Photos do not show the home: both images are duplicate exterior shots of the building facade. 200 sqft advertised at Rs 12,000 is 1RK-sized and likely mislabeled as 1BHK."
+  },
+  {
+   "id": "nb-8a9f922a75f494ea0175f51395f126ea",
+   "reason": "Poor and unclean condition: grimy squat-toilet bathroom, stained walls and worn floors."
+  },
+  {
+   "id": "nb-8a9fb2849a51fe88019a521542f70397",
+   "reason": "Lone dim photo shows only a wall and pink doors, not the home's rooms, kitchen or bathroom; 300 sqft at Rs 15000 is poor value."
   },
   {
    "id": "nb-8aa9a94ba1350a0501a1356d52163f25",
-   "reason": "Photo shows a vacant plot with bricks, debris and garbage, not a ready-to-occupy home"
+   "reason": "Photos do not show the home: the only image is a vacant, debris-filled plot with a small structure in the distance."
+  },
+  {
+   "id": "nb-ff8081815d3571c6015d3581b3ba029c",
+   "reason": "Photos do not show the home: 7 of 8 are terrace/rooftop exterior shots (one with a scribbled green outline); only one partial interior photo shows a stained worn wall, so the 1BHK cannot be verified and the listing is effectively misleading."
+  },
+  {
+   "id": "nb-8a9f92d173ca553b0173cc9fc74e4f2d",
+   "reason": "Photos only show the stained, damp exterior/courtyard and a toilet door, not the home interior; dark old ground-floor unit."
+  },
+  {
+   "id": "nb-8a9f930e7507b2890175081202bf2f7d",
+   "reason": "Mislabeled listing: it is a 2-person sharing arrangement (owner text), not a private 1BHK, and the photos show only cluttered shared living space with no separate bedroom or bathroom."
+  },
+  {
+   "id": "nb-ff808181622f0e4201622f5c53d10f4f",
+   "reason": "Photos do not show the home: the only image is a cluttered terrace with visible black damp/mould stains on the parapet. Interior condition is unknown."
+  },
+  {
+   "id": "nb-ff8081816ea68d53016ea76364b13b65",
+   "reason": "Photos do not show the home: the single image is only the exterior facade, so interior condition is unverifiable."
+  },
+  {
+   "id": "nb-8aa9b0b29fa3ff13019fa423067c1155",
+   "reason": "Makeshift cement-sheet house with corrugated roof visible inside every room, stained walls and grimy bathroom; not suitable."
+  },
+  {
+   "id": "nb-8a9f96c38ebdcfb0018ebdf0f8b10cb5",
+   "reason": "Tiny 300 sqft unit at Rs 15,000 in visibly worn condition: grimy blackened kitchen counters, stained walls with a damp patch and peeling/cracked plaster, and door-frame grime."
+  },
+  {
+   "id": "nb-ff80818164c6942b0164c9e320815cff",
+   "reason": "Poor condition: dim photos show stained, patchy walls, bare worn floor and a dirty old fridge against grimy tiled dado; bad value at Rs 15,000 for 350 sqft."
+  },
+  {
+   "id": "nb-8aa9abeaa2549d0701a255261dae383c",
+   "reason": "Poor condition: stained walls, worn dirty floors, clutter, and a crude wooden loft staircase that looks makeshift."
+  },
+  {
+   "id": "nb-8a9f9a827d4b9bbc017d4c18f95f47eb",
+   "reason": "Photos show only the building exterior, and ad text says 2-sharing only for spinsters - shared room mislabelled as a 1BHK."
+  },
+  {
+   "id": "nb-8aa9851fa298039d01a298160c5b0676",
+   "reason": "Photos do not show the home: both images are exterior street views of the building, with no interior, kitchen or bathroom shown."
+  },
+  {
+   "id": "nb-8aa99c829cb8160b019cb82848680669",
+   "reason": "Poor and partially unfinished condition: rough makeshift kitchen slab, dirty corridor floor with grime and debris, and area discrepancy (200 sqft in description vs 500 sqft listed)."
+  },
+  {
+   "id": "mb-88036759",
+   "reason": "Misleading 1BHK label: 200 sqft single-room unit is 1RK scale, with no kitchen or bathroom shown and stained walls."
+  },
+  {
+   "id": "mb-88075999",
+   "reason": "Listing quality fails: one hazy kitchen-only photo with no rooms or bathroom shown, and the only visible surfaces look worn and stained; deposit unverified."
+  },
+  {
+   "id": "nb-8a9f85827f0b00ab017f0b07f62b008d",
+   "reason": "Cramped 350 sqft unit at Rs 13,000 with Rs 50,000 deposit; worn bathroom/kitchen and cluttered, scuffed rooms in poor condition."
+  },
+  {
+   "id": "nb-8a9fb4827cbcb2d6017cbcc48abc08b6",
+   "reason": "Poor condition: rough dirty concrete slab counter, grimy floors and heavy green tint; 400 sqft at Rs 15,000 is poor value with stale availability."
+  },
+  {
+   "id": "nb-8a9f8582813208cc0181325752c636e3",
+   "reason": "Photos do not show the home: both shots are of the exterior gate and door with no interior, kitchen or bathroom."
+  },
+  {
+   "id": "nb-8a9f8c839025dec10190262e52152420",
+   "reason": "Owner description calls it a cement sheet house (makeshift roofing) and photos show scuffed walls and a bare temporary kitchen slab."
+  },
+  {
+   "id": "nb-8a9f92038f5628d7018f568534391f69",
+   "reason": "Single dark photo of a worn, scuffed room with no kitchen or bathroom shown; poor visual condition for Rs 13,000 unfurnished."
+  },
+  {
+   "id": "nb-8a9fa0838be03567018be1caf2df256c",
+   "reason": "Photos do not show the home: the only image is of the building exterior and yard with an auto parked against the wall. No interior, kitchen or bathroom evidence."
+  },
+  {
+   "id": "nb-8a9fbd828113c77d018113d7faf209c0",
+   "reason": "Poor condition and incomplete evidence: single dark photo shows only a peeling wall, no working kitchen, bathroom or room layout."
+  },
+  {
+   "id": "nb-8a9fd3ac8688ab64018688bcbb870a6b",
+   "reason": "No real listing photos: only Google Street View exterior screenshots from Feb 2022; interior and condition unverified."
+  },
+  {
+   "id": "nb-8aa9ab7da14ec96601a14ef437ae175e",
+   "reason": "Shared roommate room mislabeled as a 1BHK, with visible damp/mould damage on the purple bedroom wall (photo 4) and a stale availability date."
+  },
+  {
+   "id": "nb-8aa9af26a17721a401a177ae6c575f20",
+   "reason": "Photo shows only the common stairwell at night, not the unit; Rs 2,000 rent for 800 sqft is implausible and likely a typo or shared bed."
+  },
+  {
+   "id": "nb-8aa9b484a2ad9ee301a2adefaf3814cb",
+   "reason": "Photos do not show the home: the only image is the exterior wall and window. The listing text ('located at the parking of the main house') suggests the unit may be a parking-level space rather than a proper 1BHK."
+  },
+  {
+   "id": "nb-ff8081816a9c1465016a9c1d79fa0530",
+   "reason": "One photo only shows a curtained corner with a fridge and two closed doors; no bedroom, kitchen or bathroom is shown and the curtain partition suggests a shared or divided layout, not a verified 1BHK. 200 sqft with a 5x deposit."
+  },
+  {
+   "id": "nb-ff8081816ca36a2e016ca3ee121c550d",
+   "reason": "Only photo is an exterior grill gate with broken threshold; no interior is shown and the unit is a tiny 300 sqft space at Rs 8,800 total rent."
+  },
+  {
+   "id": "nb-8a9f8b8395508585019550d5af2a25ed",
+   "reason": "Poor value and condition: only 2 narrow photos, stained bathroom with exposed wiring, Rs 12,500 total for 450 sqft."
+  },
+  {
+   "id": "nb-8a9fb68d775c9efa01775cf3fb351a7b",
+   "reason": "Poor visual condition: teal walls are grimy and worn, kitchen is a rough concrete slab with stained shelves, and the listing description 'sheet house--' points to a sheet-roofed structure. No bathroom shown."
+  },
+  {
+   "id": "nb-8aa9b6d49e77d380019e784c616d3bc3",
+   "reason": "Unit sits directly under exposed corrugated sheet roofing, which reads as a shed-style makeshift top-floor structure, and the 350 sqft unit carries a 5.7x deposit."
+  },
+  {
+   "id": "nb-8aa9b8fca298609a01a29873d4710689",
+   "reason": "No interior photos: the single image is a Google Maps exterior street shot, so the home's condition and layout cannot be verified."
+  },
+  {
+   "id": "nb-8aa99ae79e8d4858019e8d53912403fe",
+   "reason": "Photos do not show the home: both are exterior facade and gate shots with no interior, kitchen or bathroom."
+  },
+  {
+   "id": "mb-87684197",
+   "reason": "Single cramped 380 sqft room with a kitchen corner reads as 1RK-like rather than a 1BHK, with stained walls and a damaged patch, plus unknown deposit."
+  },
+  {
+   "id": "nb-8a9f88448ef6118d018ef622bdd10643",
+   "reason": "Old, poorly maintained structure with exposed corrugated sheet roofing, stained walls and dim, cluttered interior - poor condition for a curated shortlist."
+  },
+  {
+   "id": "nb-8a9fb0847dacd3a3017dacfca9db1967",
+   "reason": "Poor visual condition: water-stained walls, heavily stained worn red oxide floor and damp-looking marks throughout."
+  },
+  {
+   "id": "nb-8a9fbd827fa1a25e017fa1e8e5b02c02",
+   "reason": "Misleading listing: single photo shows building exterior only, and the owner description offers a single room with no kitchen, not a 1BHK."
+  },
+  {
+   "id": "nb-8a9fd58389440396018944b7e5867b58",
+   "reason": "Photos do not show the home: both are exterior shots of the building, one a Google Street View frame, with no interior, kitchen or bathroom."
+  },
+  {
+   "id": "nb-8aa9a29fa2a0516801a2a0becde60641",
+   "reason": "Shared-accommodation listing ('Bachelor for 2 share') mislabeled as a 1BHK; photos show one cramped teal room with a cooler and peeling doorway, and the listing is marked inactive."
+  },
+  {
+   "id": "nb-8a9fc1827f0723a0017f073b98b20d8a",
+   "reason": "Photos cover only pink walls, doors and worn chipped shelves with no kitchen or bathroom; floor number and locality are misstated."
+  },
+  {
+   "id": "nb-8a9f92c392aa74d70192aae30f341241",
+   "reason": "Interior sits under a sloped corrugated sheet roof with worn stained floors and bare rooms; the 'fully furnished' listing shows no furniture and one of only three photos is the exterior."
+  },
+  {
+   "id": "nb-8a9fb6827fa1a26d017fa1e8a3582bc2",
+   "reason": "Listing photo shows only the building exterior at night, not the home; deposit is a Rs 1 placeholder."
+  },
+  {
+   "id": "nb-8a9fbf82806553cf0180656b18e10c63",
+   "reason": "Photos show an unfinished basic structure: bare cement floor, rough orange plaster, corrugated sheet ceiling and a makeshift bathroom with drums; poor condition and not move-in ready."
+  },
+  {
+   "id": "nb-8aa9b7f7a24bc5d801a24bfb21c80dc6",
+   "reason": "Poor visual condition: grimy stained floors, scuffed and peeling walls, broken window shutter and chipped counter."
+  },
+  {
+   "id": "nb-8a9f9b8f9818953a019818c090b40dee",
+   "reason": "Score below 52: cramped 350 sqft unit with scuffed grey floor and grimy corridor in far Padi."
+  },
+  {
+   "id": "a99-K96405544",
+   "reason": "Tiny 100 sqft room with a corrugated cement sheet roofed entry, no kitchen or bathroom shown, and 5x deposit; not a full 1BHK."
+  },
+  {
+   "id": "nb-8a9f8ae170d8995c0170d9190cb946e2",
+   "reason": "Photos do not show the home (exterior only), and NoBroker metadata marks the listing as no longer live."
+  },
+  {
+   "id": "nb-8a9f8b439285fa4501928601bfa9011c",
+   "reason": "Score below 52: cramped 350 sqft with stained walls, cluttered rooms and a bare concrete-slab kitchenette above a commercial building, in an extended locality 4.33 km out."
+  },
+  {
+   "id": "nb-8a9f8cc38de4cb54018de4df2e260bb2",
+   "reason": "Score below 52: 300 sqft at Rs 15000 is very expensive and the photos show a cramped, cluttered 1RK-style layout with overstuffed storage, not a comfortable 1BHK."
+  },
+  {
+   "id": "nb-8aa9b1e8a2820fca01a282d41fcd4e06",
+   "reason": "Photos barely show the interior and reveal an aged, small structure with a sloping corrugated/asbestos roof and damp-stained exterior walls; claimed 850 sqft is not evidenced."
+  },
+  {
+   "id": "nb-8a9f80c970ac23fe0170ae89435957ca",
+   "reason": "Score below 52: worn, stained and cluttered interiors, 430 sqft at Rs 12,000 and a 3rd floor walk-up with no lift."
+  },
+  {
+   "id": "nb-8aa9ae22a29860c301a298bcd3252579",
+   "reason": "Photos do not show the home: the only image is a worn exterior facade with peeling paint."
   }
  ],
  "geocoding_anomalies_excluded": [
@@ -642,9 +894,249 @@
  ],
  "rejected_for_future_possession": [
   {
+   "id": "nb-8a9fb386948d46b601948d563e370451",
+   "available": "Jan 10",
+   "reason": "Future possession date (10 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fb082824deb1301824e7d5f30756f",
+   "available": "Jan 30",
+   "reason": "Future possession date (30 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa9a5baa2bc6d6201a2bcb331a01ba0",
+   "available": "Jan 15",
+   "reason": "Future possession date (15 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fd282865487d7018654cd019a2f9f",
+   "available": "Jan 02",
+   "reason": "Future possession date (02 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-ff8081815f2945bc015f29ebe7894649",
+   "available": "Jan 02",
+   "reason": "Future possession date (02 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa9a3899c78771f019c79244c0711df",
+   "available": "Jan 20",
+   "reason": "Future possession date (20 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f9e8276fb3d2a0176fbddc0f52e27",
+   "available": "Feb 27",
+   "reason": "Future possession date (Feb 27, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-ff80818151495081015152071f0942aa",
+   "available": "Feb 28",
+   "reason": "Future possession date (28 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-ff808181659249a401659534c9d331bc",
+   "available": "Jan 19",
+   "reason": "Future possession date (Jan 19, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f9130747ca4810174818864a72471",
+   "available": "Jan 15",
+   "reason": "Future possession date (15 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f86ab7062bc9901706d38cff304b3",
+   "available": "Jan 01",
+   "reason": "Future possession date (01 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fb0827ff36741017ff3790deb0957",
+   "available": "Feb 27",
+   "reason": "Future possession date (Feb 27, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-ff808181635efe32016362736bba2f01",
+   "available": "Jan 31",
+   "reason": "Future possession date (Jan 31, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f8fce6fe0df05016fe79ccfae61e8",
+   "available": "Jan 30",
+   "reason": "Future possession date (Jan 30, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa9a083a2ac1e3f01a2ac80fc022b19",
+   "available": "Jan 01",
+   "reason": "Future possession date (01 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fc1828040a2660180413d57e764ba",
+   "available": "Jan 20",
+   "reason": "Future possession date (20 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fbb8495dc0e6e0195e0dd769e06e7",
+   "available": "Jan 31",
+   "reason": "Future possession date (Jan 31, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f828875a6c19f0175a7608cb35b86",
+   "available": "Jan 03",
+   "reason": "Future possession date (03 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fb0827e2e3386017e2e9553a9333d",
+   "available": "Feb 01",
+   "reason": "Future possession date (01 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fc48282255cd3018225662b0602e2",
+   "available": "Jan 04",
+   "reason": "Future possession date (Jan 04, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f878396000b0d0196006cb21325b9",
+   "available": "Jan 14",
+   "reason": "Future possession date (Jan 14, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fa1b277bee7560177bee8fd5f000e",
+   "available": "Jan 19",
+   "reason": "Future possession date (Jan 19, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fb88a8953757b01895441993e05a7",
+   "available": "Feb 01",
+   "reason": "Future possession date (01 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa9bf349c5a8899019c5b37627a5359",
+   "available": "Jan 15",
+   "reason": "Future possession date (15 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-ff80818163f908bc0163fd2a665342a1",
+   "available": "Feb 15",
+   "reason": "Future possession date (15 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa9b31f9e677e2a019e67c8f5fb19f6",
+   "available": "Jan 01",
+   "reason": "Future possession date (01 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9feb828894069b018894403d601d77",
+   "available": "Jan 31",
+   "reason": "Future possession date (Jan 31, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-ff8081816b456761016b459f42a0299e",
+   "available": "Jan 31",
+   "reason": "Future possession date (Jan 31, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fc2827bc59ee0017bc61ae22b2896",
+   "available": "Feb 26",
+   "reason": "Future possession date (26 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fbd839531356d019531972f992f14",
+   "available": "Feb 01",
+   "reason": "Future possession date (01 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa98da99cd6fc7c019cd7239989114f",
+   "available": "Jan 01",
+   "reason": "Future possession date (01 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fbe82809cb05401809d37892b675c",
+   "available": "Jan 31",
+   "reason": "Future possession date (Jan 31, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f8882796a54ad01796ad00c6e2bcf",
+   "available": "Jan 14",
+   "reason": "Future possession date (Jan 14, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa9ac84a258dce501a25942f50020aa",
+   "available": "Jan 01",
+   "reason": "Future possession date (01 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fc88381802e340181806877b32626",
+   "available": "Feb 02",
+   "reason": "Future possession date (Feb 02, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa9bbeba2c5030901a2c542737d0fbc",
+   "available": "Jan 08",
+   "reason": "Future possession date (08 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fcd82845a8f0c01845af2f98d3d72",
+   "available": "Jan 05",
+   "reason": "Future possession date (05 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fa48280926378018092f56dea5ff3",
+   "available": "Jan 01",
+   "reason": "Future possession date (01 Jan 2027); user needs keys immediately"
+  },
+  {
    "id": "nb-8a9f88438e07a267018e07e83f6925b8",
-   "available": "Jan 09, 2027",
-   "reason": "Future possession date (Jan 09, 2027); user needs keys immediately"
+   "available": "Jan 10",
+   "reason": "Future possession date (10 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f03838a2c7c45018a2ce31106531d",
+   "available": "Jan 10",
+   "reason": "Future possession date (10 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8aa9bdaca2c5df1c01a2c687d9744bb7",
+   "available": "Feb 27",
+   "reason": "Future possession date (Feb 27, 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f829c6fe09973016fe15f0dc73f8f",
+   "available": "Jan 14",
+   "reason": "Future possession date (14 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-ff8081816e2141c3016e2253ca06252e",
+   "available": "Feb 28",
+   "reason": "Future possession date (28 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f9150748b818501748b8709060240",
+   "available": "Jan 15",
+   "reason": "Future possession date (15 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f90827addc370017addf3340b1c5c",
+   "available": "Jan 10",
+   "reason": "Future possession date (10 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fac8277182dc00177188e174005c3",
+   "available": "Jan 15",
+   "reason": "Future possession date (15 Jan 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9f8fcb6fd719e3016fd7b91cf548ea",
+   "available": "Feb 20",
+   "reason": "Future possession date (20 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-ff80818161742351016174b29fa642fe",
+   "available": "Feb 01",
+   "reason": "Future possession date (01 Feb 2027); user needs keys immediately"
+  },
+  {
+   "id": "nb-8a9fb9827895455b017895b17dc00cd3",
+   "available": "Jan 02",
+   "reason": "Future possession date (02 Jan 2027); user needs keys immediately"
   }
  ],
  "rescored_as_of": "2026-12-31"
