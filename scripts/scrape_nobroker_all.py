@@ -7,8 +7,11 @@ import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
+from pathlib import Path
 
-OUT_PATH = r"C:\Users\rjaya\Desktop\currently-working-projects\veedu\archive\swarm-2026-12-30\nobroker_raw.json"
+ROOT = Path(__file__).resolve().parent.parent
+OUT_PATH = ROOT / "data" / "nobroker_raw.json"
+LEGACY_PATH = ROOT / "archive" / "swarm-2026-12-30" / "nobroker_raw.json"
 API_URL = "https://www.nobroker.in/api/v3/multi/property/RENT/filter"
 HEADERS = {
     "User-Agent": (
@@ -27,27 +30,38 @@ PRIMARY_CENTERS = {
     "Saligramam": (13.0545488, 80.2011306, "ChIJr4GqV8ZmUjoROXDfrUHNuks"),
 }
 
+NEW_CENTERS = {
+    "Koyambedu": (13.0694, 80.1948, ""),
+    "KK Nagar": (13.0410, 80.1994, ""),
+    "Valasaravakkam": (13.0405, 80.1723, ""),
+    "Vadapalani": (13.0500, 80.2121, ""),
+    "Ramapuram": (13.0317, 80.1817, ""),
+    "Porur": (13.0382, 80.1565, ""),
+    "Arumbakkam": (13.0628, 80.2124, ""),
+    "Ashok Nagar": (13.0373, 80.2123, ""),
+    "Nerkundram": (13.0688, 80.1839, ""),
+    "Alwarthirunagar": (13.0468, 80.1856, ""),
+    "Maduravoyal": (13.0645, 80.1635, ""),
+    "West Mambalam": (13.0382, 80.2209, ""),
+    "Kodambakkam": (13.0521, 80.2255, ""),
+    "Aminjikarai": (13.0730, 80.2200, ""),
+    "Nesapakkam": (13.0420, 80.1905, ""),
+    "Choolaimedu": (13.0630, 80.2245, ""),
+}
+
+TARGET_CENTERS = {**PRIMARY_CENTERS, **NEW_CENTERS}
+
 NEARBY_CENTERS = [
     ("Ekkatuthangal", 13.0218, 80.2055, ""),
     ("Saidapet", 13.0213, 80.2231, ""),
     ("Alandur", 12.9975, 80.2006, ""),
     ("St Thomas Mount", 13.0040, 80.1945, ""),
-    ("Ramapuram", 13.0317, 80.1817, ""),
     ("Madipakkam", 12.9647, 80.1961, ""),
     ("Nanganallur", 12.9807, 80.1882, ""),
-    ("Vadapalani", 13.0500, 80.2121, ""),
-    ("Valasaravakkam", 13.0405, 80.1723, ""),
-    ("Alwarthirunagar", 13.0468, 80.1856, ""),
-    ("Koyambedu", 13.0694, 80.1948, ""),
-    ("Ashok Nagar", 13.0373, 80.2123, ""),
-    ("KK Nagar", 13.0410, 80.1994, ""),
-    ("Kodambakkam", 13.0521, 80.2255, ""),
     ("Taramani", 12.9863, 80.2432, ""),
     ("Adyar", 13.0012, 80.2565, ""),
     ("Perungudi", 12.9654, 80.2461, ""),
     ("Pallikaranai", 12.9349, 80.2137, ""),
-    ("Porur", 13.0382, 80.1565, ""),
-    ("West Mambalam", 13.0382, 80.2209, ""),
 ]
 
 
@@ -151,7 +165,7 @@ def normalize_item(item, source_query):
     if lat is not None and lon is not None:
         try:
             flat, flon = float(lat), float(lon)
-            for tname, (tlat, tlon, _) in PRIMARY_CENTERS.items():
+            for tname, (tlat, tlon, _) in TARGET_CENTERS.items():
                 d = haversine_km(flat, flon, tlat, tlon)
                 if d < nearest_km:
                     nearest_km = d
@@ -222,14 +236,21 @@ def normalize_item(item, source_query):
 def main():
     jobs = []
     for name, (lat, lon, pid) in PRIMARY_CENTERS.items():
-        jobs.append((name, lat, lon, pid, 3.5, 0, 10))
-        jobs.append((name, lat, lon, pid, 3.5, 1, 5))
+        jobs.append((name, lat, lon, pid, 3.5, 0, 15))
+    core_new = {"Koyambedu", "KK Nagar", "Valasaravakkam", "Vadapalani"}
+    for name, (lat, lon, pid) in NEW_CENTERS.items():
+        pages = 30 if name in core_new else 15
+        jobs.append((name, lat, lon, pid, 3.0, 0, pages))
     for name, lat, lon, pid in NEARBY_CENTERS:
-        jobs.append((name, lat, lon, pid, 3.0, 0, 12))
-        jobs.append((name, lat, lon, pid, 3.0, 1, 4))
+        jobs.append((name, lat, lon, pid, 3.0, 0, 10))
 
     print(f"Sweeping {len(jobs)} NoBroker API queries...")
     all_items = {}
+    if LEGACY_PATH.exists():
+        for item in json.loads(LEGACY_PATH.read_text(encoding="utf-8")):
+            item_id = str(item.get("id") or "")
+            if item_id:
+                all_items[item_id] = item
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
         futs = [ex.submit(sweep_center, *j) for j in jobs]
         for fut in concurrent.futures.as_completed(futs):
@@ -244,6 +265,7 @@ def main():
             print(f"  {name:16s} shared={shared} api_total={total:3d} got={len(items):3d} new={added:3d}")
 
     out = list(all_items.values())
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     print(f"NOBROKER DONE: {len(out)} unique listings -> {OUT_PATH}")

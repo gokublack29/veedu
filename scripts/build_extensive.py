@@ -14,15 +14,35 @@ TARGETS = [
     ("Velachery", ("velachery", "velacheri")),
     ("Adambakkam", ("adambakkam",)),
     ("Guindy", ("guindy",)),
+    ("Nerkundram", ("nerkundram", "neerkundram")),
+    ("Nesapakkam", ("nesapakkam",)),
+    ("Choolaimedu", ("choolaimedu",)),
+    ("Alwarthirunagar", ("alwarthirunagar", "alwartirunagar")),
+    ("Koyambedu", ("koyambedu", "koyembedu")),
+    ("KK Nagar", ("kk nagar", "k. k. nagar", "k.k. nagar")),
+    ("Valasaravakkam", ("valasaravakkam",)),
+    ("Vadapalani", ("vadapalani",)),
+    ("Ramapuram", ("ramapuram",)),
+    ("Porur", ("porur",)),
+    ("Arumbakkam", ("arumbakkam",)),
+    ("Ashok Nagar", ("ashok nagar",)),
+    ("Maduravoyal", ("maduravoyal", "maduravayal")),
+    ("West Mambalam", ("west mambalam",)),
+    ("Kodambakkam", ("kodambakkam",)),
+    ("Aminjikarai", ("aminjikarai",)),
 ]
 TARGET_NAMES = {n for n, _ in TARGETS}
 BORDERS = (
     "ekkatuthangal", "saidapet", "alandur", "st thomas mount", "st. thomas mount",
     "ramapuram", "madipakkam", "nanganallur", "vadapalani", "valasaravakkam",
-    "alwarthirunagar", "chinmaya nagar", "jafferkhanpet", "jaffarkhanpet",
+    "alwarthirunagar", "alwartirunagar", "chinmaya nagar", "jafferkhanpet", "jaffarkhanpet",
     "ashok nagar", "kk nagar", "k.k. nagar", "kodambakkam", "taramani",
     "adyar", "perungudi", "pallikaranai", "west mambalam", "porur",
-    "kotturpuram", "little mount", "puzhuthivakkam",
+    "kotturpuram", "little mount", "puzhuthivakkam", "koyambedu", "koyembedu",
+    "nerkundram", "neerkundram", "nesapakkam", "choolaimedu", "maduravoyal",
+    "maduravayal", "aminjikarai", "arumbakkam", "mmda colony", "mgr nagar",
+    "padi kuppam", "dasarathapuram", "shanthi nagar", "virugambakkam",
+    "saligramam", "koyambedu", "kk nagar", "ashok nagar", "valasaravakkam",
 )
 BAD_REASONS = {"POSTEDBYBROKER", "NC_BROKER_ABUSE", "SOLD_OUT_CLOSED", "OTHER_CITIES", "OTHER_LISTING_TYPE"}
 BAD_OLX_RE = re.compile(
@@ -167,8 +187,12 @@ def main():
         counts[rec["source"]] = counts.get(rec["source"], 0) + 1
         return True
 
+    def raw_path(name):
+        fresh = os.path.join(DATA_DIR, name)
+        return fresh if os.path.exists(fresh) else os.path.join(SWARM, name)
+
     # 1. NoBroker massive API sweep
-    nb_raw = json.load(open(os.path.join(SWARM, "nobroker_raw.json"), encoding="utf-8"))
+    nb_raw = json.load(open(raw_path("nobroker_raw.json"), encoding="utf-8"))
     for x in nb_raw:
         if not x.get("active") or x.get("for_lease"):
             continue
@@ -410,7 +434,7 @@ def main():
                 })
 
     # 7. OLX massive fresh API sweep (olx_raw.json)
-    olx_raw = json.load(open(os.path.join(SWARM, "olx_raw.json"), encoding="utf-8"))
+    olx_raw = json.load(open(raw_path("olx_raw.json"), encoding="utf-8"))
     for x in olx_raw:
         blob = f"{x.get('locality','')} {x.get('title','')} {x.get('description','')}"
         if BAD_OLX_RE.search(blob) or is_ladies_only(blob) or is_family_only("", blob):
@@ -480,6 +504,39 @@ def main():
             "images": x.get("images") or [],
             "note": note,
         })
+
+    # 8. Stealth portal scrape (99acres, Magicbricks, Housing.com)
+    stealth_path = os.path.join(DATA_DIR, "stealth_rentals.json")
+    if os.path.exists(stealth_path):
+        for x in json.load(open(stealth_path, encoding="utf-8")):
+            loc = norm_loc(x.get("locality"), x.get("sub_locality", ""))
+            scope = "target" if loc in TARGET_NAMES else "nearby"
+            add_record({
+                "id": x["id"],
+                "source": x.get("source") or "Portal",
+                "scope": scope,
+                "dist_km": x.get("dist_km") or 0.0,
+                "locality": loc,
+                "sub_locality": x.get("sub_locality") or "",
+                "shared": bool(x.get("shared")),
+                "status": x.get("status") or "lead_confirm_deposit",
+                "title": x.get("title") or "",
+                "bhk": x.get("bhk"),
+                "rent": x.get("rent"),
+                "maintenance": x.get("maintenance") or 0,
+                "maintenance_text": x.get("maintenance_text") or "Check ad",
+                "total_rent": x.get("total_rent") or x.get("rent"),
+                "deposit": x.get("deposit"),
+                "tenant": x.get("tenant") or "Not stated",
+                "furnishing": x.get("furnishing") or "Not stated",
+                "sqft": x.get("sqft") or "Not stated",
+                "available": x.get("available") or "Not stated",
+                "posted_on": str(x.get("posted_on") or "Dec 2026")[:12],
+                "url": x.get("url"),
+                "cover_image": x.get("cover_image"),
+                "images": x.get("images") or [],
+                "note": x.get("note") or "",
+            })
 
     listings = list(merged.values())
     listings.sort(key=lambda r: (

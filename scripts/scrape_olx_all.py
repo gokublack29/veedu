@@ -6,9 +6,12 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 API_URL = "https://api.olx.in/relevance/v4/search"
-OUT_PATH = r"C:\Users\rjaya\Desktop\currently-working-projects\veedu\archive\swarm-2026-12-30\olx_raw.json"
+ROOT = Path(__file__).resolve().parent.parent
+OUT_PATH = ROOT / "data" / "olx_raw.json"
+LEGACY_PATH = ROOT / "archive" / "swarm-2026-12-30" / "olx_raw.json"
 
 HEADERS = {
     "User-Agent": (
@@ -185,7 +188,14 @@ def main():
             if done % 15 == 0:
                 print(f"  fetched {done}/{max_pages - 1} pages, unique ads={len(all_ads)}")
 
-    under_15k = [a for a in all_ads.values() if a["rent"] is not None and 2000 <= a["rent"] <= 15000]
+    fresh_under_15k = {a["id"]: a for a in all_ads.values() if a["rent"] is not None and 2000 <= a["rent"] <= 15000}
+    if LEGACY_PATH.exists():
+        for ad in json.loads(LEGACY_PATH.read_text(encoding="utf-8")):
+            ad_id = str(ad.get("id") or "")
+            if ad_id and ad_id not in fresh_under_15k:
+                fresh_under_15k[ad_id] = ad
+    under_15k = list(fresh_under_15k.values())
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(under_15k, f, ensure_ascii=False, indent=2)
     print(f"OLX DONE: total unique ads={len(all_ads)}, rent 2k..15k={len(under_15k)} -> {OUT_PATH}")
