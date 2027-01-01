@@ -23,51 +23,6 @@
  "recommendations": [
   {
    "rank": 1,
-   "id": "nb-8a9fac838b9965ec018b9a7c34c96795",
-   "tier": "Fresh 800 sqft new build",
-   "title": "1 BHK House for Rent In Ramapuram",
-   "locality": "Ramapuram",
-   "sub_locality": "Ramapuram",
-   "scope": "target",
-   "dist_km": 2.43,
-   "rent": 12000,
-   "maintenance": 0,
-   "total_rent": 12000,
-   "deposit": 50000,
-   "sqft": "800 sqft",
-   "furnishing": "Semi-furnished",
-   "tenant": "Male",
-   "posted_raw": "2026-12-17",
-   "posted_iso": "2026-12-17",
-   "relative_date": "2w ago",
-   "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-ramapuram-chennai-for-rs-12000/8a9fac838b9965ec018b9a7c34c96795/detail",
-   "cover_image": "https://images.nobroker.in/images/8a9fac838b9965ec018b9a7c34c96795/8a9fac838b9965ec018b9a7c34c96795_66192_661304_large.jpg",
-   "gallery_count": 5,
-   "strengths": [
-    "800 sqft new independent house at Rs.12,000/month with maintenance included",
-    "Fresh vivid paint, glossy cream vitrified tiles and clean lime-green kitchen",
-    "Ground floor, north-facing, owner-listed and verified active on 17 Dec 2026",
-    "Corporation and borewell water; open to two male bachelors"
-   ],
-   "caveats": [
-    "Rs.50,000 deposit (4.2x rent); total move-in Rs.62,000",
-    "No bathroom photo and no furniture visible despite semi-furnished tag",
-    "Male bachelors only, maximum two members, no parking",
-    "Ramapuram is 2.43 km from the locality centre, outside the focus cores"
-   ],
-   "image_files_inspected": [
-    "nb-8a9fac838b9965ec018b9a7c34c96795_1.jpg"
-   ],
-   "image_observations": "Five bright photos of a freshly finished ground-floor house. Living area has cream walls with a bright orange accent wall, glossy cream vitrified floor tiles and a tube light. Bedroom is painted lilac and pink with a grey vitrified floor, ceiling fan and grilled wooden window. Kitchen is lime green with light tile counters, a steel sink, tiled backsplash, wall shelves and a wooden grille window. A corridor/balcony has terracotta floor tiles, black metal railing and white walls looking out to palms. Paint looks fresh, floors clean, no cracks or damp seen. No bathroom photo and no furniture visible despite semi-furnished tag.",
-   "available": "24 Dec 2026",
-   "meta_score": 78,
-   "live_active": true,
-   "listed_by_role": "owner"
-  },
-  {
-   "rank": 2,
    "id": "nb-8aa9b832a2ab42cf01a2ab51b4e4023b",
    "tier": "Best core-locality space",
    "title": "1 BHK House for Rent In Bank Of Baroda Colony",
@@ -91,16 +46,16 @@
    "cover_image": "https://images.nobroker.in/images/8aa9b832a2ab42cf01a2ab51b4e4023b/8aa9b832a2ab42cf01a2ab51b4e4023b_8886_436799_large.jpg",
    "gallery_count": 6,
    "strengths": [
-    "650 sqft first-floor house at Rs.12,500 rent (Rs.13,000 total)",
-    "Clean speckled terrazzo floors, neat mint built-in storage and tidy granite kitchen",
-    "Open to Anyone, owner-listed and verified active on 25 Dec 2026",
-    "Adambakkam core location with immediate possession"
+    "Windows on several walls in the living room, bedroom, and kitchen give real cross-ventilation",
+    "Quiet, well-kept residential lane in Bank of Baroda Colony with clean street view",
+    "Clean terrazzo floors, tidy mint built-in storage, and spotless granite kitchen",
+    "First-floor east-facing unit, open to any tenant, owner-listed and active on 25 Dec 2026"
    ],
    "caveats": [
+    "Borewell water only and no lift; confirm overhead tank cleaning",
+    "No bathroom photo, so bathroom condition and exhaust are unconfirmed",
     "Rs.50,000 deposit (4x rent); total move-in Rs.63,000",
-    "No bathroom photo; bathroom condition unconfirmed",
-    "Bike parking only, borewell water only, no lift",
-    "Description places it near Velankanni School, Madipakkam side"
+    "Dated retro tile and paint scheme; listing sits near the Madipakkam side of Adambakkam"
    ],
    "image_files_inspected": [
     "nb-8aa9b832a2ab42cf01a2ab51b4e4023b_1.jpg"
@@ -109,97 +64,311 @@
    "available": "25 Dec 2026",
    "meta_score": 77,
    "live_active": true,
-   "listed_by_role": "owner"
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 8.5,
+    "cleanliness": 8.5,
+    "area": 8.0,
+    "surroundings": 9.0,
+    "value_fit": 7.0
+   },
+   "checklist_score": 82.75,
+   "checklist_evidence": {
+    "windows": "Windows on several walls in the living room, bedroom, and kitchen, including a 4-panel bedroom window and multiple living-room windows; real cross-ventilation. East-facing first floor.",
+    "cleanliness": "Clean polished terrazzo, neat mint built-in shelves, and a tidy granite kitchen; no damp or cracks seen. Bathroom not photographed.",
+    "area": "Quiet, well-kept residential lane in Bank of Baroda Colony near Velankanni School; trees, compound walls, and apartments. Borewell-only water is a caveat.",
+    "surroundings": "Street view is clean and residential with painted buildings, gates, and no slum signs; low traffic.",
+    "value_fit": "650 sqft at Rs.13,000 total; deposit Rs.50,000 (4x); open to anyone; first floor, bike parking, no lift; owner-listed and active."
+   },
+   "streetview_observation": "Dr Ramamurthy Nagar 1st Main Rd, Apr 2025. Quiet residential lane with painted apartments, compound walls, trees, and parked two-wheelers; clean and middle-class, no slum signs.",
+   "streetview_date": "2025-04",
+   "streetview_pano_id": "5BjSqQVVvCdIsnJaWWHvCA",
+   "streetview_image": "data/streetview/nb-8aa9b832a2ab42cf01a2ab51b4e4023b.jpg",
+   "data_map": {
+    "rent": 12500,
+    "maintenance": 500,
+    "total_rent": 13000,
+    "deposit": 50000,
+    "sqft": "650 sqft",
+    "furnishing": "Semi-furnished",
+    "tenant": "Anyone",
+    "available": "25 Dec 2026",
+    "posted_iso": "2026-12-25",
+    "source": "NoBroker",
+    "scope": "extended",
+    "dist_km": 3.6,
+    "floor_label": "Floor 1/2",
+    "facing": "East",
+    "bathrooms": 1,
+    "balconies": null,
+    "parking": "Bike",
+    "water": "Borewell",
+    "age": 10,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
+  },
+  {
+   "rank": 2,
+   "id": "nb-8aa9a86c9e88c0b1019e88ec38b00e5c",
+   "tier": "Cleanest central Guindy pick",
+   "title": "1 BHK House for Rent In Guindy",
+   "locality": "Guindy",
+   "sub_locality": "Guindy",
+   "scope": "target",
+   "dist_km": 1.24,
+   "rent": 10000,
+   "maintenance": 500,
+   "total_rent": 10500,
+   "deposit": 40000,
+   "sqft": "450 sqft",
+   "furnishing": "Unfurnished",
+   "tenant": "Male",
+   "posted_raw": "2026-12-29",
+   "posted_iso": "2026-12-29",
+   "relative_date": "2d ago",
+   "status": "verified_active",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-guindy-chennai-for-rs-10000/8aa9a86c9e88c0b1019e88ec38b00e5c/detail",
+   "cover_image": "https://images.nobroker.in/images/8aa9a86c9e88c0b1019e88ec38b00e5c/8aa9a86c9e88c0b1019e88ec38b00e5c_30463_441814_large.jpg",
+   "gallery_count": 14,
+   "strengths": [
+    "Multiple grilled windows across living room and bedroom plus a high bathroom window",
+    "Very clean cream walls, glossy patterned tiles, and tidy granite kitchen",
+    "Ground-floor north-facing unit with Corporation and borewell water",
+    "Guindy core location, owner-listed, and active on 29 Dec 2026"
+   ],
+   "caveats": [
+    "Street view shows a dense mixed-use lane with shops, autos, and parked vehicles",
+    "Male-only lease, unfurnished, 450 sqft, no parking",
+    "Rs.40,000 deposit (4x rent); total move-in Rs.50,500",
+    "Bathroom fixtures are only partly visible; confirm condition in person"
+   ],
+   "image_files_inspected": [
+    "nb-8aa9a86c9e88c0b1019e88ec38b00e5c_1.jpg",
+    "nb-8aa9a86c9e88c0b1019e88ec38b00e5c_2.jpg"
+   ],
+   "image_observations": "Well-kept, clean empty interior across 14 photos. Walls are smooth cream/off-white with no visible damp or stains. Floor is glossy patterned ceramic tile in brown/beige geometric motifs, intact and shiny. Kitchen has a black granite slab counter with white patterned tile backsplash and open wall shelves. Doors are polished dark red-brown wood with a decorative oval glass panel; windows have yellow grilles and security bars. Bathroom seen only through the open reddish-brown door showing light interior and patterned floor. Good natural light from window (photo 1, 8).",
+   "available": "29 Dec 2026",
+   "meta_score": 73,
+   "live_active": true,
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 7.5,
+    "cleanliness": 9.0,
+    "area": 6.5,
+    "surroundings": 6.5,
+    "value_fit": 7.5
+   },
+   "checklist_score": 75.0,
+   "checklist_evidence": {
+    "windows": "Bedroom and living room show multiple grilled windows on separate walls, plus a high bathroom window. Ground-floor north-facing unit.",
+    "cleanliness": "Very clean cream walls, glossy patterned tiles, and tidy granite kitchen; bathroom partly visible and clean. No damp or stains.",
+    "area": "Guindy core at 1.24 km with good transit access, but the lane is dense mixed-use with shops and parked vehicles.",
+    "surroundings": "Street view shows busy shops, autos, parked bikes, and older buildings; cluttered and working-class but not a slum.",
+    "value_fit": "450 sqft at Rs.10,500 total; deposit Rs.40,000 (4x); male-only, unfurnished; Corporation and borewell water; owner-listed and active."
+   },
+   "streetview_observation": "8 1st Cross St, Mar 2025. Dense mixed-use lane with small shops, trader signage, autos, parked bikes, and older orange and blue buildings; busy and cluttered but not a slum.",
+   "streetview_date": "2025-03",
+   "streetview_pano_id": "wZr4cNRdelnJAqNQkzSZEw",
+   "streetview_image": "data/streetview/nb-8aa9a86c9e88c0b1019e88ec38b00e5c.jpg",
+   "data_map": {
+    "rent": 10000,
+    "maintenance": 500,
+    "total_rent": 10500,
+    "deposit": 40000,
+    "sqft": "450 sqft",
+    "furnishing": "Unfurnished",
+    "tenant": "Male",
+    "available": "29 Dec 2026",
+    "posted_iso": "2026-12-29",
+    "source": "NoBroker",
+    "scope": "target",
+    "dist_km": 1.24,
+    "floor_label": "Floor 0/2",
+    "facing": "North",
+    "bathrooms": 1,
+    "balconies": 0,
+    "parking": "None",
+    "water": "Corporation & Borewell",
+    "age": 10,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
   },
   {
    "rank": 3,
-   "id": "a99-X96785440",
-   "tier": "Clean compact Adambakkam unit",
-   "title": "1 Bedroom House for rent in Nilamangai Nagar, Adambakkam, Chennai",
-   "locality": "Adambakkam",
-   "sub_locality": "Nilamangai Nagar, Adambakkam",
+   "id": "nb-8a9fac838b9965ec018b9a7c34c96795",
+   "tier": "Fresh 800 sqft new build",
+   "title": "1 BHK House for Rent In Ramapuram",
+   "locality": "Ramapuram",
+   "sub_locality": "Ramapuram",
    "scope": "target",
-   "dist_km": 0.0,
+   "dist_km": 2.43,
    "rent": 12000,
    "maintenance": 0,
    "total_rent": 12000,
    "deposit": 50000,
-   "sqft": "350 sqft",
-   "furnishing": "Semifurnished",
-   "tenant": "Bachelor (Single Men)",
-   "posted_raw": "2026-12-23",
-   "posted_iso": "2026-12-23",
-   "relative_date": "1w ago",
+   "sqft": "800 sqft",
+   "furnishing": "Semi-furnished",
+   "tenant": "Male",
+   "posted_raw": "2026-12-17",
+   "posted_iso": "2026-12-17",
+   "relative_date": "2w ago",
    "status": "verified_active",
-   "source": "99acres",
-   "url": "https://www.99acres.com/1-bhk-bedroom-independent-house-villa-for-rent-in-nilamangai-nagar-chennai-south-350-sqft-spid-X96785440",
-   "cover_image": "https://imagecdn.99acres.com/media1/45484/12/909692247M-1798001974851.jpg",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-ramapuram-chennai-for-rs-12000/8a9fac838b9965ec018b9a7c34c96795/detail",
+   "cover_image": "https://images.nobroker.in/images/8a9fac838b9965ec018b9a7c34c96795/8a9fac838b9965ec018b9a7c34c96795_66192_661304_large.jpg",
    "gallery_count": 5,
    "strengths": [
-    "Clean cream walls and intact patterned ceramic floor tiles with no damp or stains",
-    "Kitchen with black granite counter and open shelving",
-    "Adambakkam core location, available now, owner-listed on 99acres",
-    "Bathroom photographed and looks clean"
+    "Bedroom, kitchen, and balcony openings on multiple sides, with a north-facing ground-floor layout",
+    "Fresh 800 sqft new build with spotless vitrified tiles and clean lime-green kitchen",
+    "Corporation and borewell water; owner-listed and active on 17 Dec 2026",
+    "Good space per rupee at Rs.12,000 with maintenance included"
    ],
    "caveats": [
-    "Compact 350 sqft at Rs.12,000 rent",
-    "Rs.50,000 deposit (4.2x rent); total move-in Rs.62,000",
-    "Semi-furnished label but no furniture visible; confirm fixtures",
-    "Bathroom toilet not clearly framed; dated tile finish"
+    "Street view is a busy Kamarajar Salai commercial stretch with petrol bunk, shops, and traffic noise",
+    "No bathroom photo, so damp and exhaust are unverified",
+    "Rs.50,000 deposit (4.2x rent); male bachelors only, max two members, no parking",
+    "Ramapuram is 2.43 km from the locality centre and outside the focus cores"
    ],
    "image_files_inspected": [
-    "a99-X96785440_1.jpg"
+    "nb-8a9fac838b9965ec018b9a7c34c96795_1.jpg"
    ],
-   "image_observations": "5 photos cover living room, carved dark-wood double door, kitchen, bedroom and bathroom. Floors are intact pink/beige floral patterned ceramic tiles throughout; walls and ceiling are clean cream with no visible damp or stains. Living room has a recessed open shelf niche. Kitchen has black granite counter with open wall shelves and same patterned tiles. Bathroom has pale green walls, pink tiled floor and towel rod; toilet not clearly framed but surface is clean. Bright lighting, older style but well kept.",
-   "available": "Available now",
-   "meta_score": 75,
-   "live_active": null,
-   "listed_by_role": null
+   "image_observations": "Five bright photos of a freshly finished ground-floor house. Living area has cream walls with a bright orange accent wall, glossy cream vitrified floor tiles and a tube light. Bedroom is painted lilac and pink with a grey vitrified floor, ceiling fan and grilled wooden window. Kitchen is lime green with light tile counters, a steel sink, tiled backsplash, wall shelves and a wooden grille window. A corridor/balcony has terracotta floor tiles, black metal railing and white walls looking out to palms. Paint looks fresh, floors clean, no cracks or damp seen. No bathroom photo and no furniture visible despite semi-furnished tag.",
+   "available": "24 Dec 2026",
+   "meta_score": 78,
+   "live_active": true,
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 7.5,
+    "cleanliness": 8.5,
+    "area": 6.0,
+    "surroundings": 7.0,
+    "value_fit": 8.0
+   },
+   "checklist_score": 74.75,
+   "checklist_evidence": {
+    "windows": "Bedroom window, kitchen window, and open balcony on multiple sides; north-facing ground floor. Living-room window is not clearly shown.",
+    "cleanliness": "Fresh 800 sqft new build with spotless cream vitrified tiles, fresh paint, and a clean lime-green kitchen; no damp or cracks. Bathroom not photographed.",
+    "area": "Ramapuram is extended scope at 2.43 km from the locality centre; main-road location with good shops and access but noise and dust.",
+    "surroundings": "Street view is a busy Kamarajar Salai commercial stretch with petrol bunk, shops, autos, and an older tiled house; urban and noisy but not a slum.",
+    "value_fit": "800 sqft at Rs.12,000; deposit Rs.50,000 (4.2x); male bachelors only, max two, no parking; Corporation and borewell water; owner-listed and active."
+   },
+   "streetview_observation": "76 Kamarajar Salai, Mar 2026. Busy main road with a petrol bunk, shops, autos, and new apartment blocks next to an older tiled-roof house; urban and noisy, not a slum.",
+   "streetview_date": "2026-03",
+   "streetview_pano_id": "sOSTdZEDiokwkXmFzRPKzg",
+   "streetview_image": "data/streetview/nb-8a9fac838b9965ec018b9a7c34c96795.jpg",
+   "data_map": {
+    "rent": 12000,
+    "maintenance": 0,
+    "total_rent": 12000,
+    "deposit": 50000,
+    "sqft": "800 sqft",
+    "furnishing": "Semi-furnished",
+    "tenant": "Male",
+    "available": "24 Dec 2026",
+    "posted_iso": "2026-12-17",
+    "source": "NoBroker",
+    "scope": "target",
+    "dist_km": 2.43,
+    "floor_label": "Floor 0/2",
+    "facing": "North",
+    "bathrooms": 1,
+    "balconies": 1,
+    "parking": "None",
+    "water": "Corporation & Borewell",
+    "age": 0,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
   },
   {
    "rank": 4,
-   "id": "nb-8a9fac8499b39d760199b3e3c9ba21b0",
-   "tier": "Fresh 600 sqft near Koyambedu",
+   "id": "nb-8a9ff3848a30e73c018a31ac40c64146",
+   "tier": "Best value near Koyambedu",
    "title": "1 BHK House for Rent In Nerkundram",
    "locality": "Nerkundram",
    "sub_locality": "Nerkundram",
    "scope": "target",
-   "dist_km": 0.24,
+   "dist_km": 1.75,
    "rent": 10000,
-   "maintenance": 500,
-   "total_rent": 10500,
+   "maintenance": 0,
+   "total_rent": 10000,
    "deposit": 50000,
-   "sqft": "600 sqft",
+   "sqft": "750 sqft",
    "furnishing": "Semi-furnished",
-   "tenant": "Male",
-   "posted_raw": "2026-12-15",
-   "posted_iso": "2026-12-15",
-   "relative_date": "2w ago",
+   "tenant": "Anyone",
+   "posted_raw": "2026-12-26",
+   "posted_iso": "2026-12-26",
+   "relative_date": "5d ago",
    "status": "verified_active",
    "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-nerkundram-chennai-for-rs-10000/8a9fac8499b39d760199b3e3c9ba21b0/detail",
-   "cover_image": "https://images.nobroker.in/images/8a9fac8499b39d760199b3e3c9ba21b0/8a9fac8499b39d760199b3e3c9ba21b0_39822_492260_large.jpg",
-   "gallery_count": 9,
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-nerkundram-chennai-for-rs-10000/8a9ff3848a30e73c018a31ac40c64146/detail",
+   "cover_image": "https://images.nobroker.in/images/8a9ff3848a30e73c018a31ac40c64146/8a9ff3848a30e73c018a31ac40c64146_43831_381347_large.jpg",
+   "gallery_count": 5,
    "strengths": [
-    "600 sqft for Rs.10,000/month with maintenance included",
-    "Clean off-white walls, beige vitrified tiles and black granite kitchen counter",
-    "3-year-old unit near the Koyambedu belt, owner-listed and verified active",
-    "9 photos cover rooms and kitchen"
+    "Grilled windows in the bedrooms and kitchen, plus a balcony and first-floor breeze",
+    "750 sqft at Rs.10,000 with clean terrazzo floors and photographed bathroom",
+    "Open to any tenant; Corporation and borewell water; 3-year-old house",
+    "Owner-listed and active on 26 Dec 2026 near the Koyambedu belt"
    ],
    "caveats": [
-    "Rs.50,000 deposit (5x rent); total move-in Rs.60,500",
-    "No bathroom photo; borewell water only",
-    "Photos are dim and tilted; layout not fully clear",
-    "Semi-furnished label but no furniture visible; no parking"
+    "Rs.50,000 deposit (5x rent); total move-in Rs.60,000",
+    "First floor, no lift, bike parking only, and no furniture visible despite semi-furnished tag",
+    "Loud blue and lime paint scheme; some lane sections are narrow and congested",
+    "No bathroom exhaust window clearly visible; check ventilation on visit"
    ],
    "image_files_inspected": [
-    "nb-8a9fac8499b39d760199b3e3c9ba21b0_1.jpg"
+    "nb-8a9ff3848a30e73c018a31ac40c64146_1.jpg"
    ],
-   "image_observations": "9 photos of a recently built (age 3) cream-coloured unit: dark wood-and-cream flush doors, off-white walls, large plain beige vitrified tiles, dark-framed grilled windows. Kitchen has black granite counter, dark blue wall tiles, open shelves and a sink under a grilled window; clean but dim natural light and some tilted/awkward camera angles. Rooms are bare and clean, no damp or stains. Bathroom is not shown.",
-   "available": "14 Dec 2026",
-   "meta_score": 75,
+   "image_observations": "5 interior photos: bright blue room with built-in blue wall shelves, lime-green kitchen/hall walls, speckled terrazzo floor that looks clean, small green kitchen seen from hallway, bathroom with beige/brown checkerboard tiles and white European WC. Paint looks fresh, no damp or cracks visible. Colors are loud and the bathroom finish is basic; photos do not show any furniture despite semi-furnished label beyond built-in shelves.",
+   "available": "26 Dec 2026",
+   "meta_score": 73,
    "live_active": true,
-   "listed_by_role": "owner"
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 6.5,
+    "cleanliness": 8.5,
+    "area": 6.5,
+    "surroundings": 7.0,
+    "value_fit": 8.0
+   },
+   "checklist_score": 72.0,
+   "checklist_evidence": {
+    "windows": "Grilled windows in bedrooms plus a kitchen window and balcony; first floor of three gives decent breeze. West-facing.",
+    "cleanliness": "Clean speckled terrazzo, fresh paint, and a clean bathroom with western WC; no damp or cracks seen.",
+    "area": "Near the Koyambedu belt with bus and shop access; modest residential lane with parked vehicles and older houses.",
+    "surroundings": "Street view shows independent houses, gates, parked vehicles, clothes lines, and a blue truck; lower-middle class but clean and not a slum.",
+    "value_fit": "750 sqft at Rs.10,000; deposit Rs.50,000 (5x); open to anyone; first floor, no lift, bike parking; Corporation and borewell water; owner-listed and active."
+   },
+   "streetview_observation": "15 Aadi St, Jan 2025. Modest residential lane with independent houses, gates, parked vehicles, clothes lines, and a blue truck; lower-middle class but clean and not a slum.",
+   "streetview_date": "2025-01",
+   "streetview_pano_id": "pyv4chxQydLJi6EC-KmI0Q",
+   "streetview_image": "data/streetview/nb-8a9ff3848a30e73c018a31ac40c64146.jpg",
+   "data_map": {
+    "rent": 10000,
+    "maintenance": 0,
+    "total_rent": 10000,
+    "deposit": 50000,
+    "sqft": "750 sqft",
+    "furnishing": "Semi-furnished",
+    "tenant": "Anyone",
+    "available": "26 Dec 2026",
+    "posted_iso": "2026-12-26",
+    "source": "NoBroker",
+    "scope": "target",
+    "dist_km": 1.75,
+    "floor_label": "Floor 1/3",
+    "facing": "West",
+    "bathrooms": 1,
+    "balconies": 1,
+    "parking": "Bike",
+    "water": "Corporation & Borewell",
+    "age": 3,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
   },
   {
    "rank": 5,
@@ -226,16 +395,16 @@
    "cover_image": "https://images.nobroker.in/images/8a9fbf82813878ad018138f0a67d55f8/8a9fbf82813878ad018138f0a67d55f8_40495_776796_large.jpg",
    "gallery_count": 2,
    "strengths": [
-    "700 sqft for Rs.12,000/month, best space value on this list",
-    "Bright freshly finished white hall with glossy granite flooring",
-    "White kitchen with black granite counter and sink",
-    "Open to Anyone, owner-listed and verified active on 6 Dec 2026"
+    "Large bright hall window and a second kitchen window, plus two ceiling fans on the first floor",
+    "700 sqft at Rs.12,000 with fresh white walls, glossy granite floor, and clean kitchen",
+    "Open to anyone; Rs.40,000 deposit (3.3x rent) is lower than most picks",
+    "Owner-listed and active on 6 Dec 2026"
    ],
    "caveats": [
-    "Only 2 photos; bedroom and bathroom not shown",
-    "Rs.40,000 deposit (3.3x rent); total move-in Rs.52,000",
-    "Mowlivakkam is in extended scope, 2.78 km from Porur",
-    "Unfurnished, first floor with bike parking only, no lift"
+    "Only two photos, so bedroom and bathroom ventilation and damp status are unknown",
+    "Street view is a busy school and commercial road with traffic, dust, and noise",
+    "Mowlivakkam is extended scope, 2.78 km from Porur; first floor with bike parking and no lift",
+    "Unfurnished; confirm water source and bathroom condition on visit"
    ],
    "image_files_inspected": [
     "nb-8a9fbf82813878ad018138f0a67d55f8_1.jpg"
@@ -244,146 +413,139 @@
    "available": "31 Dec 2026",
    "meta_score": 75,
    "live_active": true,
-   "listed_by_role": "owner"
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 6.5,
+    "cleanliness": 8.5,
+    "area": 5.5,
+    "surroundings": 6.0,
+    "value_fit": 8.0
+   },
+   "checklist_score": 69.0,
+   "checklist_evidence": {
+    "windows": "Large bright hall window and a second kitchen window are visible; first floor with two ceiling fans. Bedroom and bathroom not shown, so cross-ventilation is unconfirmed.",
+    "cleanliness": "Fresh white walls, glossy granite floor, and a clean white kitchen with black granite counter; no damp seen. Bedroom and bathroom not photographed.",
+    "area": "Mowlivakkam is extended scope at 2.78 km from Porur; school and commercial road with bus access but noise and dust.",
+    "surroundings": "Street view shows a busy school and commercial road with shops, signage, buses, autos, and traffic; functional but noisy, not a slum.",
+    "value_fit": "700 sqft at Rs.12,000; deposit Rs.40,000 (3.3x); open to anyone; first floor, bike parking, no lift; owner-listed and active."
+   },
+   "streetview_observation": "1 T. Ponnambalam Salai, Mar 2026. Busy school and commercial road with shops, signage, buses, autos, and traffic; functional but noisy and dusty, not a slum.",
+   "streetview_date": "2026-03",
+   "streetview_pano_id": "MX73F-sehOyydWZzouTavQ",
+   "streetview_image": "data/streetview/nb-8a9fbf82813878ad018138f0a67d55f8.jpg",
+   "data_map": {
+    "rent": 12000,
+    "maintenance": 0,
+    "total_rent": 12000,
+    "deposit": 40000,
+    "sqft": "700 sqft",
+    "furnishing": "Unfurnished",
+    "tenant": "Anyone",
+    "available": "31 Dec 2026",
+    "posted_iso": "2026-12-06",
+    "source": "NoBroker",
+    "scope": "extended",
+    "dist_km": 2.78,
+    "floor_label": "Floor 1/2",
+    "facing": null,
+    "bathrooms": 1,
+    "balconies": null,
+    "parking": "Bike",
+    "water": null,
+    "age": 5,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
   },
   {
    "rank": 6,
-   "id": "nb-ff8081816c6fc482016c6fcd2dbd0481",
-   "tier": "New-look Adambakkam flat",
-   "title": "1 BHK House for Rent In Adambakkam",
-   "locality": "Adambakkam",
-   "sub_locality": "Adambakkam",
-   "scope": "target",
-   "dist_km": 0.73,
-   "rent": 15000,
-   "maintenance": 0,
-   "total_rent": 15000,
-   "deposit": 45000,
-   "sqft": "400 sqft",
-   "furnishing": "Unfurnished",
-   "tenant": "Anyone",
-   "posted_raw": "2026-12-21",
-   "posted_iso": "2026-12-21",
-   "relative_date": "1w ago",
-   "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-adambakkam-chennai-for-rs-15000/ff8081816c6fc482016c6fcd2dbd0481/detail",
-   "cover_image": "https://images.nobroker.in/images/ff8081816c6fc482016c6fcd2dbd0481/ff8081816c6fc482016c6fcd2dbd0481_6395_56264_large.jpg",
-   "gallery_count": 4,
-   "strengths": [
-    "Freshly painted new-look interior with clean white floor tiles",
-    "Granite kitchen counter and neat tiled corridor",
-    "Open to Anyone, owner-listed and verified active on 21 Dec 2026",
-    "Adambakkam core location, property age 0"
-   ],
-   "caveats": [
-    "Rs.15,000 for 400 sqft is steep per sqft",
-    "Rs.45,000 deposit (3x rent); total move-in Rs.60,000",
-    "No bathroom photo; bold mint and blue paint scheme",
-    "Unfurnished label despite visible bed and steel wardrobe"
-   ],
-   "image_files_inspected": [
-    "nb-ff8081816c6fc482016c6fcd2dbd0481_1.jpg"
-   ],
-   "image_observations": "4 photos show a freshly painted interior: one room with mint-green walls, built-in green arched shelf unit, white floor tiles, ceiling fan and a bed with floral cover; kitchen with maroon granite counter, grey tile backsplash, open shelving and yellow-beige tiled floor; corridor with glossy white tiles, mint walls and maroon-patterned arch trim; a second room painted bright blue/teal with a steel wardrobe and floor mat. Surfaces are clean and bright, no damp. Bathroom is not shown.",
-   "available": "16 Nov 2026",
-   "meta_score": 73,
-   "live_active": true,
-   "listed_by_role": "owner"
-  },
-  {
-   "rank": 7,
-   "id": "nb-8aa9a86c9e88c0b1019e88ec38b00e5c",
-   "tier": "Cleanest central Guindy pick",
-   "title": "1 BHK House for Rent In Guindy",
-   "locality": "Guindy",
-   "sub_locality": "Guindy",
-   "scope": "target",
-   "dist_km": 1.24,
-   "rent": 10000,
-   "maintenance": 500,
-   "total_rent": 10500,
-   "deposit": 40000,
-   "sqft": "450 sqft",
-   "furnishing": "Unfurnished",
-   "tenant": "Male",
-   "posted_raw": "2026-12-29",
-   "posted_iso": "2026-12-29",
-   "relative_date": "2d ago",
-   "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-guindy-chennai-for-rs-10000/8aa9a86c9e88c0b1019e88ec38b00e5c/detail",
-   "cover_image": "https://images.nobroker.in/images/8aa9a86c9e88c0b1019e88ec38b00e5c/8aa9a86c9e88c0b1019e88ec38b00e5c_30463_441814_large.jpg",
-   "gallery_count": 14,
-   "strengths": [
-    "Very clean cream walls and glossy patterned floor tiles across 14 photos",
-    "Guindy core at 1.24 km, fresh listing posted 29 Dec 2026",
-    "Black granite kitchen counter with tiled backsplash",
-    "Corporation and borewell water; ground floor, owner-listed"
-   ],
-   "caveats": [
-    "Rs.10,000 rent plus Rs.500 maintenance for 450 sqft",
-    "Rs.40,000 deposit (4x rent); total move-in Rs.50,500",
-    "Male-only lease, unfurnished, no parking",
-    "Bathroom fixtures not clearly shown; dated tile pattern"
-   ],
-   "image_files_inspected": [
-    "nb-8aa9a86c9e88c0b1019e88ec38b00e5c_1.jpg",
-    "nb-8aa9a86c9e88c0b1019e88ec38b00e5c_2.jpg"
-   ],
-   "image_observations": "Well-kept, clean empty interior across 14 photos. Walls are smooth cream/off-white with no visible damp or stains. Floor is glossy patterned ceramic tile in brown/beige geometric motifs, intact and shiny. Kitchen has a black granite slab counter with white patterned tile backsplash and open wall shelves. Doors are polished dark red-brown wood with a decorative oval glass panel; windows have yellow grilles and security bars. Bathroom seen only through the open reddish-brown door showing light interior and patterned floor. Good natural light from window (photo 1, 8).",
-   "available": "29 Dec 2026",
-   "meta_score": 73,
-   "live_active": true,
-   "listed_by_role": "owner"
-  },
-  {
-   "rank": 8,
-   "id": "nb-8a9ff3848a30e73c018a31ac40c64146",
-   "tier": "Best value near Koyambedu",
+   "id": "nb-8a9fac8499b39d760199b3e3c9ba21b0",
+   "tier": "Fresh 600 sqft near Koyambedu",
    "title": "1 BHK House for Rent In Nerkundram",
    "locality": "Nerkundram",
    "sub_locality": "Nerkundram",
    "scope": "target",
-   "dist_km": 1.75,
+   "dist_km": 0.24,
    "rent": 10000,
-   "maintenance": 0,
-   "total_rent": 10000,
+   "maintenance": 500,
+   "total_rent": 10500,
    "deposit": 50000,
-   "sqft": "750 sqft",
+   "sqft": "600 sqft",
    "furnishing": "Semi-furnished",
-   "tenant": "Anyone",
-   "posted_raw": "2026-12-26",
-   "posted_iso": "2026-12-26",
-   "relative_date": "5d ago",
+   "tenant": "Male",
+   "posted_raw": "2026-12-15",
+   "posted_iso": "2026-12-15",
+   "relative_date": "2w ago",
    "status": "verified_active",
    "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-nerkundram-chennai-for-rs-10000/8a9ff3848a30e73c018a31ac40c64146/detail",
-   "cover_image": "https://images.nobroker.in/images/8a9ff3848a30e73c018a31ac40c64146/8a9ff3848a30e73c018a31ac40c64146_43831_381347_large.jpg",
-   "gallery_count": 5,
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-nerkundram-chennai-for-rs-10000/8a9fac8499b39d760199b3e3c9ba21b0/detail",
+   "cover_image": "https://images.nobroker.in/images/8a9fac8499b39d760199b3e3c9ba21b0/8a9fac8499b39d760199b3e3c9ba21b0_39822_492260_large.jpg",
+   "gallery_count": 9,
    "strengths": [
-    "750 sqft for Rs.10,000/month, maintenance included",
-    "Clean terrazzo floors and fresh paint; bathroom shown",
-    "3-year-old gated independent house, owner-listed and verified active",
-    "Open to Anyone, near Koyambedu"
+    "Grilled windows in multiple rooms and a kitchen window; top floor gets decent breeze",
+    "Clean 600 sqft unit with fresh off-white walls and beige vitrified tiles",
+    "Rs.10,000 rent (Rs.10,500 total) with maintenance included; 3-year-old build",
+    "Owner-listed and active on 14 Dec 2026"
    ],
    "caveats": [
-    "Rs.50,000 deposit (5x rent); total move-in Rs.60,000",
-    "Very loud blue and lime paint scheme",
-    "No furniture visible despite semi-furnished tag",
-    "First floor with no lift; tight camera angles"
+    "Street view shows a narrow lane with older weathered buildings and a corrugated shed",
+    "No bathroom photo; borewell water only; no parking",
+    "Rs.50,000 deposit (5x rent); total move-in Rs.60,500",
+    "Photos are dim and tilted; living-room natural light and cross-ventilation are weak"
    ],
    "image_files_inspected": [
-    "nb-8a9ff3848a30e73c018a31ac40c64146_1.jpg"
+    "nb-8a9fac8499b39d760199b3e3c9ba21b0_1.jpg"
    ],
-   "image_observations": "5 interior photos: bright blue room with built-in blue wall shelves, lime-green kitchen/hall walls, speckled terrazzo floor that looks clean, small green kitchen seen from hallway, bathroom with beige/brown checkerboard tiles and white European WC. Paint looks fresh, no damp or cracks visible. Colors are loud and the bathroom finish is basic; photos do not show any furniture despite semi-furnished label beyond built-in shelves.",
-   "available": "26 Dec 2026",
-   "meta_score": 73,
+   "image_observations": "9 photos of a recently built (age 3) cream-coloured unit: dark wood-and-cream flush doors, off-white walls, large plain beige vitrified tiles, dark-framed grilled windows. Kitchen has black granite counter, dark blue wall tiles, open shelves and a sink under a grilled window; clean but dim natural light and some tilted/awkward camera angles. Rooms are bare and clean, no damp or stains. Bathroom is not shown.",
+   "available": "14 Dec 2026",
+   "meta_score": 75,
    "live_active": true,
-   "listed_by_role": "owner"
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 6.5,
+    "cleanliness": 8.0,
+    "area": 6.0,
+    "surroundings": 6.0,
+    "value_fit": 7.0
+   },
+   "checklist_score": 67.25,
+   "checklist_evidence": {
+    "windows": "Grilled windows in multiple rooms and a kitchen window; top floor of one gets breeze. Photos are dim and tilted, so daylight and cross-ventilation look weak.",
+    "cleanliness": "Clean off-white walls, beige vitrified tiles, and a clean kitchen with black granite counter; no damp seen. Bathroom not photographed.",
+    "area": "Nerkundram lane near Koyambedu has good access to schools, hospitals, and shops, but the lane is narrow and congested.",
+    "surroundings": "Street view shows weathered older buildings, a blue corrugated shed, parked auto, and small shops; working-class and worn, with some slum-adjacent clutter.",
+    "value_fit": "600 sqft at Rs.10,500 total; deposit Rs.50,000 (5x); male only, no parking; borewell water; 3-year-old build; owner-listed and active."
+   },
+   "streetview_observation": "14 Perumal Koil St, Apr 2025. Narrow lane with older weathered buildings, a blue corrugated shed, parked auto, and small shops; working-class and worn, with some slum-adjacent clutter.",
+   "streetview_date": "2025-04",
+   "streetview_pano_id": "kF4vpfceQQBRL20NKtNm-A",
+   "streetview_image": "data/streetview/nb-8a9fac8499b39d760199b3e3c9ba21b0.jpg",
+   "data_map": {
+    "rent": 10000,
+    "maintenance": 500,
+    "total_rent": 10500,
+    "deposit": 50000,
+    "sqft": "600 sqft",
+    "furnishing": "Semi-furnished",
+    "tenant": "Male",
+    "available": "14 Dec 2026",
+    "posted_iso": "2026-12-15",
+    "source": "NoBroker",
+    "scope": "target",
+    "dist_km": 0.24,
+    "floor_label": "Floor 1/1",
+    "facing": "South-East",
+    "bathrooms": 1,
+    "balconies": 1,
+    "parking": "None",
+    "water": "BOREWELL",
+    "age": 3,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
   },
   {
-   "rank": 9,
+   "rank": 7,
    "id": "mb-88046979",
    "tier": "Best photographed all-room flat",
    "title": "1BHK Residential House for Rent in Valasaravakkam",
@@ -407,16 +569,16 @@
    "cover_image": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVE88E9dsIbqLTPs4ugtg-miD0H4OnB/Photo_h470_w1080/88046979_6_3_470_1080.jpeg",
    "gallery_count": 7,
    "strengths": [
-    "Every room photographed: bedroom, kitchen, bathroom and entry, all clean",
-    "Polished speckled granite floors and fresh paint",
-    "Rs.10,000 rent in Valasaravakkam, open to family or bachelor",
-    "Owner-listed on Magicbricks, posted 28 Dec 2026, available now"
+    "Bedroom windows, a large three-panel kitchen window, and a high bathroom window",
+    "Every room photographed; clean granite floors, fresh paint, and tidy bathroom",
+    "450 sqft at Rs.10,000, open to family or bachelor, available now",
+    "Owner-listed on Magicbricks and posted 28 Dec 2026"
    ],
    "caveats": [
-    "Deposit not stated; confirm amount before visiting",
-    "Bright pink wall colour scheme and small kitchen opening",
-    "450 sqft is modest; no floor, parking or water metadata",
-    "Photos carry Magicbricks watermarks"
+    "Street view at 3 SVS Rd is a busy market and commercial strip with shops, meat shop, and clutter",
+    "Deposit not stated; confirm amount and lease terms before visiting",
+    "No floor, facing, parking, or water metadata; 450 sqft is modest",
+    "Bright pink colour scheme and small kitchen opening; photos carry watermarks"
    ],
    "image_files_inspected": [
     "mb-88046979_1.jpg"
@@ -425,10 +587,139 @@
    "available": "Available now",
    "meta_score": 73,
    "live_active": null,
-   "listed_by_role": "owner"
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 6.5,
+    "cleanliness": 9.0,
+    "area": 4.5,
+    "surroundings": 5.0,
+    "value_fit": 7.0
+   },
+   "checklist_score": 65.5,
+   "checklist_evidence": {
+    "windows": "Bedroom windows, a large three-panel kitchen window, and a high bathroom window provide decent light; facing and floor are unknown.",
+    "cleanliness": "Every room photographed; clean polished granite floors, fresh paint, and a tidy kitchen and bathroom; no damp seen.",
+    "area": "3 SVS Rd is a busy commercial and market street; daily shops nearby but noisy, crowded, and not a calm residential lane.",
+    "surroundings": "Street view shows a meat shop, salon, medical shop, gym signage, vehicles, and litter; crowded and chaotic but not a slum.",
+    "value_fit": "450 sqft at Rs.10,000; deposit not stated; semi-furnished; family or bachelor; available now; owner-listed on Magicbricks, posted 28 Dec."
+   },
+   "streetview_observation": "3 SVS Rd, Mar 2025. Busy commercial and market street with meat shop, salon, medical shop, gym signage, vehicles, and litter; crowded and chaotic, not a slum.",
+   "streetview_date": "2025-03",
+   "streetview_pano_id": "4tw7A1V13ynxI4dcIg9C5Q",
+   "streetview_image": "data/streetview/mb-88046979.jpg",
+   "data_map": {
+    "rent": 10000,
+    "maintenance": 0,
+    "total_rent": 10000,
+    "deposit": null,
+    "sqft": "450 sqft",
+    "furnishing": "Semi-Furnished",
+    "tenant": "Family/Bachelor",
+    "available": "Available now",
+    "posted_iso": "2026-12-28",
+    "source": "Magicbricks",
+    "scope": "target",
+    "dist_km": 0.0,
+    "floor_label": null,
+    "facing": null,
+    "bathrooms": null,
+    "balconies": null,
+    "parking": null,
+    "water": null,
+    "age": null,
+    "live_active": null,
+    "listed_by_role": "owner"
+   }
   },
   {
-   "rank": 10,
+   "rank": 8,
+   "id": "nb-8aa9b5259c1c4e0a019c1cbe95a11d85",
+   "tier": "Fresh Virugambakkam-side new build",
+   "title": "1 BHK House for Rent In Mettukuppam Fish Market",
+   "locality": "Virugambakkam",
+   "sub_locality": "Mettukuppam Fish Market",
+   "scope": "nearby",
+   "dist_km": 1.34,
+   "rent": 10000,
+   "maintenance": 0,
+   "total_rent": 10000,
+   "deposit": 50000,
+   "sqft": "600 sqft",
+   "furnishing": "Unfurnished",
+   "tenant": "Anyone",
+   "posted_raw": "2026-12-22",
+   "posted_iso": "2026-12-22",
+   "relative_date": "1w ago",
+   "status": "verified_active",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-mettukuppam-fish-market-chennai-for-rs-10000/8aa9b5259c1c4e0a019c1cbe95a11d85/detail",
+   "cover_image": "https://images.nobroker.in/images/8aa9b5259c1c4e0a019c1cbe95a11d85/8aa9b5259c1c4e0a019c1cbe95a11d85_79520_601300_large.jpg",
+   "gallery_count": 6,
+   "strengths": [
+    "Kitchen, living room, and bedroom all have windows; freshly built 600 sqft ground-floor house",
+    "Fresh paint, patterned mosaic floors, granite kitchen counter, and clean entry",
+    "Open to anyone; Corporation and borewell water; Rs.10,000 rent with maintenance included",
+    "Owner-listed, active on 22 Dec 2026, 1.34 km from Virugambakkam"
+   ],
+   "caveats": [
+    "Street view near Mettukuppam fish market shows narrow cluttered lane, tea stall, tarpaulin sheds, and worn buildings",
+    "No bathroom photo; Rs.50,000 deposit (5x rent); total move-in Rs.60,000",
+    "Bike parking only; open kitchen has no cabinets; uniform pink and salmon scheme",
+    "Fish market odour and morning traffic need a personal check"
+   ],
+   "image_files_inspected": [
+    "nb-8aa9b5259c1c4e0a019c1cbe95a11d85_1.jpg"
+   ],
+   "image_observations": "6 photos: freshly finished house exterior in navy blue, white and cream with compound wall; open kitchen with salmon-pink walls, white square tile backsplash, dark granite slab on peach masonry counters and dark stone cooking hearth; living room with pink walls, patterned mosaic tile floor, wooden window shutters, built-in corner shelves, decorative rope lights and a lit niche; empty bedroom with pink walls, built-in wall shelves and brown border tile floor; pooja alcove with arch niche, shelves and inlaid marble floor; clean tiled entry. Paint, tiles and counters look new with no stains or damp; no bathroom shown.",
+   "available": "22 Dec 2026",
+   "meta_score": 72,
+   "live_active": true,
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 6.5,
+    "cleanliness": 8.5,
+    "area": 3.5,
+    "surroundings": 3.5,
+    "value_fit": 8.0
+   },
+   "checklist_score": 62.25,
+   "checklist_evidence": {
+    "windows": "Kitchen, living room, and bedroom all have windows in a 600 sqft ground-floor house; wooden shutters and grilles, cross-ventilation unconfirmed.",
+    "cleanliness": "Fresh paint, clean mosaic floors, a clean granite kitchen counter, and a clean tiled entry; no damp seen. Bathroom not photographed.",
+    "area": "Mettukuppam near the fish market is extended scope, 1.34 km from Virugambakkam; narrow market-side lane with limited parking.",
+    "surroundings": "Street view shows a cluttered lane with tea stall, tarpaulin sheds, worn buildings, wires, and rough road; rough market-side surroundings.",
+    "value_fit": "600 sqft at Rs.10,000; deposit Rs.50,000 (5x); open to anyone; bike parking; Corporation and borewell water; new build; owner-listed and active."
+   },
+   "streetview_observation": "2 Ottrai Vaadai St, Apr 2025. Narrow cluttered lane near the fish market with tea stall, tarpaulin sheds, worn buildings, wires, and rough road; rough market-side surroundings.",
+   "streetview_date": "2025-04",
+   "streetview_pano_id": "sNI5FVe_emdmIms6_wVUVg",
+   "streetview_image": "data/streetview/nb-8aa9b5259c1c4e0a019c1cbe95a11d85.jpg",
+   "data_map": {
+    "rent": 10000,
+    "maintenance": 0,
+    "total_rent": 10000,
+    "deposit": 50000,
+    "sqft": "600 sqft",
+    "furnishing": "Unfurnished",
+    "tenant": "Anyone",
+    "available": "22 Dec 2026",
+    "posted_iso": "2026-12-22",
+    "source": "NoBroker",
+    "scope": "nearby",
+    "dist_km": 1.34,
+    "floor_label": "Floor 0/1",
+    "facing": null,
+    "bathrooms": 1,
+    "balconies": 0,
+    "parking": "Bike",
+    "water": "Corporation & Borewell",
+    "age": 0,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
+  },
+  {
+   "rank": 9,
    "id": "nb-8aa9a4afa2a0f65001a2a18a11c5374a",
    "tier": "Clean Velachery TNHB unit",
    "title": "1 BHK House for Rent In Tnhb Colony, Velachery",
@@ -452,16 +743,16 @@
    "cover_image": "https://images.nobroker.in/images/8aa9a4afa2a0f65001a2a18a11c5374a/8aa9a4afa2a0f65001a2a18a11c5374a_61971_436155_large.jpg",
    "gallery_count": 3,
    "strengths": [
-    "Clean baby-pink walls and well-kept gray-tiled bathroom",
-    "Rs.12,000/month with maintenance included in Velachery TNHB Colony",
-    "Male bachelor-friendly, Corporation and borewell water",
-    "Owner-listed and verified active on 23 Dec 2026"
+    "Quiet leafy TNHB Colony lane with clean street view and well-kept houses",
+    "Clean baby-pink room and tiled bathroom; Corporation and borewell water",
+    "Ground-floor unit, male bachelor-friendly, Rs.12,000 with maintenance included",
+    "Owner-listed and active on 23 Dec 2026"
    ],
    "caveats": [
-    "Only 3 photos; kitchen and bedroom not shown",
-    "Rs.50,000 deposit (4.2x rent); total move-in Rs.62,000",
-    "Ground floor with bike parking only, no power backup",
-    "Semi-furnished appears limited to built-in shelves"
+    "Only one small high window visible in the room; kitchen and second room not shown, so ventilation is weak evidence",
+    "Only 3 photos; bedroom and kitchen not shown",
+    "Rs.50,000 deposit (4.2x rent); total move-in Rs.62,000; bike parking only",
+    "Semi-furnished tag appears limited to built-in shelves; no power backup"
    ],
    "image_files_inspected": [
     "nb-8aa9a4afa2a0f65001a2a18a11c5374a_1.jpg"
@@ -470,7 +761,136 @@
    "available": "23 Dec 2026",
    "meta_score": 73,
    "live_active": true,
-   "listed_by_role": "owner"
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 3.0,
+    "cleanliness": 8.5,
+    "area": 7.5,
+    "surroundings": 8.5,
+    "value_fit": 6.5
+   },
+   "checklist_score": 61.25,
+   "checklist_evidence": {
+    "windows": "Only one small high window is visible in the main room, plus a bathroom louver; kitchen and other room not shown, so ventilation is weak evidence.",
+    "cleanliness": "Clean baby-pink walls, patterned tiles, and a well-kept grey-tiled bathroom; no damp or stains seen.",
+    "area": "Quiet leafy TNHB Colony lane with painted apartments, trees, and good residential feel; some construction material nearby.",
+    "surroundings": "Street view is clean and residential with compound walls, trees, and no slum signs; low traffic.",
+    "value_fit": "442 sqft at Rs.12,000; deposit Rs.50,000 (4.2x); male only; ground floor, bike parking; Corporation and borewell water; owner-listed and active."
+   },
+   "streetview_observation": "1387 10th St, Mar 2025. Quiet leafy residential colony with painted apartments, compound walls, trees, and some construction material; decent and non-slum.",
+   "streetview_date": "2025-03",
+   "streetview_pano_id": "dOMI-rtCj4QzRzYH1yeA7w",
+   "streetview_image": "data/streetview/nb-8aa9a4afa2a0f65001a2a18a11c5374a.jpg",
+   "data_map": {
+    "rent": 12000,
+    "maintenance": 0,
+    "total_rent": 12000,
+    "deposit": 50000,
+    "sqft": "442 sqft",
+    "furnishing": "Semi-furnished",
+    "tenant": "Male",
+    "available": "23 Dec 2026",
+    "posted_iso": "2026-12-23",
+    "source": "NoBroker",
+    "scope": "target",
+    "dist_km": 0.84,
+    "floor_label": "Floor 0",
+    "facing": "South",
+    "bathrooms": 1,
+    "balconies": 0,
+    "parking": "Bike",
+    "water": "Corporation & Borewell",
+    "age": 10,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
+  },
+  {
+   "rank": 10,
+   "id": "a99-X96785440",
+   "tier": "Clean compact Adambakkam unit",
+   "title": "1 Bedroom House for rent in Nilamangai Nagar, Adambakkam, Chennai",
+   "locality": "Adambakkam",
+   "sub_locality": "Nilamangai Nagar, Adambakkam",
+   "scope": "target",
+   "dist_km": 0.0,
+   "rent": 12000,
+   "maintenance": 0,
+   "total_rent": 12000,
+   "deposit": 50000,
+   "sqft": "350 sqft",
+   "furnishing": "Semifurnished",
+   "tenant": "Bachelor (Single Men)",
+   "posted_raw": "2026-12-23",
+   "posted_iso": "2026-12-23",
+   "relative_date": "1w ago",
+   "status": "verified_active",
+   "source": "99acres",
+   "url": "https://www.99acres.com/1-bhk-bedroom-independent-house-villa-for-rent-in-nilamangai-nagar-chennai-south-350-sqft-spid-X96785440",
+   "cover_image": "https://imagecdn.99acres.com/media1/45484/12/909692247M-1798001974851.jpg",
+   "gallery_count": 5,
+   "strengths": [
+    "Clean cream walls, intact patterned ceramic tiles, and clean kitchen and bathroom",
+    "Quiet residential street view in Nilamangai Nagar with trees and apartments",
+    "Adambakkam core location with immediate possession; owner-listed on 99acres",
+    "Bathroom photographed and looks clean"
+   ],
+   "caveats": [
+    "Ventilation evidence is thin: living room and bedroom show no clear windows, only a small kitchen window and bathroom vent",
+    "Compact 350 sqft at Rs.12,000 is poor space value",
+    "Rs.50,000 deposit (4.2x rent); total move-in Rs.62,000",
+    "Missing floor, water, parking, and age data; semi-furnished label but no furniture visible"
+   ],
+   "image_files_inspected": [
+    "a99-X96785440_1.jpg"
+   ],
+   "image_observations": "5 photos cover living room, carved dark-wood double door, kitchen, bedroom and bathroom. Floors are intact pink/beige floral patterned ceramic tiles throughout; walls and ceiling are clean cream with no visible damp or stains. Living room has a recessed open shelf niche. Kitchen has black granite counter with open wall shelves and same patterned tiles. Bathroom has pale green walls, pink tiled floor and towel rod; toilet not clearly framed but surface is clean. Bright lighting, older style but well kept.",
+   "available": "Available now",
+   "meta_score": 75,
+   "live_active": null,
+   "listed_by_role": null,
+   "checklist": {
+    "windows": 3.0,
+    "cleanliness": 8.5,
+    "area": 7.0,
+    "surroundings": 7.5,
+    "value_fit": 5.0
+   },
+   "checklist_score": 56.75,
+   "checklist_evidence": {
+    "windows": "Living room and bedroom show no clear windows; only a small kitchen window and bathroom vent are visible. Very weak ventilation evidence for 350 sqft.",
+    "cleanliness": "Clean cream walls, intact patterned ceramic tiles, and a clean kitchen and bathroom; no damp or stains seen.",
+    "area": "Nilamangai Nagar is a quiet residential pocket in Adambakkam with trees and apartments; good access to Velachery and Guindy.",
+    "surroundings": "Street view shows independent houses, apartments, compound walls, parked cars, and one weathered building; decent and non-slum.",
+    "value_fit": "350 sqft at Rs.12,000; deposit Rs.50,000 (4.2x); single men only; available now; floor, water, parking, and age missing from listing."
+   },
+   "streetview_observation": "4 Kambar St, Feb 2026. Quiet residential street with independent houses, apartments, compound walls, parked cars, trees, and one weathered grey building; decent and non-slum.",
+   "streetview_date": "2026-02",
+   "streetview_pano_id": "w-xujDOzHrHebk3e4r04Ww",
+   "streetview_image": "data/streetview/a99-X96785440.jpg",
+   "data_map": {
+    "rent": 12000,
+    "maintenance": 0,
+    "total_rent": 12000,
+    "deposit": 50000,
+    "sqft": "350 sqft",
+    "furnishing": "Semifurnished",
+    "tenant": "Bachelor (Single Men)",
+    "available": "Available now",
+    "posted_iso": "2026-12-23",
+    "source": "99acres",
+    "scope": "target",
+    "dist_km": 0.0,
+    "floor_label": null,
+    "facing": null,
+    "bathrooms": null,
+    "balconies": null,
+    "parking": null,
+    "water": null,
+    "age": null,
+    "live_active": null,
+    "listed_by_role": null
+   }
   },
   {
    "rank": 11,
@@ -497,16 +917,16 @@
    "cover_image": "https://images.nobroker.in/images/8aa9b1ee9c405e25019c412cea7c5518/8aa9b1ee9c405e25019c412cea7c5518_64075_934080_large.jpg",
    "gallery_count": 5,
    "strengths": [
-    "750 sqft for Rs.10,000/month, best space per rupee",
-    "Deposit Rs.30,000 (3x rent); total move-in only Rs.40,000",
-    "Clean tiled interior with western toilet and steel sink",
-    "Koyambedu target belt, owner-listed and verified active on 31 Dec 2026"
+    "750 sqft at Rs.10,000 with lowest deposit Rs.30,000; total move-in Rs.40,000",
+    "Clean tiled interior with western toilet, steel sink, and open shelves",
+    "Corporation water; north-facing first-floor house with bike parking",
+    "Owner-listed and active on 31 Dec 2026"
    ],
    "caveats": [
-    "Owner note mentions 3 spinsters while lease tag says Bachelor; confirm eligibility",
-    "Loud purple, lime-green and blue paint scheme",
-    "Some floor tile scuffing and a mismatched lighter tile patch",
-    "Unfurnished; amenity claims a servant room not photographed"
+    "Only one small high window and bathroom vent are visible; kitchen and hall have no clear windows",
+    "Street view shows a narrow working-class lane with weathered walls, clothes lines, and parked cars",
+    "Owner note mentions 3 spinsters while lease tag says Bachelor; confirm eligibility in writing",
+    "Some floor tile scuffing and mismatched patch; no lift; loud purple, lime, and blue scheme"
    ],
    "image_files_inspected": [
     "nb-8aa9b1ee9c405e25019c412cea7c5518_1.jpg"
@@ -515,10 +935,139 @@
    "available": "30 Dec 2026",
    "meta_score": 72,
    "live_active": true,
-   "listed_by_role": "owner"
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 3.0,
+    "cleanliness": 7.5,
+    "area": 6.0,
+    "surroundings": 6.5,
+    "value_fit": 8.0
+   },
+   "checklist_score": 56.25,
+   "checklist_evidence": {
+    "windows": "Only one small high window and a bathroom vent are visible; kitchen and hall show no clear windows.",
+    "cleanliness": "Clean tiled interior with clean bathroom, steel sink, and open shelves; some tile scuffing and a mismatched lighter patch.",
+    "area": "Padipudur Nagar lane is narrow and modest, with good Koyambedu access but older buildings and cramped parking.",
+    "surroundings": "Street view shows weathered walls, clothes lines, parked covered cars, and older houses; modest and slightly cramped, not a slum.",
+    "value_fit": "750 sqft at Rs.10,000; deposit Rs.30,000 (3x); north-facing first floor, bike parking, Corporation water; owner note conflicts with bachelor tag."
+   },
+   "streetview_observation": "Padi Pudur Nagar 1st Street, Jan 2025. Narrow residential lane with weathered walls, clothes lines, parked covered cars, and older buildings; modest and slightly cramped, not a slum.",
+   "streetview_date": "2025-01",
+   "streetview_pano_id": "XwkrJsrvM27tdLs3nyTt7g",
+   "streetview_image": "data/streetview/nb-8aa9b1ee9c405e25019c412cea7c5518.jpg",
+   "data_map": {
+    "rent": 10000,
+    "maintenance": 0,
+    "total_rent": 10000,
+    "deposit": 30000,
+    "sqft": "750 sqft",
+    "furnishing": "Unfurnished",
+    "tenant": "Bachelor",
+    "available": "30 Dec 2026",
+    "posted_iso": "2026-12-31",
+    "source": "NoBroker",
+    "scope": "nearby",
+    "dist_km": 1.95,
+    "floor_label": "Floor 1/1",
+    "facing": "North",
+    "bathrooms": 1,
+    "balconies": 0,
+    "parking": "Bike",
+    "water": "Corporation",
+    "age": 5,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
   },
   {
    "rank": 12,
+   "id": "nb-ff8081816c6fc482016c6fcd2dbd0481",
+   "tier": "New-look Adambakkam flat",
+   "title": "1 BHK House for Rent In Adambakkam",
+   "locality": "Adambakkam",
+   "sub_locality": "Adambakkam",
+   "scope": "target",
+   "dist_km": 0.73,
+   "rent": 15000,
+   "maintenance": 0,
+   "total_rent": 15000,
+   "deposit": 45000,
+   "sqft": "400 sqft",
+   "furnishing": "Unfurnished",
+   "tenant": "Anyone",
+   "posted_raw": "2026-12-21",
+   "posted_iso": "2026-12-21",
+   "relative_date": "1w ago",
+   "status": "verified_active",
+   "source": "NoBroker",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-adambakkam-chennai-for-rs-15000/ff8081816c6fc482016c6fcd2dbd0481/detail",
+   "cover_image": "https://images.nobroker.in/images/ff8081816c6fc482016c6fcd2dbd0481/ff8081816c6fc482016c6fcd2dbd0481_6395_56264_large.jpg",
+   "gallery_count": 4,
+   "strengths": [
+    "Clean freshly painted interior with white floor tiles and neat tiled corridor",
+    "Adambakkam core location, open to anyone, property age 0",
+    "Owner-listed and active on 21 Dec 2026",
+    "Bold mint and blue paint scheme with built-in shelves"
+   ],
+   "caveats": [
+    "Ventilation is weak: only one small high window visible, kitchen has no window, and balcony count is zero",
+    "Street view shows overgrown vacant plot, debris, and weathered buildings nearby",
+    "Rs.15,000 total for 400 sqft is steep per sqft; Rs.45,000 deposit",
+    "No bathroom photo; no parking; unfurnished label despite visible bed and steel wardrobe"
+   ],
+   "image_files_inspected": [
+    "nb-ff8081816c6fc482016c6fcd2dbd0481_1.jpg"
+   ],
+   "image_observations": "4 photos show a freshly painted interior: one room with mint-green walls, built-in green arched shelf unit, white floor tiles, ceiling fan and a bed with floral cover; kitchen with maroon granite counter, grey tile backsplash, open shelving and yellow-beige tiled floor; corridor with glossy white tiles, mint walls and maroon-patterned arch trim; a second room painted bright blue/teal with a steel wardrobe and floor mat. Surfaces are clean and bright, no damp. Bathroom is not shown.",
+   "available": "16 Nov 2026",
+   "meta_score": 73,
+   "live_active": true,
+   "listed_by_role": "owner",
+   "checklist": {
+    "windows": 3.0,
+    "cleanliness": 8.0,
+    "area": 6.0,
+    "surroundings": 6.0,
+    "value_fit": 4.5
+   },
+   "checklist_score": 51.25,
+   "checklist_evidence": {
+    "windows": "Only one small high window is visible in one room; kitchen has no window and balcony count is zero. Very weak ventilation evidence.",
+    "cleanliness": "Fresh paint, clean white floor tiles, neat tiled corridor, and clean kitchen; no damp seen. Bathroom not photographed.",
+    "area": "Adambakkam core location with good transit; street view shows an overgrown vacant plot, debris, and weathered buildings nearby.",
+    "surroundings": "Mixed residential lane with vacant overgrown plot, rubble, and old buildings alongside newer apartments; rough edges but not a slum.",
+    "value_fit": "400 sqft at Rs.15,000 total; deposit Rs.45,000; open to anyone; first floor, no parking; new-look interior but steep per sqft."
+   },
+   "streetview_observation": "28 E Karikalan 2nd St, Jan 2025. Mixed residential lane with an overgrown vacant plot, debris, weathered walls, old buildings, and some newer apartments; rough edges but not a slum.",
+   "streetview_date": "2025-01",
+   "streetview_pano_id": "GruW0wXv1Nypr-Yv-5qavw",
+   "streetview_image": "data/streetview/nb-ff8081816c6fc482016c6fcd2dbd0481.jpg",
+   "data_map": {
+    "rent": 15000,
+    "maintenance": 0,
+    "total_rent": 15000,
+    "deposit": 45000,
+    "sqft": "400 sqft",
+    "furnishing": "Unfurnished",
+    "tenant": "Anyone",
+    "available": "16 Nov 2026",
+    "posted_iso": "2026-12-21",
+    "source": "NoBroker",
+    "scope": "target",
+    "dist_km": 0.73,
+    "floor_label": "Floor 1/2",
+    "facing": null,
+    "bathrooms": 1,
+    "balconies": 0,
+    "parking": "None",
+    "water": null,
+    "age": 0,
+    "live_active": true,
+    "listed_by_role": "owner"
+   }
+  },
+  {
+   "rank": 13,
    "id": "a99-V96175660",
    "tier": "Core Velachery with full room coverage",
    "title": "1 Bedroom House for rent in Velachery, Chennai",
@@ -542,16 +1091,16 @@
    "cover_image": "https://imagecdn.99acres.com/media1/45126/6/902526873M-1797222734630.jpg",
    "gallery_count": 6,
    "strengths": [
-    "Clean soft pink interior with glossy veined tile floor",
+    "Clean soft pink interior with glossy veined tile floor and built-in shelf",
     "Kitchen and bathroom both photographed and well maintained",
-    "Velachery core location, available now",
-    "Fits a solo male renter, owner-listed on 99acres"
+    "Velachery core location with immediate possession; fits solo male renter",
+    "Owner-listed on 99acres"
    ],
    "caveats": [
-    "Deposit not stated; confirm amount before visiting",
-    "Rs.12,500 for 450 sqft is high rent for the size",
-    "Unfurnished with only a built-in shelf",
-    "Bachelor single men only; loud pink and purple colour scheme"
+    "Ventilation is weak: living room and kitchen show no clear window, only a partly visible wooden window and bathroom louver",
+    "Street view at 46 Velachery Main Rd shows busy roadside market stalls, traffic, and litter",
+    "Rs.12,500 for 450 sqft is high rent for the size; deposit not stated",
+    "Single men only; loud pink and purple scheme; heavy dark tile pattern makes the unit feel smaller"
    ],
    "image_files_inspected": [
     "a99-V96175660_1.jpg"
@@ -560,52 +1109,49 @@
    "available": "Available now",
    "meta_score": 72,
    "live_active": null,
-   "listed_by_role": null
-  },
-  {
-   "rank": 13,
-   "id": "nb-8aa9b5259c1c4e0a019c1cbe95a11d85",
-   "tier": "Fresh Virugambakkam-side new build",
-   "title": "1 BHK House for Rent In Mettukuppam Fish Market",
-   "locality": "Virugambakkam",
-   "sub_locality": "Mettukuppam Fish Market",
-   "scope": "nearby",
-   "dist_km": 1.34,
-   "rent": 10000,
-   "maintenance": 0,
-   "total_rent": 10000,
-   "deposit": 50000,
-   "sqft": "600 sqft",
-   "furnishing": "Unfurnished",
-   "tenant": "Anyone",
-   "posted_raw": "2026-12-22",
-   "posted_iso": "2026-12-22",
-   "relative_date": "1w ago",
-   "status": "verified_active",
-   "source": "NoBroker",
-   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-mettukuppam-fish-market-chennai-for-rs-10000/8aa9b5259c1c4e0a019c1cbe95a11d85/detail",
-   "cover_image": "https://images.nobroker.in/images/8aa9b5259c1c4e0a019c1cbe95a11d85/8aa9b5259c1c4e0a019c1cbe95a11d85_79520_601300_large.jpg",
-   "gallery_count": 6,
-   "strengths": [
-    "New 600 sqft house at Rs.10,000 with maintenance included",
-    "Fresh paint, patterned mosaic floors and granite kitchen counter",
-    "Open to Anyone, ground floor, owner-listed and verified active",
-    "Corporation and borewell water; 1.34 km from Virugambakkam"
-   ],
-   "caveats": [
-    "No bathroom photo among 6 images",
-    "Rs.50,000 deposit (5x rent); total move-in Rs.60,000",
-    "Uniform pink and salmon colour scheme throughout",
-    "Bike parking only; open kitchen with no cabinets"
-   ],
-   "image_files_inspected": [
-    "nb-8aa9b5259c1c4e0a019c1cbe95a11d85_1.jpg"
-   ],
-   "image_observations": "6 photos: freshly finished house exterior in navy blue, white and cream with compound wall; open kitchen with salmon-pink walls, white square tile backsplash, dark granite slab on peach masonry counters and dark stone cooking hearth; living room with pink walls, patterned mosaic tile floor, wooden window shutters, built-in corner shelves, decorative rope lights and a lit niche; empty bedroom with pink walls, built-in wall shelves and brown border tile floor; pooja alcove with arch niche, shelves and inlaid marble floor; clean tiled entry. Paint, tiles and counters look new with no stains or damp; no bathroom shown.",
-   "available": "22 Dec 2026",
-   "meta_score": 72,
-   "live_active": true,
-   "listed_by_role": "owner"
+   "listed_by_role": null,
+   "checklist": {
+    "windows": 3.0,
+    "cleanliness": 8.5,
+    "area": 4.0,
+    "surroundings": 4.0,
+    "value_fit": 5.5
+   },
+   "checklist_score": 47.75,
+   "checklist_evidence": {
+    "windows": "Living room and kitchen show no clear window, and only a partly visible wooden window and bathroom louver are seen. Weak ventilation evidence.",
+    "cleanliness": "Clean soft pink walls, glossy veined tile floor, and a clean kitchen and bathroom; no damp or cracks seen.",
+    "area": "Velachery core with good access, but 46 Velachery Main Rd is a busy commercial road with roadside stalls.",
+    "surroundings": "Street view shows fruit and vegetable stalls, garbage, traffic, parked bikes, and trees; noisy and messy roadside setting.",
+    "value_fit": "450 sqft at Rs.12,500; deposit not stated; bachelor single men only; unfurnished; available now; owner-listed on 99acres."
+   },
+   "streetview_observation": "46 Velachery Main Rd, Jan 2025. Busy main road with roadside fruit and vegetable stalls, garbage, traffic, parked bikes, and trees; noisy and messy.",
+   "streetview_date": "2025-01",
+   "streetview_pano_id": "PYuWtcsfFlnKh7iFbg1akw",
+   "streetview_image": "data/streetview/a99-V96175660.jpg",
+   "data_map": {
+    "rent": 12500,
+    "maintenance": 0,
+    "total_rent": 12500,
+    "deposit": null,
+    "sqft": "450 sqft",
+    "furnishing": "Unfurnished",
+    "tenant": "Bachelor (Single Men)",
+    "available": "Available now",
+    "posted_iso": "2026-12-12",
+    "source": "99acres",
+    "scope": "target",
+    "dist_km": 0.0,
+    "floor_label": null,
+    "facing": null,
+    "bathrooms": null,
+    "balconies": null,
+    "parking": null,
+    "water": null,
+    "age": null,
+    "live_active": null,
+    "listed_by_role": null
+   }
   }
  ],
  "rejected_after_visual_review": [
@@ -1139,5 +1685,27 @@
    "reason": "Future possession date (02 Jan 2027); user needs keys immediately"
   }
  ],
- "rescored_as_of": "2026-12-31"
+ "rescored_as_of": "2026-12-31",
+ "ranking_updated": "2027-01-01",
+ "ranking_method": {
+  "weights_pct": {
+   "windows": 35,
+   "cleanliness": 20,
+   "area": 15,
+   "surroundings": 15,
+   "value_fit": 15
+  },
+  "formula": "windows*3.5 + cleanliness*2 + area*1.5 + surroundings*1.5 + value_fit*1.5",
+  "scale": "0-10 per category, 0-100 weighted total"
+ },
+ "streetview_review": {
+  "headings": [
+   0,
+   120,
+   240
+  ],
+  "images": 13,
+  "captured": "2027-01-01",
+  "note": "One composite image per shortlist listing in data/streetview/{id}.jpg"
+ }
 }

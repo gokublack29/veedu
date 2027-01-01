@@ -214,8 +214,10 @@ def main() -> None:
             "note": (x.get("note") or "").strip(),
             "rec_rank": rec["rank"] if rec else None,
             "rec_tier": rec["tier"] if rec else None,
-            "rec_score": rec.get("meta_score") if rec else None,
+            "rec_score": rec.get("checklist_score", rec.get("meta_score")) if rec else None,
             "rec_obs": rec["image_observations"] if rec else None,
+            "rec_checklist": rec.get("checklist") if rec else None,
+            "rec_sv_obs": rec.get("streetview_observation") if rec else None,
             "rec_strengths": rec["strengths"] if rec else None,
             "rec_caveats": rec["caveats"] if rec else None,
         })
@@ -1088,6 +1090,7 @@ dialog#viewer[open] {{
   border-radius: 6px;
   font-size: 0.8125rem;
   color: var(--ink);
+  white-space: pre-line;
 }}
 .dlg-foot {{
   display: flex;
@@ -1653,9 +1656,16 @@ function openViewer(id, idx) {{
     descEl.hidden = true;
   }}
   const obs = document.getElementById("dlg-obs");
-  if (item.rec_obs) {{
+  const obsParts = [];
+  if (item.rec_obs) obsParts.push("Photo inspection: " + item.rec_obs);
+  if (item.rec_sv_obs) obsParts.push("Street view: " + item.rec_sv_obs);
+  if (item.rec_checklist) {{
+    const c = item.rec_checklist;
+    obsParts.push("Checklist: windows and airflow " + c.windows + "/10, cleanliness " + c.cleanliness + "/10, area " + c.area + "/10, surroundings " + c.surroundings + "/10, value and fit " + c.value_fit + "/10. Weighted " + item.rec_score + "/100.");
+  }}
+  if (obsParts.length) {{
     obs.hidden = false;
-    obs.textContent = "Photo inspection: " + item.rec_obs;
+    obs.textContent = obsParts.join("\\n\\n");
   }} else if (item.note) {{
     obs.hidden = false;
     obs.textContent = "Note: " + item.note;

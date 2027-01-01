@@ -13,7 +13,7 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.974171847242301,80.21522517786727",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.974171847242301,80.21522517786727",
     "note": "",
-    "rec_rank": 1,
+    "rec_rank": null,
     "streetview_available": true,
     "streetview_pano_id": null,
     "streetview_date": null,
@@ -23,22 +23,22 @@
   {
     "id": "nb-8a9ff3848a30e73c018a31ac40c64146",
     "source": "NoBroker",
-    "locality": "Virugambakkam",
+    "locality": "Nerkundram",
     "sub_locality": "Nerkundram",
     "street": "Selliamman Nagar, near Pavitra Chickens",
-    "address": "Nerkundram, Zone 11 Valasaravakkam, Chennai, Chennai Metropolitan Area, Maduravoyal, Chennai District, Tamil Nadu, 600107, India",
-    "lat": 13.0688386,
-    "lng": 80.1838987,
-    "precision": "locality_centroid",
-    "location_source": "nominatim",
-    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0688386,80.1838987",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0688386,80.1838987",
-    "note": "nobroker detail page had no lat/lng; nominatim query: Nerkundram, Chennai, Tamil Nadu, India",
-    "rec_rank": 2,
+    "address": "Independent House, Selliamman Nagar, near Pavitra Chickens, Nerkundram, chennai",
+    "lat": 13.063689368751088,
+    "lng": 80.18021443260804,
+    "precision": "exact_listing",
+    "location_source": "nobroker_detail_page",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.063689368751088,80.18021443260804",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.063689368751088,80.18021443260804",
+    "note": "NoBroker live detail API coordinates",
+    "rec_rank": 4,
     "streetview_available": true,
-    "streetview_pano_id": null,
-    "streetview_date": null,
-    "streetview_image": "data/streetview/gsv_rank02.png",
+    "streetview_pano_id": "pyv4chxQydLJi6EC-KmI0Q",
+    "streetview_date": "2025-01",
+    "streetview_image": "data/streetview/nb-8a9ff3848a30e73c018a31ac40c64146.jpg",
     "nearby_open_photos": 6
   },
   {
@@ -55,7 +55,7 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9854291,80.212138",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9854291,80.212138",
     "note": "nobroker detail page had no lat/lng; nominatim query: Lakshmi Nagar velachery, Velachery, Chennai, Tamil Nadu, India",
-    "rec_rank": 3,
+    "rec_rank": null,
     "streetview_available": true,
     "streetview_pano_id": null,
     "streetview_date": null,
@@ -76,7 +76,7 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.982639614730594,80.22296309577771",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.982639614730594,80.22296309577771",
     "note": "",
-    "rec_rank": 4,
+    "rec_rank": null,
     "streetview_available": true,
     "streetview_pano_id": null,
     "streetview_date": null,
@@ -97,11 +97,11 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.003203079684814,80.20978490478146",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.003203079684814,80.20978490478146",
     "note": "",
-    "rec_rank": 5,
+    "rec_rank": 2,
     "streetview_available": true,
-    "streetview_pano_id": null,
-    "streetview_date": null,
-    "streetview_image": "data/streetview/gsv_rank05.png",
+    "streetview_pano_id": "wZr4cNRdelnJAqNQkzSZEw",
+    "streetview_date": "2025-03",
+    "streetview_image": "data/streetview/nb-8aa9a86c9e88c0b1019e88ec38b00e5c.jpg",
     "nearby_open_photos": 1
   },
   {
@@ -118,17 +118,17 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05603,80.1802",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05603,80.1802",
     "note": "",
-    "rec_rank": 6,
+    "rec_rank": 8,
     "streetview_available": true,
-    "streetview_pano_id": null,
-    "streetview_date": null,
-    "streetview_image": "data/streetview/gsv_rank06.png",
+    "streetview_pano_id": "sNI5FVe_emdmIms6_wVUVg",
+    "streetview_date": "2025-04",
+    "streetview_image": "data/streetview/nb-8aa9b5259c1c4e0a019c1cbe95a11d85.jpg",
     "nearby_open_photos": 0
   },
   {
     "id": "nb-8a9fac838b9965ec018b9a7c34c96795",
     "source": "NoBroker",
-    "locality": "Virugambakkam",
+    "locality": "Ramapuram",
     "sub_locality": "Ramapuram",
     "street": "ramapuram main road near Kamarajar Salai",
     "address": "Independent House, ramapuram main road near Kamarajar Salai, Ramapuram, chennai",
@@ -139,11 +139,11 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03161776995491,80.188636424809",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03161776995491,80.188636424809",
     "note": "",
-    "rec_rank": 7,
+    "rec_rank": 3,
     "streetview_available": true,
-    "streetview_pano_id": null,
-    "streetview_date": null,
-    "streetview_image": "data/streetview/gsv_rank07.png",
+    "streetview_pano_id": "sOSTdZEDiokwkXmFzRPKzg",
+    "streetview_date": "2026-03",
+    "streetview_image": "data/streetview/nb-8a9fac838b9965ec018b9a7c34c96795.jpg",
     "nearby_open_photos": 1
   },
   {
@@ -160,11 +160,11 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9909469,80.2119136",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9909469,80.2119136",
     "note": "",
-    "rec_rank": 8,
+    "rec_rank": 9,
     "streetview_available": true,
-    "streetview_pano_id": null,
-    "streetview_date": null,
-    "streetview_image": "data/streetview/gsv_rank08.png",
+    "streetview_pano_id": "dOMI-rtCj4QzRzYH1yeA7w",
+    "streetview_date": "2025-03",
+    "streetview_image": "data/streetview/nb-8aa9a4afa2a0f65001a2a18a11c5374a.jpg",
     "nearby_open_photos": 0
   },
   {
@@ -181,7 +181,7 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98818023258984,80.22020325064659",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98818023258984,80.22020325064659",
     "note": "",
-    "rec_rank": 9,
+    "rec_rank": null,
     "streetview_available": true,
     "streetview_pano_id": null,
     "streetview_date": null,
@@ -202,7 +202,7 @@
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9830781,80.1847155",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9830781,80.1847155",
     "note": "",
-    "rec_rank": 10,
+    "rec_rank": null,
     "streetview_available": true,
     "streetview_pano_id": null,
     "streetview_date": null,
@@ -222,7 +222,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0569467,80.242469",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0569467,80.242469",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8c038dbf24bd018dbf7d959b158b",
@@ -237,7 +238,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0492347,80.1866347",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0492347,80.1866347",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081816d4c6fac016d4e8b82460ec7",
@@ -252,7 +254,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9825934,80.23802130000001",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9825934,80.23802130000001",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fab827e677e39017e67cb3733237d",
@@ -267,7 +270,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.944286497372467,80.20778356049256",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.944286497372467,80.20778356049256",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b9109bbf9b3e019bc05f6ecd3a9d",
@@ -282,7 +286,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.976394239151986,80.23371316149115",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.976394239151986,80.23371316149115",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fe6838b084e79018b08e6d1ab0d88",
@@ -297,7 +302,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.958788364831326,80.18090050667524",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.958788364831326,80.18090050667524",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f829c6fe09973016fe15f0dc73f8f",
@@ -312,7 +318,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03224206797418,80.22915646135961",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03224206797418,80.22915646135961",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b7f7a24bc5d801a24bfb21c80dc6",
@@ -327,7 +334,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.95542523627072,80.20366072654724",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.95542523627072,80.20366072654724",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8e43927eaed101927f0647990f36",
@@ -342,7 +350,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.009252835207311,80.19523853482686",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.009252835207311,80.19523853482686",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9c0379d0a4eab019d0a6c64aa0b6e",
@@ -357,7 +366,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.026636074477825,80.19115882208929",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.026636074477825,80.19115882208929",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb88a8953757b01895441993e05a7",
@@ -372,7 +382,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.989458,80.201843",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.989458,80.201843",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9abeaa2549d0701a255261dae383c",
@@ -387,7 +398,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.984431099999998,80.25758470000001",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.984431099999998,80.25758470000001",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa99c829cb8160b019cb82848680669",
@@ -402,7 +414,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.978886343153725,80.24275456948082",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.978886343153725,80.24275456948082",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f880392ebb0710192ebf827a8160a",
@@ -417,7 +430,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05871879447682,80.2090523019433",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05871879447682,80.2090523019433",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a94ba1350a0501a1356d52163f25",
@@ -432,7 +446,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.019882006850045,80.21531386754664",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.019882006850045,80.21531386754664",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9ac84a258dce501a25942f50020aa",
@@ -447,7 +462,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.085941499432712,80.17601553350687",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.085941499432712,80.17601553350687",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fc3827f00b3ba017f00ebbdfb18b6",
@@ -462,7 +478,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.981364213442578,80.24111104395523",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.981364213442578,80.24111104395523",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8b838b89f300018b8a1aa038164f",
@@ -477,7 +494,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.032223446116355,80.18087157668647",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.032223446116355,80.18087157668647",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b2bba142c5b601a143b2081611ae",
@@ -492,7 +510,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.060037589438215,80.20368988650816",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.060037589438215,80.20368988650816",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f99838c81243d018c819b7dfd548a",
@@ -507,7 +526,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9772611,80.2209183",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9772611,80.2209183",
-    "note": "nobroker detail page had no lat/lng; nominatim query: Velachery, Chennai, Tamil Nadu, India"
+    "note": "nobroker detail page had no lat/lng; nominatim query: Velachery, Chennai, Tamil Nadu, India",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fac8277182dc00177188e174005c3",
@@ -522,7 +542,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.95504550074407,80.18858806994871",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.95504550074407,80.18858806994871",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818160a29ab30160a6cc89f401b8",
@@ -537,7 +558,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0497048,80.19074909999999",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0497048,80.19074909999999",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b0b29fa3ff13019fa423067c1155",
@@ -552,7 +574,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.980362866148804,80.1968640089035",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.980362866148804,80.1968640089035",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9bb0ca264066601a2641e36170987",
@@ -567,7 +590,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.981404442817304,80.2387224009349",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.981404442817304,80.2387224009349",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9bb0ca264066601a264bec6fe4d00",
@@ -582,7 +606,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.042593323755966,80.15931169635417",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.042593323755966,80.15931169635417",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fdc828408292f018408c417674045",
@@ -597,7 +622,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.086144003672503,80.18735657394136",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.086144003672503,80.18735657394136",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8b8395508585019550d5af2a25ed",
@@ -612,7 +638,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.027894,80.213834",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.027894,80.213834",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb6827fa1a26d017fa1e8a3582bc2",
@@ -627,7 +654,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.04204813164547,80.171990888349",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.04204813164547,80.171990888349",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb082824deb1301824e7d5f30756f",
@@ -642,7 +670,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.979587235742384,80.21847481477349",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.979587235742384,80.21847481477349",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f9130747ca4810174818864a72471",
@@ -657,7 +686,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.979987773930892,80.2183289754631",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.979987773930892,80.2183289754631",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f86ab7062bc9901706d38cff304b3",
@@ -672,7 +702,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.04459125365598,80.22125138993388",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.04459125365598,80.22125138993388",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b31f9e677e2a019e67c8f5fb19f6",
@@ -687,7 +718,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03189,80.164212",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03189,80.164212",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9bf349c5a8899019c5b37627a5359",
@@ -702,7 +734,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.984048617618244,80.21755206399574",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.984048617618244,80.21755206399574",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081816a9c1465016a9c1d79fa0530",
@@ -717,7 +750,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.068407391691823,80.18010257451078",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.068407391691823,80.18010257451078",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fcd82845a8f0c01845af2f98d3d72",
@@ -732,7 +766,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.036288,80.157196",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.036288,80.157196",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fbc82829b2a4f01829b84a2ef4440",
@@ -747,7 +782,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.981722951376037,80.2118381112814",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.981722951376037,80.2118381112814",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fef8389025940018905db755f7335",
@@ -762,7 +798,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.033887949237032,80.18920941097787",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.033887949237032,80.18920941097787",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb0827e2e3386017e2e9553a9333d",
@@ -777,7 +814,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.057249305136807,80.18134824023755",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.057249305136807,80.18134824023755",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb68279219788017921b5aa130da0",
@@ -792,7 +830,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.044781489158943,80.16626067459583",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.044781489158943,80.16626067459583",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fc1827f0723a0017f073b98b20d8a",
@@ -807,7 +846,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.00088194827214,80.25024332106113",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.00088194827214,80.25024332106113",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f9b8495bc42a60195bc9e46652dca",
@@ -822,7 +862,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.056002401132925,80.2024383097887",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.056002401132925,80.2024383097887",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8b439285fa4501928601bfa9011c",
@@ -837,7 +878,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0229214,80.1671023",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0229214,80.1671023",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b588a25e035c01a25e3920c50d71",
@@ -852,7 +894,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9647462,80.19608319999999",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9647462,80.19608319999999",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081815d50ac79015d54f88b215c8e",
@@ -867,7 +910,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.063359569016704,80.22479336441802",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.063359569016704,80.22479336441802",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa99ae79e8d4858019e8d53912403fe",
@@ -882,7 +926,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.002524071176042,80.25994703441066",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.002524071176042,80.25994703441066",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f98827c3b4f3e017c448f5fa97d72",
@@ -897,7 +942,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.034016409695244,80.17107527981335",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.034016409695244,80.17107527981335",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b353a27ce9b901a27d49aaa41f4c",
@@ -912,7 +958,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.033816034555636,80.23403573754187",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.033816034555636,80.23403573754187",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a8a1a283c76501a283d905b40628",
@@ -927,7 +974,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.064372504557685,80.21229972146111",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.064372504557685,80.21229972146111",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b1e8a2820fca01a282d41fcd4e06",
@@ -942,7 +990,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9647462,80.19608319999999",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9647462,80.19608319999999",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fbd828113c77d018113d7faf209c0",
@@ -957,7 +1006,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.081603774105334,80.19779229840013",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.081603774105334,80.19779229840013",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818161742351016174b29fa642fe",
@@ -972,7 +1022,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.969404,80.256585",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.969404,80.256585",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8c839025dec10190262e52152420",
@@ -987,7 +1038,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.056154049190152,80.20082274857253",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.056154049190152,80.20082274857253",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081815f2945bc015f29ebe7894649",
@@ -1002,7 +1054,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.058503564919064,80.21504842447766",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.058503564919064,80.21504842447766",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8f8279c70a520179c76839132d77",
@@ -1017,7 +1070,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.967497913291222,80.21507903926002",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.967497913291222,80.21507903926002",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f92038f5628d7018f568534391f69",
@@ -1032,7 +1086,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.032186950604306,80.1807431166189",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.032186950604306,80.1807431166189",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081816dbb8d85016dbe5858100140",
@@ -1047,7 +1102,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.08913517,80.20955658",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.08913517,80.20955658",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818164c6942b0164c9e320815cff",
@@ -1062,7 +1118,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.06955342831048,80.23818903248889",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.06955342831048,80.23818903248889",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b4a99abef9a2019abf1411170b64",
@@ -1077,7 +1134,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.000728941579164,80.20947165340765",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.000728941579164,80.20947165340765",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f87318e65d411018e664665c24472",
@@ -1092,7 +1150,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.057138175736267,80.18148952484931",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.057138175736267,80.18148952484931",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b082a28c5c7201a28c7b0fbb0700",
@@ -1107,7 +1166,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.980206,80.236567",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.980206,80.236567",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8b82779991c2017799b299950b2c",
@@ -1122,7 +1182,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.057582533667034,80.18183054587206",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.057582533667034,80.18183054587206",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9ada99d2d5a71019d2d9884ce11b5",
@@ -1137,7 +1198,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9879557,80.2198444",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9879557,80.2198444",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9faa827fd480fa017fd4dc68cb3944",
@@ -1152,7 +1214,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.080968089447069,80.18322466250974",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.080968089447069,80.18322466250974",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b2989ee31730019ee356773d13a8",
@@ -1167,7 +1230,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.08134362383446,80.18611219310498",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.08134362383446,80.18611219310498",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9bb519d60da21019d617759984b23",
@@ -1182,7 +1246,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.031080691482916,80.19816297916793",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.031080691482916,80.19816297916793",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fad97983b4af501983b9e19212325",
@@ -1197,7 +1262,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.063007713402204,80.1656882699318",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.063007713402204,80.1656882699318",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081816e364dc6016e3a2a160c41d9",
@@ -1212,7 +1278,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.073705894098914,80.22138572943035",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.073705894098914,80.22138572943035",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fbd827fa1a25e017fa1e8e5b02c02",
@@ -1227,7 +1294,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.042077528126255,80.1719781478562",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.042077528126255,80.1719781478562",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a7a3a28c5c9901a28d18f5fc5122",
@@ -1242,7 +1310,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.033989451290763,80.17987873468795",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.033989451290763,80.17987873468795",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818163f908bc0163fd2a665342a1",
@@ -1257,7 +1326,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.030138178121637,80.17307793034799",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.030138178121637,80.17307793034799",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8aa36ffb1596016ffb549c1210e4",
@@ -1272,7 +1342,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.995224740599996,80.21675259570085",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.995224740599996,80.21675259570085",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9af26a17721a401a177ae6c575f20",
@@ -1287,7 +1358,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.07206087892026,80.18563570818401",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.07206087892026,80.18563570818401",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff808181663915f1016639427faa16ed",
@@ -1302,7 +1374,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.069812334550596,80.18435255277859",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.069812334550596,80.18435255277859",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fd58389440396018944b7e5867b58",
@@ -1317,7 +1390,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0338768528611,80.1573682556477",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0338768528611,80.1573682556477",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa99ddea2925eff01a292f4aac347ab",
@@ -1332,7 +1406,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.952510722988814,80.23733123003288",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.952510722988814,80.23733123003288",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9ae22a29860c301a298bcd3252579",
@@ -1347,7 +1422,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0545488,80.2011306",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0545488,80.2011306",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081816c6fc482016c6fcd2dbd0481",
@@ -1362,7 +1438,12 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.992732833818891,80.20001630442168",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.992732833818891,80.20001630442168",
-    "note": ""
+    "note": "",
+    "rec_rank": 12,
+    "streetview_available": true,
+    "streetview_pano_id": "GruW0wXv1Nypr-Yv-5qavw",
+    "streetview_date": "2025-01",
+    "streetview_image": "data/streetview/nb-ff8081816c6fc482016c6fcd2dbd0481.jpg"
   },
   {
     "id": "nb-8a9fb68d775c9efa01775cf3fb351a7b",
@@ -1377,7 +1458,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.017259,80.21977",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.017259,80.21977",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9851fa298039d01a298160c5b0676",
@@ -1392,7 +1474,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.052099316536621,80.21967192817918",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.052099316536621,80.21967192817918",
-    "note": ""
+    "note": "",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9ab7da14ec96601a14ef437ae175e",
@@ -1407,7 +1490,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.986279,80.2432487",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.986279,80.2432487",
-    "note": "NoBroker accurateLocation=false"
+    "note": "NoBroker accurateLocation=false",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb386948d46b601948d563e370451",
@@ -1422,7 +1506,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.032258080754323,80.18075359983001",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.032258080754323,80.18075359983001",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8a438cc4166e018cc49878594d04",
@@ -1437,7 +1522,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.96758455306428,80.23663405766422",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.96758455306428,80.23663405766422",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fa48284179c64018417e7b86425df",
@@ -1452,7 +1538,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0309860821803,80.19667797322204",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0309860821803,80.19667797322204",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b8fca298609a01a29873d4710689",
@@ -1467,7 +1554,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.977895,80.249249",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.977895,80.249249",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a2cda297855101a297ca29b91e6b",
@@ -1482,7 +1570,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.967943481251526,80.24181219758088",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.967943481251526,80.24181219758088",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818158e8f4560158ecf6e526657a",
@@ -1497,7 +1586,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.993013920628599,80.21059148042605",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.993013920628599,80.21059148042605",
-    "note": "NoBroker accurateLocation=true; pin=600042"
+    "note": "NoBroker accurateLocation=true; pin=600042",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b32ba29bcfa801a29be42ebf0381",
@@ -1512,7 +1602,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.982998769337708,80.23858746924554",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.982998769337708,80.23858746924554",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb0847dacd3a3017dacfca9db1967",
@@ -1527,7 +1618,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.086323194331804,80.18257191597328",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.086323194331804,80.18257191597328",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081816b4ba5d8016b4f4e7537424a",
@@ -1542,7 +1634,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.09188049979799,80.18837121045067",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.09188049979799,80.18837121045067",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f92438cdc8c7b018cddd9b2a778e2",
@@ -1557,7 +1650,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.079383163147485,80.16935179355593",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.079383163147485,80.16935179355593",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fa483942c441f01942c630e360b28",
@@ -1572,7 +1666,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.081888129386668,80.17291899783231",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.081888129386668,80.17291899783231",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f9b8f9818953a019818c090b40dee",
@@ -1587,7 +1682,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.088500849225749,80.1815695752162",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.088500849225749,80.1815695752162",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f92d173ca553b0173cc9fc74e4f2d",
@@ -1602,7 +1698,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0587929744998,80.19729037954377",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0587929744998,80.19729037954377",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b364a2a0f68801a2a192af943bf0",
@@ -1617,7 +1714,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.010804,80.2233187",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.010804,80.2233187",
-    "note": "NoBroker accurateLocation=false"
+    "note": "NoBroker accurateLocation=false",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a29fa2a0516801a2a0becde60641",
@@ -1632,7 +1730,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9583888,80.2399731",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9583888,80.2399731",
-    "note": "NoBroker accurateLocation=false"
+    "note": "NoBroker accurateLocation=false",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fa0827786e73c0177870dc1e50f58",
@@ -1647,7 +1746,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.973299285422812,80.2499556991871",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.973299285422812,80.2499556991871",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b364a2a0f68801a2a1879bc636d5",
@@ -1662,7 +1762,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.054255223461059,80.15987414066434",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.054255223461059,80.15987414066434",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a3899c78771f019c79244c0711df",
@@ -1677,7 +1778,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.052886856836102,80.18907554447651",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.052886856836102,80.18907554447651",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818154aeff6d0154b84da30a7296",
@@ -1692,7 +1794,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.972096596857014,80.1913086",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.972096596857014,80.1913086",
-    "note": "NoBroker accurateLocation=true; pin=600037"
+    "note": "NoBroker accurateLocation=true; pin=600037",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f96c38ebdcfb0018ebdf0f8b10cb5",
@@ -1707,7 +1810,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.057329548563663,80.18134417790988",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.057329548563663,80.18134417790988",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb98494a250760194a29ff96a1f2b",
@@ -1722,7 +1826,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.002199452717862,80.21121751517057",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.002199452717862,80.21121751517057",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b484a2ad9ee301a2adefaf3814cb",
@@ -1737,7 +1842,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.06842880205398,80.18669619702835",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.06842880205398,80.18669619702835",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fba8499b40b090199b439de191367",
@@ -1752,7 +1858,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.060436961517354,80.16489012321405",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.060436961517354,80.16489012321405",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f03838a2c7c45018a2ce31106531d",
@@ -1767,7 +1874,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.060235572573673,80.1533034590104",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.060235572573673,80.1533034590104",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a083a2ac1e3f01a2ac80fc022b19",
@@ -1782,7 +1890,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.039890687327436,80.17233030050744",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.039890687327436,80.17233030050744",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f9150748b818501748b8709060240",
@@ -1797,7 +1906,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.08913517,80.20955658",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.08913517,80.20955658",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b832a2ab42cf01a2ab51b4e4023b",
@@ -1812,7 +1922,12 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.957778,80.192839",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.957778,80.192839",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": 1,
+    "streetview_available": true,
+    "streetview_pano_id": "5BjSqQVVvCdIsnJaWWHvCA",
+    "streetview_date": "2025-04",
+    "streetview_image": "data/streetview/nb-8aa9b832a2ab42cf01a2ab51b4e4023b.jpg"
   },
   {
     "id": "nb-8a9f8fcb6fd719e3016fd7b91cf548ea",
@@ -1827,7 +1942,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.030992900878127,80.19663603521856",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.030992900878127,80.19663603521856",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fef83846f287201846fb80c1a75a5",
@@ -1842,7 +1958,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0629258,80.1972023",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0629258,80.1972023",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fc1828040a2660180413d57e764ba",
@@ -1857,7 +1974,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.063607,80.181984",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.063607,80.181984",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f93d872c6731c0172cb2e98ce0692",
@@ -1872,7 +1990,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9586061,80.23751",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9586061,80.23751",
-    "note": "NoBroker accurateLocation=false"
+    "note": "NoBroker accurateLocation=false",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a47ea2b7eb9f01a2b85dc6af1be2",
@@ -1887,7 +2006,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.050079977589647,80.21213583648205",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.050079977589647,80.21213583648205",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fd282865487d7018654cd019a2f9f",
@@ -1902,7 +2022,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.039443230605203,80.19700383068844",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.039443230605203,80.19700383068844",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9ff783898319c00189862a40da2fd7",
@@ -1917,7 +2038,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0196375,80.2232003",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0196375,80.2232003",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fbf82806553cf0180656b18e10c63",
@@ -1932,7 +2054,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.070901510992,80.1844614625656",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.070901510992,80.1844614625656",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9faf827aa3d421017aa418c9cc25b2",
@@ -1947,7 +2070,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98361378408971,80.2375820573663",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98361378408971,80.2375820573663",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b998a2b66baa01a2b68b57b70d8c",
@@ -1962,7 +2086,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0292845,80.1856104",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0292845,80.1856104",
-    "note": "NoBroker accurateLocation=false"
+    "note": "NoBroker accurateLocation=false",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818168277865016827e324dd4e56",
@@ -1977,7 +2102,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02963543,80.21650696",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02963543,80.21650696",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f88438e07a267018e07e83f6925b8",
@@ -1992,7 +2118,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9760584,80.2321916",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9760584,80.2321916",
-    "note": "nobroker_fail:no_coords_in_html; nominatim_query=Perungudi, Velachery, Chennai, Tamil Nadu, India"
+    "note": "nobroker_fail:no_coords_in_html; nominatim_query=Perungudi, Velachery, Chennai, Tamil Nadu, India",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa98d7da2b66ba401a2b6ae6ab01d28",
@@ -2007,7 +2134,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.045045,80.158754",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.045045,80.158754",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f828875a6c19f0175a7608cb35b86",
@@ -2022,7 +2150,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.028464003520606,80.16978905617059",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.028464003520606,80.16978905617059",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fd3ac8688ab64018688bcbb870a6b",
@@ -2037,7 +2166,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.085380533609484,80.20162193971419",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.085380533609484,80.20162193971419",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb9827895455b017895b17dc00cd3",
@@ -2052,7 +2182,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.994886319198981,80.24548757441652",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.994886319198981,80.24548757441652",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fae827d1e8c0b017d1eebf4a92fa8",
@@ -2067,7 +2198,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.034695169013958,80.22276807389605",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.034695169013958,80.22276807389605",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8e839270f4c0019270fe8014019d",
@@ -2082,7 +2214,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.978244,80.241212",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.978244,80.241212",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f92c392aa74d70192aae30f341241",
@@ -2097,7 +2230,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.06043382579354,80.2196536984981",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.06043382579354,80.2196536984981",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fc2827bc59ee0017bc61ae22b2896",
@@ -2112,7 +2246,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.982829406619093,80.23463302009031",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.982829406619093,80.23463302009031",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fbd839531356d019531972f992f14",
@@ -2127,7 +2262,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02108972310563,80.22415018666584",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02108972310563,80.22415018666584",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f80c970ac23fe0170ae89435957ca",
@@ -2142,7 +2278,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.065884576039048,80.21537182077688",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.065884576039048,80.21537182077688",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a5baa2bc6d6201a2bcb331a01ba0",
@@ -2157,7 +2294,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.058546,80.163394",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.058546,80.163394",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f9582784dd0d301784e0de4fc1719",
@@ -2172,7 +2310,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.062346797366995,80.1626713793361",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.062346797366995,80.1626713793361",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081816ea68d53016ea76364b13b65",
@@ -2187,7 +2326,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.063140541610045,80.16514912347206",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.063140541610045,80.16514912347206",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9bacca2bb91a501a2bbb6962b0eae",
@@ -2202,7 +2342,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.960147968006021,80.23926963730749",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.960147968006021,80.23926963730749",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f128286e9fd840186ea08c8300343",
@@ -2217,7 +2358,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.955992096997273,80.18528888659836",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.955992096997273,80.18528888659836",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b1cb9ea02407019ea097d5c12dc5",
@@ -2232,7 +2374,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.006661439391564,80.21220166325621",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.006661439391564,80.21220166325621",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f8ae170d8995c0170d9190cb946e2",
@@ -2247,7 +2390,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.982590809433844,80.23163955463104",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.982590809433844,80.23163955463104",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f928279cb8be80179cbb4846d15b3",
@@ -2262,7 +2406,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98956,80.19173",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98956,80.19173",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fbf8281b9374e0181b9bc2e655785",
@@ -2277,7 +2422,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.050898,80.221645",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.050898,80.221645",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b319a2c0e96301a2c11217f41050",
@@ -2292,7 +2438,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.064497003590462,80.21012529991845",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.064497003590462,80.21012529991845",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa98da99cd6fc7c019cd7239989114f",
@@ -2307,7 +2454,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9761176,80.2338151",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9761176,80.2338151",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f9a827d4b9bbc017d4c18f95f47eb",
@@ -2322,7 +2470,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.967755167259531,80.24512998626251",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.967755167259531,80.24512998626251",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f9150748b818501748c906f240ba0",
@@ -2337,7 +2486,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.086139978407575,80.18741039021299",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.086139978407575,80.18741039021299",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fb3839649db4b01964a05a38508ff",
@@ -2352,7 +2502,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0482041,80.1588534",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0482041,80.1588534",
-    "note": "NoBroker accurateLocation=false"
+    "note": "NoBroker accurateLocation=false",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f911c7477c6730174789d3dad6052",
@@ -2367,7 +2518,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.96398,80.24361499999999",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.96398,80.24361499999999",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f90827addc370017addf3340b1c5c",
@@ -2382,7 +2534,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.964697990163074,80.25203671306372",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.964697990163074,80.25203671306372",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f85827f0b00ab017f0b07f62b008d",
@@ -2397,7 +2550,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.017647084875227,80.24206803644954",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.017647084875227,80.24206803644954",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818151495081015152071f0942aa",
@@ -2412,7 +2566,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.990440446269025,80.22250589762268",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.990440446269025,80.22250589762268",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b621a2c502ec01a2c5224876062a",
@@ -2427,7 +2582,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0348,80.1996",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0348,80.1996",
-    "note": "NoBroker accurateLocation=false"
+    "note": "NoBroker accurateLocation=false",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9bbeba2c5030901a2c542737d0fbc",
@@ -2442,7 +2598,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0409143,80.2320793",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0409143,80.2320793",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9bb679f63d658019f64cb48421d85",
@@ -2457,7 +2614,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.060461918144478,80.1650079592242",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.060461918144478,80.1650079592242",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9ac2aa2c2387801a2c2b3a0e32064",
@@ -2472,7 +2630,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.955147279661508,80.21225641458507",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.955147279661508,80.21225641458507",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-ff8081816e2141c3016e2253ca06252e",
@@ -2487,7 +2646,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.972160243345842,80.25758602945004",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.972160243345842,80.25758602945004",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fee82856ccb0b01856d3e4f4a42a2",
@@ -2502,7 +2662,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.00014,80.20363",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.00014,80.20363",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fa48280926378018092f56dea5ff3",
@@ -2517,7 +2678,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.94906809390781,80.20892022955455",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.94906809390781,80.20892022955455",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fbe827ff4082d017ff44b77322990",
@@ -2532,7 +2694,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.967557066512859,80.2366637864206",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.967557066512859,80.2366637864206",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fad08800230cc0180025cada01307",
@@ -2547,7 +2710,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0086685,80.2126063",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0086685,80.2126063",
-    "note": "nobroker_fail:no_coords_in_html; nominatim_query=Guindy, Chennai, Tamil Nadu, India"
+    "note": "nobroker_fail:no_coords_in_html; nominatim_query=Guindy, Chennai, Tamil Nadu, India",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9ba6b9dcd5ecb019dcd736f7608a0",
@@ -2562,7 +2726,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.977314734882421,80.24328109113786",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.977314734882421,80.24328109113786",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f87458e4f9747018e5017c4e24289",
@@ -2577,7 +2742,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.976510285519995,80.233762152493",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.976510285519995,80.233762152493",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9b71fa207536e01a207fff5c07360",
@@ -2592,7 +2758,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.023546100143637,80.20343106240034",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.023546100143637,80.20343106240034",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fc48281f282690181f2a8407314e3",
@@ -2607,7 +2774,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.981011583259962,80.23579530601302",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.981011583259962,80.23579530601302",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fae847e37e192017e381fa7431954",
@@ -2622,7 +2790,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.944273397171635,80.20781854303071",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.944273397171635,80.20781854303071",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f888399f9fe8b0199fa6de95f066d",
@@ -2637,7 +2806,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98217947448629,80.23564508556578",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98217947448629,80.23564508556578",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fbd8280031475018003d362fc774c",
@@ -2652,7 +2822,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05806,80.20185",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05806,80.20185",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9f932475e51d210175e5771a051c87",
@@ -2667,7 +2838,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9849067,80.2404069",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9849067,80.2404069",
-    "note": "nobroker_fail:no_coords_in_html; nominatim_query=Taramani, Velachery, Chennai, Tamil Nadu, India"
+    "note": "nobroker_fail:no_coords_in_html; nominatim_query=Taramani, Velachery, Chennai, Tamil Nadu, India",
+    "rec_rank": null
   },
   {
     "id": "nb-ff80818151424e5c015143abbd491927",
@@ -2682,7 +2854,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9779908,80.2159507",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9779908,80.2159507",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8a9fa7827fceb23c017fcec6f8d606e3",
@@ -2697,7 +2870,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.981092368704541,80.2405354782016",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.981092368704541,80.2405354782016",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "nb-8aa9a26e9d5ca159019d5d9d39db001d",
@@ -2712,7 +2886,8 @@
     "location_source": "nobroker_detail_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.982461502769455,80.23597209436973",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.982461502769455,80.23597209436973",
-    "note": "NoBroker accurateLocation=true"
+    "note": "NoBroker accurateLocation=true",
+    "rec_rank": null
   },
   {
     "id": "olx-1863117210",
@@ -2727,7 +2902,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.97477,80.22902",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.97477,80.22902",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri Annai Indira Nagar; chennai_rent.json had rounded 3dp (12.974, 80.229)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri Annai Indira Nagar; chennai_rent.json had rounded 3dp (12.974, 80.229)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863165372",
@@ -2742,7 +2918,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.00006962,80.26734924",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.00006962,80.26734924",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Besant Nagar; chennai_rent.json had rounded 3dp (13.0, 80.267)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Besant Nagar; chennai_rent.json had rounded 3dp (13.0, 80.267)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863293690",
@@ -2757,7 +2934,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02814,80.21775",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02814,80.21775",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for West Mambalam Ethiraj Nagar"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for West Mambalam Ethiraj Nagar",
+    "rec_rank": null
   },
   {
     "id": "olx-1797680256",
@@ -2772,7 +2950,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03348,80.17718",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03348,80.17718",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram Gangi Annai Nagar; chennai_rent.json had rounded 3dp (13.033, 80.177)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram Gangi Annai Nagar; chennai_rent.json had rounded 3dp (13.033, 80.177)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863322548",
@@ -2787,7 +2966,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.92983,80.21067",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.92983,80.21067",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai Raj Lakshmi Nagar; chennai_rent.json had rounded 3dp (12.929, 80.21)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai Raj Lakshmi Nagar; chennai_rent.json had rounded 3dp (12.929, 80.21)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863257233",
@@ -2802,7 +2982,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.04158,80.17196",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.04158,80.17196",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Valasaravakkam; chennai_rent.json had rounded 3dp (13.041, 80.171)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Valasaravakkam; chennai_rent.json had rounded 3dp (13.041, 80.171)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863427500",
@@ -2817,7 +2998,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02059,80.24471",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02059,80.24471",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kotturpuram Kottur Garden; chennai_rent.json had rounded 3dp (13.02, 80.244)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kotturpuram Kottur Garden; chennai_rent.json had rounded 3dp (13.02, 80.244)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863123749",
@@ -2832,7 +3014,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.967,80.20317",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.967,80.20317",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Madipakkam Sheela Nagar; chennai_rent.json had rounded 3dp (12.967, 80.203)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Madipakkam Sheela Nagar; chennai_rent.json had rounded 3dp (12.967, 80.203)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863492462",
@@ -2847,7 +3030,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.99216,80.25073",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.99216,80.25073",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adyar Indra Nagar Ranganathapuram; chennai_rent.json had rounded 3dp (12.992, 80.25)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adyar Indra Nagar Ranganathapuram; chennai_rent.json had rounded 3dp (12.992, 80.25)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863561633",
@@ -2862,7 +3046,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.97996,80.21422",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.97996,80.21422",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri MGR Nagar; chennai_rent.json had rounded 3dp (12.979, 80.214)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri MGR Nagar; chennai_rent.json had rounded 3dp (12.979, 80.214)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863544074",
@@ -2877,7 +3062,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03497,80.17436",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03497,80.17436",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram Balambigai Nagar; chennai_rent.json had rounded 3dp (13.034, 80.174)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram Balambigai Nagar; chennai_rent.json had rounded 3dp (13.034, 80.174)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863539409",
@@ -2892,7 +3078,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05566025,80.22049713",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05566025,80.22049713",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kodambakkam; chennai_rent.json had rounded 3dp (13.055, 80.22)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kodambakkam; chennai_rent.json had rounded 3dp (13.055, 80.22)",
+    "rec_rank": null
   },
   {
     "id": "olx-1860431137",
@@ -2907,7 +3094,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863652549",
@@ -2922,7 +3110,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.97865009,80.20422363",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.97865009,80.20422363",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adambakkam; chennai_rent.json had rounded 3dp (12.978, 80.204)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adambakkam; chennai_rent.json had rounded 3dp (12.978, 80.204)",
+    "rec_rank": null
   },
   {
     "id": "olx-1856915763",
@@ -2937,7 +3126,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863680715",
@@ -2952,7 +3142,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05280972,80.21166229",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05280972,80.21166229",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Vadapalani; chennai_rent.json had rounded 3dp (13.052, 80.211)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Vadapalani; chennai_rent.json had rounded 3dp (13.052, 80.211)",
+    "rec_rank": null
   },
   {
     "id": "olx-1842093711",
@@ -2967,7 +3158,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863540930",
@@ -2982,7 +3174,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863735520",
@@ -2997,7 +3190,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.97865009,80.20422363",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.97865009,80.20422363",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adambakkam; chennai_rent.json had rounded 3dp (12.978, 80.204)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adambakkam; chennai_rent.json had rounded 3dp (12.978, 80.204)",
+    "rec_rank": null
   },
   {
     "id": "olx-1854882477",
@@ -3012,7 +3206,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1855958624",
@@ -3027,7 +3222,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1861038076",
@@ -3042,7 +3238,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863886371",
@@ -3057,7 +3254,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.95479965,80.22363281",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.95479965,80.22363281",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai; chennai_rent.json had rounded 3dp (12.954, 80.223)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai; chennai_rent.json had rounded 3dp (12.954, 80.223)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863943825",
@@ -3072,7 +3270,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.95328,80.2475",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.95328,80.2475",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Perungudi Venkateshwara Nagar; chennai_rent.json had rounded 3dp (12.953, 80.247)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Perungudi Venkateshwara Nagar; chennai_rent.json had rounded 3dp (12.953, 80.247)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864003795",
@@ -3087,7 +3286,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02188,80.22472",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02188,80.22472",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saidapet; chennai_rent.json had rounded 3dp (13.021, 80.224)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saidapet; chennai_rent.json had rounded 3dp (13.021, 80.224)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864028764",
@@ -3102,7 +3302,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03855991,80.21354675",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03855991,80.21354675",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ashok Nagar; chennai_rent.json had rounded 3dp (13.038, 80.213)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ashok Nagar; chennai_rent.json had rounded 3dp (13.038, 80.213)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864111285",
@@ -3117,7 +3318,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98924,80.21719",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98924,80.21719",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri Kamarajapuram; chennai_rent.json had rounded 3dp (12.989, 80.217)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri Kamarajapuram; chennai_rent.json had rounded 3dp (12.989, 80.217)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864078091",
@@ -3132,7 +3334,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.93128967,80.21381378",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.93128967,80.21381378",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai Mallikeswari Nagar; chennai_rent.json had rounded 3dp (12.931, 80.213)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai Mallikeswari Nagar; chennai_rent.json had rounded 3dp (12.931, 80.213)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863542273",
@@ -3147,7 +3350,8 @@
     "location_source": "chennai_rent.json",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.021,80.224",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.021,80.224",
-    "note": "From chennai_rent.json (3 dp rounded ~110m area pin); OLX item fetch: no_coords_in_page"
+    "note": "From chennai_rent.json (3 dp rounded ~110m area pin); OLX item fetch: no_coords_in_page",
+    "rec_rank": null
   },
   {
     "id": "olx-1863767875",
@@ -3162,7 +3366,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864160641",
@@ -3177,7 +3382,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.92989,80.20807",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.92989,80.20807",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai Manimegalai Nagar; chennai_rent.json had rounded 3dp (12.929, 80.208)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai Manimegalai Nagar; chennai_rent.json had rounded 3dp (12.929, 80.208)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864202568",
@@ -3192,7 +3398,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.96549034,80.23953247",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.96549034,80.23953247",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Perungudi; chennai_rent.json had rounded 3dp (12.965, 80.239)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Perungudi; chennai_rent.json had rounded 3dp (12.965, 80.239)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864338122",
@@ -3207,7 +3414,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1863167108",
@@ -3222,7 +3430,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.04061031,80.22422028",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.04061031,80.22422028",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for West Mambalam; chennai_rent.json had rounded 3dp (13.061, 80.222)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for West Mambalam; chennai_rent.json had rounded 3dp (13.061, 80.222)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864409940",
@@ -3237,7 +3446,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03137,80.20716",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03137,80.20716",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Jaffarkhanpet Mahngai"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Jaffarkhanpet Mahngai",
+    "rec_rank": null
   },
   {
     "id": "olx-1864450305",
@@ -3252,7 +3462,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.96851,80.20155",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.96851,80.20155",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Madipakkam"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Madipakkam",
+    "rec_rank": null
   },
   {
     "id": "olx-1864166801",
@@ -3267,7 +3478,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02174,80.24391",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02174,80.24391",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kotturpuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kotturpuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1864545551",
@@ -3282,7 +3494,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02900982,80.18260956",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02900982,80.18260956",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1864656957",
@@ -3297,7 +3510,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05834961,80.20278931",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05834961,80.20278931",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saligramam Dasarathapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saligramam Dasarathapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1854273372",
@@ -3312,7 +3526,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1864122692",
@@ -3327,7 +3542,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864730506",
@@ -3342,7 +3558,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262024,80.22147369",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262024,80.22147369",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1864743507",
@@ -3357,7 +3574,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98014,80.17835",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98014,80.17835",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Nanganallur BV Nagar"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Nanganallur BV Nagar",
+    "rec_rank": null
   },
   {
     "id": "olx-1864737039",
@@ -3372,7 +3590,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9689,80.23437",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9689,80.23437",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Perungudi Kalakriti"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Perungudi Kalakriti",
+    "rec_rank": null
   },
   {
     "id": "olx-1864690805",
@@ -3387,7 +3606,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05566025,80.22049713",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05566025,80.22049713",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kodambakkam"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kodambakkam",
+    "rec_rank": null
   },
   {
     "id": "olx-1864120523",
@@ -3402,7 +3622,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9918,80.20645",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9918,80.20645",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adambakkam Kakkan Nagar; chennai_rent.json had rounded 3dp (12.991, 80.206)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adambakkam Kakkan Nagar; chennai_rent.json had rounded 3dp (12.991, 80.206)",
+    "rec_rank": null
   },
   {
     "id": "olx-1864795191",
@@ -3417,7 +3638,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262024,80.22147369",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262024,80.22147369",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1864773572",
@@ -3432,7 +3654,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0346,80.16324",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0346,80.16324",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Porur Lakshmi Nagar"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Porur Lakshmi Nagar",
+    "rec_rank": null
   },
   {
     "id": "olx-1864836751",
@@ -3447,7 +3670,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02900982,80.18260956",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02900982,80.18260956",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1864836571",
@@ -3462,7 +3686,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02900982,80.18260956",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02900982,80.18260956",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1864835130",
@@ -3477,7 +3702,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02900982,80.18260956",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02900982,80.18260956",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1864835897",
@@ -3492,7 +3718,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02900982,80.18260956",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02900982,80.18260956",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1864834863",
@@ -3507,7 +3734,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.02900982,80.18260956",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.02900982,80.18260956",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Ramapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1864900624",
@@ -3522,7 +3750,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.73691,80.19337",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.73691,80.19337",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kannakapatu"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kannakapatu",
+    "rec_rank": null
   },
   {
     "id": "olx-1864861476",
@@ -3537,7 +3766,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.03781,80.16682",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.03781,80.16682",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Porur Ganpathy Nagar"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Porur Ganpathy Nagar",
+    "rec_rank": null
   },
   {
     "id": "olx-1864710203",
@@ -3552,7 +3782,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.97865,80.20422",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.97865,80.20422",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adambakkam"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Adambakkam",
+    "rec_rank": null
   },
   {
     "id": "olx-1864938046",
@@ -3567,7 +3798,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05583,80.20294189",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05583,80.20294189",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saligramam"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saligramam",
+    "rec_rank": null
   },
   {
     "id": "olx-1864933054",
@@ -3582,7 +3814,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262024,80.22147369",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262024,80.22147369",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1865002466",
@@ -3597,7 +3830,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0155783,80.1377933",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0155783,80.1377933",
-    "note": "OLX item page coords (7 dp) differ from NEIGHBOURHOOD centroid"
+    "note": "OLX item page coords (7 dp) differ from NEIGHBOURHOOD centroid",
+    "rec_rank": null
   },
   {
     "id": "olx-1865014203",
@@ -3612,7 +3846,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.832894,80.055588",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.832894,80.055588",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Rajeshwari Nagar"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Rajeshwari Nagar",
+    "rec_rank": null
   },
   {
     "id": "olx-1859992746",
@@ -3627,7 +3862,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1865123325",
@@ -3642,7 +3878,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262024,80.22147369",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262024,80.22147369",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1865080465",
@@ -3657,7 +3894,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05566,80.2205",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05566,80.2205",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kodambakkam"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Kodambakkam",
+    "rec_rank": null
   },
   {
     "id": "olx-1865119744",
@@ -3672,7 +3910,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0132,80.13151",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0132,80.13151",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Gerugambakkam Periyapanicheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Gerugambakkam Periyapanicheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1865230839",
@@ -3687,7 +3926,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.977261,80.220918",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.977261,80.220918",
-    "note": "Sub-locality 'Velacheri Venkateshwara Nagar' missed Nominatim; used 'Velachery'; Nominatim centroid for 'Velacheri Venkateshwara Nagar'; OLX item fetch: no_coords_in_page"
+    "note": "Sub-locality 'Velacheri Venkateshwara Nagar' missed Nominatim; used 'Velachery'; Nominatim centroid for 'Velacheri Venkateshwara Nagar'; OLX item fetch: no_coords_in_page",
+    "rec_rank": null
   },
   {
     "id": "olx-1865283901",
@@ -3702,7 +3942,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.977261,80.220918",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.977261,80.220918",
-    "note": "Sub-locality 'Velacheri Venkateshwara Nagar' missed Nominatim; used 'Velachery'; Nominatim centroid for 'Velacheri Venkateshwara Nagar'; OLX item fetch: no_coords_in_page"
+    "note": "Sub-locality 'Velacheri Venkateshwara Nagar' missed Nominatim; used 'Velachery'; Nominatim centroid for 'Velacheri Venkateshwara Nagar'; OLX item fetch: no_coords_in_page",
+    "rec_rank": null
   },
   {
     "id": "olx-1865300273",
@@ -3717,7 +3958,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262024,80.22147369",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262024,80.22147369",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1865267702",
@@ -3732,7 +3974,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262024,80.22147369",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262024,80.22147369",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1865364078",
@@ -3747,7 +3990,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05583,80.20294",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05583,80.20294",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saligramam"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saligramam",
+    "rec_rank": null
   },
   {
     "id": "olx-1865462696",
@@ -3762,7 +4006,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.00831,80.20033",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.00831,80.20033",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for St Thomas Mount Rajeswari Colony"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for St Thomas Mount Rajeswari Colony",
+    "rec_rank": null
   },
   {
     "id": "olx-1865476448",
@@ -3777,7 +4022,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262024,80.22147369",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262024,80.22147369",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1865420739",
@@ -3792,7 +4038,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.020817,80.223954",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.020817,80.223954",
-    "note": "Nominatim centroid for 'Saidapet'; OLX item fetch: no_coords_in_page"
+    "note": "Nominatim centroid for 'Saidapet'; OLX item fetch: no_coords_in_page",
+    "rec_rank": null
   },
   {
     "id": "olx-1865573782",
@@ -3807,7 +4054,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.05835,80.20279",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.05835,80.20279",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saligramam Dasarathapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Saligramam Dasarathapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1865550198",
@@ -3822,7 +4070,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri",
+    "rec_rank": null
   },
   {
     "id": "olx-1864360853",
@@ -3837,7 +4086,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98924,80.21719",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98924,80.21719",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri Kamarajapuram"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri Kamarajapuram",
+    "rec_rank": null
   },
   {
     "id": "olx-1865593679",
@@ -3852,7 +4102,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0236325,80.2147305",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0236325,80.2147305",
-    "note": "OLX item page coords (7 dp) differ from NEIGHBOURHOOD centroid"
+    "note": "OLX item page coords (7 dp) differ from NEIGHBOURHOOD centroid",
+    "rec_rank": null
   },
   {
     "id": "olx-1865563091",
@@ -3867,7 +4118,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.93129,80.21381",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.93129,80.21381",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai Mallikeswari Nagar"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Pallikaranai Mallikeswari Nagar",
+    "rec_rank": null
   },
   {
     "id": "olx-1865544491",
@@ -3882,7 +4134,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.04153,80.15331",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.04153,80.15331",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Karambakkam Kandaswamy Nagar"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Karambakkam Kandaswamy Nagar",
+    "rec_rank": null
   },
   {
     "id": "olx-1864062568",
@@ -3897,7 +4150,8 @@
     "location_source": "olx_item_page",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98262,80.22147",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98262,80.22147",
-    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)"
+    "note": "OLX item page coords match NEIGHBOURHOOD centroid for Velacheri; chennai_rent.json had rounded 3dp (12.982, 80.221)",
+    "rec_rank": null
   },
   {
     "id": "olx-1863024837",
@@ -3912,7 +4166,8 @@
     "location_source": "chennai_rent.json",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.982,80.243",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.982,80.243",
-    "note": "From chennai_rent.json (3 dp rounded ~110m area pin); OLX item fetch: no_coords_in_page"
+    "note": "From chennai_rent.json (3 dp rounded ~110m area pin); OLX item fetch: no_coords_in_page",
+    "rec_rank": null
   },
   {
     "id": "hs-21605165",
@@ -3927,7 +4182,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.052793,80.193133",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.052793,80.193133",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid)."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "hs-21607044",
@@ -3942,7 +4198,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.987361,80.20382",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.987361,80.20382",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Sub-locality polygon pin."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Sub-locality polygon pin.",
+    "rec_rank": null
   },
   {
     "id": "fg-04f01103-475d-4d1c-849b-c25400c8bf7a",
@@ -3957,7 +4214,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.020817,80.2239536",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.020817,80.2239536",
-    "note": "FindGhosla HTML HTTP 200 contained JSON-LD PostalAddress only (no lat/lng); geocoded 'Saidapet, Chennai, Tamil Nadu, India' via Nominatim."
+    "note": "FindGhosla HTML HTTP 200 contained JSON-LD PostalAddress only (no lat/lng); geocoded 'Saidapet, Chennai, Tamil Nadu, India' via Nominatim.",
+    "rec_rank": null
   },
   {
     "id": "hs-21610913",
@@ -3972,7 +4230,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98002,80.220104",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98002,80.220104",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid.",
+    "rec_rank": null
   },
   {
     "id": "mb-87715849",
@@ -3987,7 +4246,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0533487445137,80.2012298148692",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0533487445137,80.2012298148692",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult. Shared by 2 listings (locality centroid)."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult. Shared by 2 listings (locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "mb-87811795",
@@ -4002,7 +4262,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.978432776813,80.2128136967018",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.978432776813,80.2128136967018",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo (pmtLat present) from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo (pmtLat present) from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "hs-21664969",
@@ -4017,7 +4278,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.052793,80.193133",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.052793,80.193133",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid)."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "mb-86877757",
@@ -4032,7 +4294,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9772611,80.2209183",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9772611,80.2209183",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B) and listing not on SSR page 1; geocoded via Nominatim."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B) and listing not on SSR page 1; geocoded via Nominatim.",
+    "rec_rank": null
   },
   {
     "id": "hs-21674995",
@@ -4047,7 +4310,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.001254,80.228235",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.001254,80.228235",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid)."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "mb-87904559",
@@ -4062,7 +4326,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.984411299761,80.1981905249985",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.984411299761,80.1981905249985",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "hs-21691022",
@@ -4077,7 +4342,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98002,80.220104",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98002,80.220104",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid.",
+    "rec_rank": null
   },
   {
     "id": "a99-S96697732",
@@ -4092,7 +4358,8 @@
     "location_source": "api_99acres_json_cache",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9914162153018,80.2114300656594",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9914162153018,80.2114300656594",
-    "note": "99acres detail HTML returned HTTP 403 Forbidden (reCAPTCHA protected); used exact lat/lon saved in docs/api/api-99acres.json."
+    "note": "99acres detail HTML returned HTTP 403 Forbidden (reCAPTCHA protected); used exact lat/lon saved in docs/api/api-99acres.json.",
+    "rec_rank": null
   },
   {
     "id": "mb-69990733",
@@ -4107,7 +4374,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0074822551442,80.2212700306994",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0074822551442,80.2212700306994",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "hs-21718488",
@@ -4122,7 +4390,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.005804,80.219977",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.005804,80.219977",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid)."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "hs-21718545",
@@ -4137,7 +4406,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.978438,80.212819",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.978438,80.212819",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Sub-locality polygon pin."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Sub-locality polygon pin.",
+    "rec_rank": null
   },
   {
     "id": "mb-61117783",
@@ -4152,7 +4422,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0237805925726,80.1994464239823",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0237805925726,80.1994464239823",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "mb-88036759",
@@ -4167,7 +4438,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9914265308579,80.2113539014429",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9914265308579,80.2113539014429",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "hs-21745625",
@@ -4182,7 +4454,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.001254,80.228235",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.001254,80.228235",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid)."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "hs-21750424",
@@ -4197,7 +4470,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.005804,80.219977",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.005804,80.219977",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid)."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords shared by 2 listings (sub-locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "hs-18651016",
@@ -4212,7 +4486,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.977888,80.228673",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.977888,80.228673",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Sub-locality polygon pin."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Sub-locality polygon pin.",
+    "rec_rank": null
   },
   {
     "id": "hs-21429600",
@@ -4227,7 +4502,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.98002,80.220104",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.98002,80.220104",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid.",
+    "rec_rank": null
   },
   {
     "id": "a99-K96933350",
@@ -4242,7 +4518,8 @@
     "location_source": "api_99acres_json_cache",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.994647,80.214548",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.994647,80.214548",
-    "note": "99acres detail HTML returned HTTP 403 Forbidden (reCAPTCHA protected); used exact lat/lon saved in docs/api/api-99acres.json."
+    "note": "99acres detail HTML returned HTTP 403 Forbidden (reCAPTCHA protected); used exact lat/lon saved in docs/api/api-99acres.json.",
+    "rec_rank": null
   },
   {
     "id": "mb-86332535",
@@ -4257,7 +4534,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9880919168144,80.2025989057477",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9880919168144,80.2025989057477",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult. Shared by 2 listings (locality centroid)."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult. Shared by 2 listings (locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "mb-58103881",
@@ -4272,7 +4550,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9796380176863,80.2100592221463",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9796380176863,80.2100592221463",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "mb-87168329",
@@ -4287,7 +4566,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9810007288364,80.2005353731452",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9810007288364,80.2005353731452",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "mb-87376499",
@@ -4302,7 +4582,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0533487445137,80.2012298148692",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0533487445137,80.2012298148692",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult. Shared by 2 listings (locality centroid)."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult. Shared by 2 listings (locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "hs-21502736",
@@ -4317,7 +4598,8 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9800198201991,80.2201038852868",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9800198201991,80.2201038852868",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid.",
+    "rec_rank": null
   },
   {
     "id": "mb-38506853",
@@ -4332,7 +4614,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9880919168144,80.2025989057477",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9880919168144,80.2025989057477",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult. Shared by 2 listings (locality centroid)."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult. Shared by 2 listings (locality centroid).",
+    "rec_rank": null
   },
   {
     "id": "mb-87552955",
@@ -4347,7 +4630,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0597941607575,80.1992700961767",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0597941607575,80.1992700961767",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "fg-a9aef44e-59db-4699-bacb-068fbb89832c",
@@ -4362,7 +4646,8 @@
     "location_source": "nominatim",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0193703,80.2435512",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0193703,80.2435512",
-    "note": "FindGhosla HTML HTTP 200 contained JSON-LD PostalAddress only (no lat/lng); geocoded 'Kotturpuram, Chennai, Tamil Nadu, India' via Nominatim."
+    "note": "FindGhosla HTML HTTP 200 contained JSON-LD PostalAddress only (no lat/lng); geocoded 'Kotturpuram, Chennai, Tamil Nadu, India' via Nominatim.",
+    "rec_rank": null
   },
   {
     "id": "mb-87614153",
@@ -4377,7 +4662,8 @@
     "location_source": "magicbricks_ssr_search",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9747265,80.214758",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9747265,80.214758",
-    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult."
+    "note": "Detail HTML returned 'We'll be back soon!' (4,180B); fetched ltcoordGeo from SSR searchResult.",
+    "rec_rank": null
   },
   {
     "id": "hs-21575756",
@@ -4392,6 +4678,133 @@
     "location_source": "housing_graphql_details",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9800198201991,80.2201038852868",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9800198201991,80.2201038852868",
-    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid."
+    "note": "HTML returned Akamai HTTP 406; fetched via GraphQL details API. Coords match Housing.com Velachery locality centroid.",
+    "rec_rank": null
+  },
+  {
+    "id": "nb-8a9fbf82813878ad018138f0a67d55f8",
+    "nearby_open_photos": 0,
+    "note": "",
+    "source": "NoBroker",
+    "locality": "Porur",
+    "sub_locality": "Mowlivakkam,",
+    "street": "Lakshmi Nagar, Little Flower Matriculation School",
+    "rec_rank": 5,
+    "streetview_available": true,
+    "streetview_pano_id": "MX73F-sehOyydWZzouTavQ",
+    "streetview_date": "2026-03",
+    "streetview_image": "data/streetview/nb-8a9fbf82813878ad018138f0a67d55f8.jpg",
+    "lat": 13.017213642369418,
+    "lng": 80.14261656228246,
+    "precision": "exact_listing",
+    "location_source": "nobroker_detail_page",
+    "address": "Independent House, Lakshmi Nagar, Little Flower Matriculation School, Mowlivakkam, chennai",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.017213642369418,80.14261656228246",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.017213642369418,80.14261656228246"
+  },
+  {
+    "id": "nb-8a9fac8499b39d760199b3e3c9ba21b0",
+    "nearby_open_photos": 0,
+    "note": "",
+    "source": "NoBroker",
+    "locality": "Nerkundram",
+    "sub_locality": "Nerkundram",
+    "street": "NO 5",
+    "rec_rank": 6,
+    "streetview_available": true,
+    "streetview_pano_id": "kF4vpfceQQBRL20NKtNm-A",
+    "streetview_date": "2025-04",
+    "streetview_image": "data/streetview/nb-8a9fac8499b39d760199b3e3c9ba21b0.jpg",
+    "lat": 13.0678391,
+    "lng": 80.1859183,
+    "precision": "exact_listing",
+    "location_source": "nobroker_detail_page",
+    "address": "Independent House, NO 5, Nerkundram, chennai",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.0678391,80.1859183",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.0678391,80.1859183"
+  },
+  {
+    "id": "mb-88046979",
+    "nearby_open_photos": 0,
+    "note": "",
+    "source": "Magicbricks",
+    "locality": "Valasaravakkam",
+    "sub_locality": "Valasaravakkam",
+    "rec_rank": 7,
+    "streetview_available": true,
+    "streetview_pano_id": "4tw7A1V13ynxI4dcIg9C5Q",
+    "streetview_date": "2025-03",
+    "streetview_image": "data/streetview/mb-88046979.jpg",
+    "lat": 13.040270805358887,
+    "lng": 80.17230224609375,
+    "precision": "exact_listing",
+    "location_source": "magicbricks_schema_geo",
+    "street": "3 SVS Rd",
+    "address": "3 SVS Rd, Valasaravakkam, Chennai",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.040270805358887,80.17230224609375",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.040270805358887,80.17230224609375"
+  },
+  {
+    "id": "a99-X96785440",
+    "nearby_open_photos": 0,
+    "note": "",
+    "source": "99acres",
+    "locality": "Adambakkam",
+    "sub_locality": "Nilamangai Nagar, Adambakkam",
+    "rec_rank": 10,
+    "streetview_available": true,
+    "streetview_pano_id": "w-xujDOzHrHebk3e4r04Ww",
+    "streetview_date": "2026-02",
+    "streetview_image": "data/streetview/a99-X96785440.jpg",
+    "lat": 12.9823828,
+    "lng": 80.201803,
+    "precision": "locality_centroid",
+    "location_source": "google_maps_place",
+    "street": "Nilamangai Nagar",
+    "address": "Nilamangai Nagar, Adambakkam, Chennai",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9823828,80.201803",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9823828,80.201803"
+  },
+  {
+    "id": "nb-8aa9b1ee9c405e25019c412cea7c5518",
+    "nearby_open_photos": 0,
+    "note": "",
+    "source": "NoBroker",
+    "locality": "Koyambedu",
+    "sub_locality": "Anna Nagar West",
+    "street": "J J Nagar, near Annai Education Center",
+    "rec_rank": 11,
+    "streetview_available": true,
+    "streetview_pano_id": "XwkrJsrvM27tdLs3nyTt7g",
+    "streetview_date": "2025-01",
+    "streetview_image": "data/streetview/nb-8aa9b1ee9c405e25019c412cea7c5518.jpg",
+    "lat": 13.08613,
+    "lng": 80.189287,
+    "precision": "exact_listing",
+    "location_source": "nobroker_detail_page",
+    "address": "Independent House, J J Nagar, near Annai Education Center, Anna Nagar West, chennai",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.08613,80.189287",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.08613,80.189287"
+  },
+  {
+    "id": "a99-V96175660",
+    "nearby_open_photos": 0,
+    "note": "",
+    "source": "99acres",
+    "locality": "Velachery",
+    "sub_locality": "Velachery",
+    "rec_rank": 13,
+    "streetview_available": true,
+    "streetview_pano_id": "PYuWtcsfFlnKh7iFbg1akw",
+    "streetview_date": "2025-01",
+    "streetview_image": "data/streetview/a99-V96175660.jpg",
+    "lat": 12.9772611,
+    "lng": 80.2209183,
+    "precision": "locality_centroid",
+    "location_source": "nominatim",
+    "street": "Velachery Main Rd",
+    "address": "46 Velachery Main Rd, Velachery, Chennai",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.9772611,80.2209183",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.9772611,80.2209183"
   }
 ]
